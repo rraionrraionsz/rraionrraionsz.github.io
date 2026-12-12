@@ -31,8 +31,8 @@ updated: "2026-12-12"
 ## 完整提示词
 
 <style>
-.md-typeset article pre{position:relative}
-.md-typeset article pre>code{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.8;word-break:normal;padding:2.4em 1.2em 1.4em}
+article.md-typeset pre{position:relative}
+article.md-typeset pre>code{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.8;word-break:normal;padding:2.4em 1.2em 1.4em}
 </style>
 
 ```text
