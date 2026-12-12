@@ -49,6 +49,11 @@ def on_files(files, config, **kwargs):
     if hashlib.sha256(film).hexdigest() != '0ca4b8e301a5e0f4f00a4d7f3d12a4fd39614700ad51817a920099fc1c64a9bd':
         raise PluginError('Code to Capture video checksum mismatch')
     files.append(File.generated(config, 'blog/code-to-capture/film.mp4', content=film))
+    orbit_dir = Path(config.config_file_path).parent / 'media' / 'orbit'
+    orbit = b''.join((orbit_dir / f'{i:02}.part').read_bytes() for i in range(9))
+    if hashlib.sha256(orbit).hexdigest() != '4a1b94d2d826e7f0dcff8e0bd70f4f38604370920f3bd5bd3a0f03300e5eca12':
+        raise PluginError('Orbit video checksum mismatch')
+    files.append(File.generated(config, 'blog/orbit/film.mp4', content=orbit))
     nav = [{'首页':'index.md'}]
     posts = {s:[] for s in SECTIONS}
     for f in files.documentation_pages():
