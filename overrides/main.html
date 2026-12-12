@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+{% set menu=config.extra.menu %}
+{% macro icon(i) %}<span class="md-icon">{% include ".icons/material/" ~ i ~ ".svg" %}</span>{% endmacro %}
+{% block header %}
+{{super()}}
+<nav id="sections" aria-label="站点栏目">{% for key,link in menu.items() %}<a href="{{link}}" {% if page and (page.meta.section==key or page.title==key or page.is_homepage and key=='首页') %}class="selected"{% endif %}>{{key}}</a>{% endfor %}</nav>
+<script>document.querySelector('.md-header__title').after(document.querySelector('#sections'))</script>
+{% endblock %}
+{% block hero %}
+{% if page and page.is_homepage %}
+<section class="sky">
+<div class="wrap"><h1>你好，我是 <b>Rraion。</b></h1><p>记录技术探索，也分享生活。</p><a class="explore" href="#latest">开始探索 {{icon('arrow-down-right')}}</a></div>
+</section>
+{% endif %}
+{% endblock %}
+{% block content %}
+{% if page and page.is_homepage %}
+<div class="front wrap">
+<nav class="shortcuts">{% for key,i in [('知识库','book-open-outline'),('项目','code-tags'),('AI 实践','chip'),('资源收藏','layers-outline')] %}{% if key in menu %}<a href="{{menu[key]}}">{{icon(i)}}{{key}}</a>{% endif %}{% endfor %}</nav>
+<div class="columns" id="latest">
+<section><h2>最近更新</h2>
+{% for post in config.extra.news %}<a class="row" href="{{post.url}}"><time>{{post.date}}</time>{{post.title}}</a>{% endfor %}
+<h2>从这里读起</h2>
+{% for key,topic in [('知识库','ESP-IDF、U8g2 与界面开发'),('AI 实践','从本地部署到端侧推理'),('资源收藏','模型、图纸与开发工具')] %}{% if key in menu %}<a class="row" href="{{menu[key]}}"><small>{{key}}</small>{{topic}}</a>{% endif %}{% endfor %}
+</section>
+{% if config.extra.projects %}<section><h2>精选项目</h2>
+{% for post in config.extra.projects %}{% if post.title in ['小照相机 v1.0','Meme 玩具'] %}<a class="feature" href="{{post.url}}"><img src="/assets/projects/esp32s3_{{'cam' if post.title=='小照相机 v1.0' else 'meme'}}.png" alt=""><span>{{post.title}}<small>{{'接口说明与滤镜预览' if post.title=='小照相机 v1.0' else '硬件规格与开源文件'}}</small></span>{{icon('arrow-up-right')}}</a>{% endif %}{% endfor %}
+<a class="more" href="{{menu['项目']}}">全部项目 →</a></section>{% endif %}
+</div>
+</div>
+{% else %}
+{{ super() }}
+{% if page and page.meta.section %}
+{% set related=page.parent.children if page.parent else [] %}
+{% if related|length > 2 %}<aside class="related"><h2>同栏阅读</h2>{% for other in related if other!=page and not other.meta.category %}{% if loop.index<=3 %}<a href="{{other.url|url}}">{{other.title}}</a>{% endif %}{% endfor %}</aside>{% endif %}
+{% endif %}{% endif %}
+{% endblock %}
+{% block footer %}
+<nav id="dock" aria-label="手机快捷操作">
+{% if page and page.meta.section %}
+{% for action,i,label in [('back','arrow-left','返回'),('toc','format-list-bulleted','目录'),('search','magnify','搜索'),('top','arrow-up','顶部')] %}<button data-action="{{action}}">{{icon(i)}}{{label}}</button>{% endfor %}
+{% else %}
+{% for k,i in [('首页','home-outline'),('知识库','book-open-outline'),('项目','code-tags'),('关于我','account-outline')] %}{% if k in menu %}<a href="{{menu[k]}}">{{icon(i)}}{{k}}</a>{% endif %}{% endfor %}
+{% endif %}</nav>
+<dialog id="drawer"><form method="dialog"><button aria-label="关闭">×</button></form><div></div></dialog>
+<div class="signature wrap"><a href="/">Rraion</a>{% if '关于我' in menu %}<a href="/about/">关于我</a>{% endif %}<a href="https://github.com/rraionrraionsz">GitHub ↗</a></div>
+{{super()}}
+{% endblock %}
+
+
+
