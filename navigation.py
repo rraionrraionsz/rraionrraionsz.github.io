@@ -4,6 +4,8 @@ from mkdocs.structure.files import File
 from mkdocs.utils.meta import get_data
 from mkdocs.exceptions import PluginError
 
+import hashlib
+from pathlib import Path
 import posixpath
 
 SECTIONS = {'知识库':'notes','项目':'projects','博客':'blog','AIx商业':'ai-business','资源收藏':'resources','关于我':'about'}
@@ -41,6 +43,12 @@ EXCERPTS = {
 }
 
 def on_files(files, config, **kwargs):
+    # Reassemble the film outside docs so only one playable file is published.
+    parts = Path(config.config_file_path).parent / 'media' / 'code-to-capture'
+    film = b''.join((parts / f'{i:02}.part').read_bytes() for i in range(10))
+    if hashlib.sha256(film).hexdigest() != '0ca4b8e301a5e0f4f00a4d7f3d12a4fd39614700ad51817a920099fc1c64a9bd':
+        raise PluginError('Code to Capture video checksum mismatch')
+    files.append(File.generated(config, 'blog/code-to-capture/film.mp4', content=film))
     nav = [{'首页':'index.md'}]
     posts = {s:[] for s in SECTIONS}
     for f in files.documentation_pages():
@@ -76,5 +84,5 @@ def on_files(files, config, **kwargs):
     config.extra['menu']=menu
     config.extra['cards']=posts
     all_posts = sum(posts.values(),[])
-    config.extra['news']=sorted([p for p in all_posts if p.get('date')],key=lambda p:p['date'], reverse=True)[:5]
+    config.extra['news']=sorted([p for p in all_posts if p.get('date')],key=lambda p:(p['date'], -p['order']), reverse=True)[:5]
     config.extra['projects']=posts['项目']
