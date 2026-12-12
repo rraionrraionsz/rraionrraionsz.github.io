@@ -31,14 +31,14 @@
 {% elif page and page.meta.category %}
 {% set entries=config.extra.cards[page.title] %}
 <section class="collection">
-<h1>{{page.title}}{% if entries %}<small>{{entries|length}} 篇文章</small>{% endif %}</h1>
+<h1>{{page.title}}{% if entries %}<small>{{entries|length}} {{ "项资源" if page.title=="资源收藏" else "篇文章" }}</small>{% endif %}</h1>
 {% if page.title=='AIx商业' %}<p class="intro">探索 AI 如何帮助企业了解客户、改善服务、优化运营与决策。</p>{% endif %}
 {% if entries %}
 <div class="post-grid">
 {% for item in entries %}
-<a class="post-card" href="{{item.url|e}}">
+<a class="post-card" href="{{item.url|e}}"{% if item.external %} target="_blank" rel="noopener noreferrer" title="在新标签页打开 {{ item.title|e }}"{% endif %}>
 <div class="art" aria-hidden="true"><img src="/{{item.cover|e}}" alt="" width="692" height="272" decoding="async" loading="{{ 'eager' if loop.index <= 3 else 'lazy' }}"></div>
-<div class="copy"><h2>{{item.title|e}}</h2>{{icon('arrow-up-right')}}</div>
+<div class="copy"><h2>{{item.title|e}}</h2>{{icon('open-in-new' if item.external else 'arrow-up-right')}}</div>
 </a>
 {% endfor %}
 </div>

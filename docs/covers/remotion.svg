@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400">
+<defs>
+<radialGradient id="bg"><stop stop-color="#eefaff"/><stop offset="1" stop-color="#b1dcff"/></radialGradient>
+<linearGradient id="blue" x2=".6" y2="1"><stop stop-color="#51e5ff"/><stop offset=".6" stop-color="#207fff"/><stop offset="1" stop-color="#1840cc"/></linearGradient>
+<pattern id="dots" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="16" cy="16" r="2" fill="#387ac1" opacity=".32"/></pattern>
+<path id="play" d="M0 -100Q0 -139 36 -120L213 -20Q248 0 213 20L36 120Q0 139 0 100Z"/>
+</defs>
+<path fill="url(#bg)" d="M0 0H920V400H0Z"/><path fill="url(#dots)" d="M0 0H920V400H0Z"/>
+<g stroke="#fff" stroke-width="3" fill="none"><path d="M-10 310C207 310 154 94 366 94M578 310C782 310 699 88 930 88"/><path stroke-dasharray="8 10" d="M0 200H920"/></g>
+<g fill="#3272fc" stroke="#fff" stroke-width="5"><path d="M166 200l19 -19 19 19 -19 19zM729 200l19 -19 19 19 -19 19z"/></g>
+<g transform="translate(296 200)" stroke="white" stroke-width="3">
+<use href="#play" fill="#90c4ff"/><use href="#play" x="55" fill="#499aff"/><use href="#play" x="110" fill="url(#blue)"/>
+</g></svg>

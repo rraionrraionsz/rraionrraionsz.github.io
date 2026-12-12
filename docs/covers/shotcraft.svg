@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400">
+<defs>
+<linearGradient id="a" x2="0" y2="1"><stop stop-color="#462349"/><stop offset=".45" stop-color="#ed6451"/><stop offset=".68" stop-color="#ffb84c"/><stop offset="1" stop-color="#421941"/></linearGradient>
+<pattern id="film" width="40" height="32" patternUnits="userSpaceOnUse"><rect width="40" height="32" fill="#170f21"/><rect x="11" y="9" width="20" height="14" rx="3" fill="#ffe9cb"/></pattern>
+</defs>
+<path fill="url(#a)" d="M0 0H920V400H0z"/>
+<circle cx="456" cy="192" r="108" fill="#ffdf93"/>
+<path fill="#c55148" d="M0 200L103 138 197 217 241 191 358 252 467 203 521 212 677 129 741 186 810 103 920 166V400H0Z"/>
+<path fill="#80334a" d="M0 94L177 211 208 201 330 267 454 244 557 267 714 197 771 223 920 154V400H0Z"/>
+<path fill="#381c37" d="M0 185L111 230 167 221 308 293 412 303 514 277 589 288 784 229 920 240V400H0Z"/>
+<path fill="#170f21" d="M0 252L277 325 465 314 571 323 920 238V400H0Z"/>
+<path fill="url(#film)" d="M0 0H920V32H0Z M0 352H920V384H0Z"/><path fill="#170f21" d="M0 384H920V400H0Z"/>
+<path stroke="white" stroke-width="4" fill="none" d="M57 118V68H120 M800 68H863V118 M57 265V315H120 M800 315H863V265"/>
+<circle fill="#ff493c" cx="96" cy="103" r="11"/>
+<path fill="#381c37" d="M424 131Q424 119 436 126L523 179Q534 186 523 193L436 246Q424 253 424 241Z"/>
+</svg>
