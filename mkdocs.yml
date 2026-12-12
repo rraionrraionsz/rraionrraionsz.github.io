@@ -1,6 +1,6 @@
 site_name: Rraion 的笔记
 site_url: https://rraionrraionsz.github.io/
-site_description: Rraion 的嵌入式开发笔记、相机项目和 AI 实践。
+site_description: Rraion 的嵌入式开发笔记、相机项目和技术博客。
 theme:
   name: material
   language: zh

@@ -16,12 +16,12 @@
 {% block content %}
 {% if page and page.is_homepage %}
 <div class="front wrap">
-<nav class="shortcuts">{% for key,i in [('知识库','book-open-outline'),('项目','code-tags'),('AI 实践','chip'),('资源收藏','layers-outline')] %}{% if key in menu %}<a href="{{menu[key]}}">{{icon(i)}}{{key}}</a>{% endif %}{% endfor %}</nav>
+<nav class="shortcuts">{% for key,i in [('知识库','book-open-outline'),('项目','code-tags'),('博客','notebook-outline'),('资源收藏','layers-outline')] %}{% if key in menu %}<a href="{{menu[key]}}">{{icon(i)}}{{key}}</a>{% endif %}{% endfor %}</nav>
 <div class="columns" id="latest">
 <section><h2>最近更新</h2>
 {% for post in config.extra.news %}<a class="row" href="{{post.url}}"><time>{{post.date}}</time>{{post.title}}</a>{% endfor %}
 <h2>从这里读起</h2>
-{% for key,topic in [('知识库','ESP-IDF、U8g2 与界面开发'),('AI 实践','从本地部署到端侧推理'),('资源收藏','模型、图纸与开发工具')] %}{% if key in menu %}<a class="row" href="{{menu[key]}}"><small>{{key}}</small>{{topic}}</a>{% endif %}{% endfor %}
+{% for key,topic in [('知识库','ESP-IDF、U8g2 与界面开发'),('项目','小相机与创意硬件'),('资源收藏','设计参考与开发工具')] %}{% if key in menu %}<a class="row" href="{{menu[key]}}"><small>{{key}}</small>{{topic}}</a>{% endif %}{% endfor %}
 </section>
 {% if config.extra.projects %}<section><h2>精选项目</h2>
 {% for post in config.extra.projects %}{% if post.title in ['小照相机 v1.0','Meme 玩具'] %}<a class="feature" href="{{post.url}}"><img src="/assets/projects/esp32s3_{{'cam' if post.title=='小照相机 v1.0' else 'meme'}}.png" alt=""><span>{{post.title}}<small>{{'接口说明与滤镜预览' if post.title=='小照相机 v1.0' else '硬件规格与开源文件'}}</small></span>{{icon('arrow-up-right')}}</a>{% endif %}{% endfor %}
@@ -43,7 +43,7 @@
 {% endfor %}
 </div>
 {% else %}
-<div class="coming">{{icon('briefcase-outline')}}<h2>首篇文章筹备中</h2><a href="/ai/">先看看 AI 实践 →</a></div>
+<div class="coming">{{icon('briefcase-outline')}}<h2>首篇文章筹备中</h2><a href="/notes/">先看看知识库 →</a></div>
 {% endif %}
 </section>
 {% else %}

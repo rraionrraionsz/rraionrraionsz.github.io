@@ -6,13 +6,10 @@ from mkdocs.exceptions import PluginError
 
 import posixpath
 
-SECTIONS = {'知识库':'notes','项目':'projects','博客':'blog','AI 实践':'ai','AIx商业':'ai-business','资源收藏':'resources','关于我':'about'}
+SECTIONS = {'知识库':'notes','项目':'projects','博客':'blog','AIx商业':'ai-business','资源收藏':'resources','关于我':'about'}
 
 # Optional front matter "description" takes precedence over these archive excerpts.
 EXCERPTS = {
-'用 Docker 部署 Dify':'准备本地部署环境，排查 Windows 下的 500 错误，调整插件服务的 S3 配置。',
-'用 Docker 部署小智服务器':'从启动容器到连接设备，逐步配置智控台、语音识别和大语言模型。',
-'SenseCraft 串口数据结构':'跟着一条真实的 JSON 输出，拆解 XIAO ESP32S3 上的模型推理结果。',
 '你好，世界！我的第一篇测试文章':'用一行 Python 代码，让终端向你打个招呼。',
 '关于 Rraion':'从嵌入式开发到电路板与外壳设计，了解我的技能和开源经历。',
 '致谢与交流':'感谢支持独立开发的朋友，也欢迎分享想法和技术问题。',
