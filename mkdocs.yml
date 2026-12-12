@@ -1,0 +1,20 @@
+site_name: Rraion 的笔记
+site_url: https://rraionrraionsz.github.io/
+theme:
+  name: material
+  language: zh
+  font: false
+  icon:
+    logo: material/fountain-pen-tip
+  palette:
+    primary: teal
+    accent: teal
+  features:
+    - content.code.copy
+nav:
+  - 首页: index.md
+  - 你好，世界: hello.md
+extra_css: [ink.css]
+markdown_extensions:
+  - pymdownx.highlight
+  - pymdownx.superfences
