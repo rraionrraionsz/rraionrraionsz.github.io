@@ -35,9 +35,9 @@
 {% if page.title=='AIx商业' %}<p class="intro">探索 AI 如何帮助企业了解客户、改善服务、优化运营与决策。</p>{% endif %}
 {% if entries %}
 <div class="post-grid">
-{% for item in entries %}{% set i=loop.index0 %}
+{% for item in entries %}
 <a class="post-card" href="{{item.url|e}}">
-<div class="art" aria-hidden="true">{% include "cover.inc" %}</div>
+<div class="art" aria-hidden="true"><img src="/{{item.cover|e}}" alt="" width="692" height="272" decoding="async" loading="{{ 'eager' if loop.index <= 3 else 'lazy' }}"></div>
 <div class="copy"><h2>{{item.title|e}}</h2><p>{{item.summary|e}}</p><span>阅读全文 {{icon('arrow-up-right')}}</span></div>
 </a>
 {% endfor %}
@@ -64,3 +64,5 @@
 <div class="signature wrap"><a href="/">Rraion</a>{% if '关于我' in menu %}<a href="/about/">关于我</a>{% endif %}<a href="https://github.com/rraionrraionsz">GitHub ↗</a></div>
 {% if not (page and page.meta.category) %}{{super()}}{% endif %}
 {% endblock %}
+
+

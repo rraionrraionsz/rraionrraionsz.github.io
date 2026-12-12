@@ -1,4 +1,5 @@
 ---
+cover: covers/submenu.webp
 section: 知识库
 title: MUI · 二级列表配置
 order: 10

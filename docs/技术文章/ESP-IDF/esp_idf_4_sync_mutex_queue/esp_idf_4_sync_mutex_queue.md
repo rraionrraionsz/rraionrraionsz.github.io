@@ -1,4 +1,5 @@
 ---
+cover: covers/queue.webp
 section: 知识库
 title: ESP-IDF · 同步、互斥和队列
 order: 3

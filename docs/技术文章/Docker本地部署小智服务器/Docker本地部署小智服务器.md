@@ -1,4 +1,5 @@
 ---
+cover: covers/assistant.webp
 section: AI 实践
 title: 用 Docker 部署小智服务器
 order: 1

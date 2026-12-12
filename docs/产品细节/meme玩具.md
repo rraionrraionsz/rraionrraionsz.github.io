@@ -1,4 +1,5 @@
 ---
+cover: covers/meme.webp
 section: 项目
 title: Meme 玩具
 order: 4

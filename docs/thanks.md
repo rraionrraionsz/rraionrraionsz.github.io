@@ -1,4 +1,5 @@
 ---
+cover: covers/thanks.webp
 section: 关于我
 title: 致谢与交流
 order: 1

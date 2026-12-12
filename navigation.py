@@ -53,7 +53,10 @@ def on_files(files, config, **kwargs):
         section = meta.get('section')
         if meta.get('draft') or section not in posts or not body.strip():
             raise PluginError('Only reviewed pages with a section may be built: '+f.src_uri)
-        posts[section].append(dict(summary=meta.get('description') or EXCERPTS.get(meta['title'], '查看'+section+'文章详情。'), title=meta['title'], url='/'+f.url, path=f.src_uri,
+        cover = meta.get('cover', 'covers/alpine.webp')
+        if not files.get_file_from_path(cover):
+            raise PluginError(f'Missing cover for {f.src_uri}: {cover}')
+        posts[section].append(dict(cover=cover, summary=meta.get('description') or EXCERPTS.get(meta['title'], '查看'+section+'文章详情。'), title=meta['title'], url='/'+f.url, path=f.src_uri,
                                    date=str(meta.get('updated','')), section=section, order=meta.get('order',99)))
     menu = {'首页':'/'}
     for label, slug in SECTIONS.items():

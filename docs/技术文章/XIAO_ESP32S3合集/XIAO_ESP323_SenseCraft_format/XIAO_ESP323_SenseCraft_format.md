@@ -1,4 +1,5 @@
 ---
+cover: covers/sensecraft.webp
 section: AI 实践
 title: SenseCraft 串口数据结构
 order: 2

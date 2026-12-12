@@ -1,4 +1,5 @@
 ---
+cover: covers/cad.webp
 section: 知识库
 title: 用 FreeCAD 绘制 DXF
 order: 13

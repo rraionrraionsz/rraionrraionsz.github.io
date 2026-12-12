@@ -1,4 +1,5 @@
 ---
+cover: covers/list.webp
 section: 知识库
 title: MUI · 设计列表
 order: 9

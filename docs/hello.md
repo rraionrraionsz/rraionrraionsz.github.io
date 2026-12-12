@@ -1,4 +1,5 @@
 ---
+cover: covers/python.webp
 section: 博客
 title: 你好，世界！我的第一篇测试文章
 order: 0

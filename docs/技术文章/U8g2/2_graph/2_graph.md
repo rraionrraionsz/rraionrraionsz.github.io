@@ -1,4 +1,5 @@
 ---
+cover: covers/graphics.webp
 section: 知识库
 title: U8g2 · 图形 API
 order: 7

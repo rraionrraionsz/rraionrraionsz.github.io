@@ -1,4 +1,5 @@
 ---
+cover: covers/generator.webp
 section: 资源收藏
 title: U8g2 MUI 菜单生成器
 order: 2

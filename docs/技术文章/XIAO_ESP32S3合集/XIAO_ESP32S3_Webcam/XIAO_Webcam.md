@@ -1,4 +1,5 @@
 ---
+cover: covers/webcam.webp
 section: 项目
 title: XIAO 网络相机构想
 order: 6

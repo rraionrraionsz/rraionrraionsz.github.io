@@ -1,4 +1,5 @@
 ---
+cover: covers/build.webp
 section: 知识库
 title: ESP-IDF · 第一个工程
 order: 2

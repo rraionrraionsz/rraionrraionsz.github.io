@@ -1,4 +1,5 @@
 ---
+cover: covers/oled.webp
 section: 知识库
 title: U8g2 · 基础知识
 order: 6

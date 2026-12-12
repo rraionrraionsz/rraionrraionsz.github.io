@@ -1,4 +1,5 @@
 ---
+cover: covers/gpio.webp
 section: 知识库
 title: ESP-IDF · GPIO
 order: 5

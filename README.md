@@ -20,3 +20,7 @@ updated: "2026-12-12"
 section 可选知识库、项目、博客、AI 实践、AIx商业、资源收藏、关于我。order 越小，栏目内位置越靠前。updated 为最近更新的真实日期，可省略。navigation.py 自动生成栏目和首页数据，AIx商业常驻，其他空栏目隐藏。卡片摘要可用 description 指定。导入的旧笔记不虚构更新日期。
 
 旧站资料来源为 [RraionWang 的公开网站](https://github.com/RraionWang/RraionWang.github.io/tree/e4889ffb614d2b20ca094e013fec69eb613495f9)。保留原技术文档路径、交互示例与附件。第三方软件沿用其原许可。
+
+## 文章封面
+
+每篇文章配一张与内容相关的横幅图，约 2.54:1。将 WebP 放进 docs/covers，在文章头部添加 `cover: covers/文件名.webp`。路径按 docs 目录解析。未指定时使用 alpine.webp，指定但找不到图片时停止构建。

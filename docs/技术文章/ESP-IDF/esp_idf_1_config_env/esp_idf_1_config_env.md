@@ -1,4 +1,5 @@
 ---
+cover: covers/ubuntu.webp
 section: 知识库
 title: ESP-IDF · Ubuntu 环境配置
 order: 0

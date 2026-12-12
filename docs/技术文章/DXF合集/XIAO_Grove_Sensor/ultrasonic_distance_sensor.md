@@ -1,4 +1,5 @@
 ---
+cover: covers/ultrasonic.webp
 section: 资源收藏
 title: Grove 超声波传感器图纸
 order: 1

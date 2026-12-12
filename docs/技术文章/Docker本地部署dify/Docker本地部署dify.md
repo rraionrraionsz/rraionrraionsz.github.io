@@ -1,4 +1,5 @@
 ---
+cover: covers/dify.webp
 section: AI 实践
 title: 用 Docker 部署 Dify
 order: 0

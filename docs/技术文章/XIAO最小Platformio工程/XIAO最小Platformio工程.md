@@ -1,4 +1,5 @@
 ---
+cover: covers/platformio.webp
 section: 知识库
 title: XIAO 最小 PlatformIO 工程
 order: 11

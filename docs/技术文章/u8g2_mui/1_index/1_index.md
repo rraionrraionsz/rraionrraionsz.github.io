@@ -1,4 +1,5 @@
 ---
+cover: covers/controls.webp
 section: 知识库
 title: MUI · 控件入门
 order: 8

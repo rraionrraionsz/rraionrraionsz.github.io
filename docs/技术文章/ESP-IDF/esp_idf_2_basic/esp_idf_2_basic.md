@@ -1,4 +1,5 @@
 ---
+cover: covers/memory.webp
 section: 知识库
 title: ESP-IDF · 基础知识
 order: 1

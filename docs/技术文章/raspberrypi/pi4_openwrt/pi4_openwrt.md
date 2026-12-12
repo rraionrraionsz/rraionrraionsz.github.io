@@ -1,4 +1,5 @@
 ---
+cover: covers/router.webp
 section: 知识库
 title: 树莓派 4 与 OpenWrt
 order: 14

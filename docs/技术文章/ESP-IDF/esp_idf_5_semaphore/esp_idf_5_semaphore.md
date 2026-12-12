@@ -1,4 +1,5 @@
 ---
+cover: covers/semaphore.webp
 section: 知识库
 title: ESP-IDF · 信号量
 order: 4
