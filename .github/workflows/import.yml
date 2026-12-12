@@ -1,0 +1,27 @@
+name: Import verified public media
+on:
+  push:
+    branches: [media-import-e4889ff]
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Copy allowlisted public assets
+        run: |
+          curl -fsSL --retry 3 https://codeload.github.com/RraionWang/RraionWang.github.io/zip/e4889ffb614d2b20ca094e013fec69eb613495f9 -o "$RUNNER_TEMP/archive.zip"
+          python - <<'PY'
+          import zipfile, pathlib, json, hashlib, os
+          z=zipfile.ZipFile(os.environ['RUNNER_TEMP']+'/archive.zip')
+          for name,digest in json.load(open('media.json')).items():
+              data=z.read(z.namelist()[0]+name)
+              assert hashlib.sha256(data).hexdigest()==digest
+              p=pathlib.Path(name)
+              p.parent.mkdir(parents=True,exist_ok=True)
+              p.write_bytes(data)
+          PY
+          git add docs
+          git -c user.name=github-actions[bot] -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m "Import verified media for migration"
+          git push origin HEAD:media-import-e4889ff
