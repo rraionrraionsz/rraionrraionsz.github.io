@@ -40,13 +40,6 @@ EXCERPTS = {
 '1.47 寸触摸屏资料':'查看 16 针触摸屏的建模预览与可下载图纸。'
 }
 
-RESOURCE_LINKS = [
-    dict(title='Video Shotcraft · GitHub', url='https://github.com/Vincentwei1021/video-shotcraft',
-         cover='covers/shotcraft.svg', external=True),
-    dict(title='Remotion · 官网', url='https://www.remotion.dev/',
-         cover='covers/remotion.svg', external=True),
-]
-
 def on_files(files, config, **kwargs):
     nav = [{'首页':'index.md'}]
     posts = {s:[] for s in SECTIONS}
@@ -65,8 +58,6 @@ def on_files(files, config, **kwargs):
     menu = {'首页':'/'}
     for label, slug in SECTIONS.items():
         items = sorted(posts[label],key=lambda p:(p['order'],p['title']))
-        if slug == 'resources':
-            items.extend(RESOURCE_LINKS)
         posts[label] = items
         if not items and label != 'AIx商业':
             continue
@@ -77,9 +68,6 @@ def on_files(files, config, **kwargs):
             lines.append('探索 AI 在商业中的应用，从客户服务、市场营销到运营决策。')
         links = [name]
         for row in items:
-            if row.get('external'):
-                lines.append(f"- [{row['title']}]({row['url']})")
-                continue
             lines.append('- ['+row['title']+']('+posixpath.relpath(row['path'],slug)+')')
             links.append({row['title']:row['path']})
         files.append(File.generated(config,name,content='\n'.join(lines)+'\n'))

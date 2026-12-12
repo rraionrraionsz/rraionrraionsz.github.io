@@ -36,9 +36,9 @@
 {% if entries %}
 <div class="post-grid">
 {% for item in entries %}
-<a class="post-card" href="{{item.url|e}}"{% if item.external %} target="_blank" rel="noopener noreferrer" title="在新标签页打开 {{ item.title|e }}"{% endif %}>
+<a class="post-card" href="{{item.url|e}}">
 <div class="art" aria-hidden="true"><img src="/{{item.cover|e}}" alt="" width="692" height="272" decoding="async" loading="{{ 'eager' if loop.index <= 3 else 'lazy' }}"></div>
-<div class="copy"><h2>{{item.title|e}}</h2>{{icon('open-in-new' if item.external else 'arrow-up-right')}}</div>
+<div class="copy"><h2>{{item.title|e}}</h2>{{icon('arrow-up-right')}}</div>
 </a>
 {% endfor %}
 </div>
@@ -47,6 +47,12 @@
 {% endif %}
 </section>
 {% else %}
+{% if page and page.meta.resource_url %}
+<a class="resource-visit" href="{{ page.meta.resource_url|e }}" target="_blank" rel="noopener noreferrer">
+  <img src="/{{ page.meta.cover|e }}" alt="" width="920" height="400">
+  <span class="visit-label"><strong>{{ page.meta.title|e }}</strong><span>{{ page.meta.visit_label|e }} {{icon('open-in-new')}}</span></span>
+</a>
+{% endif %}
 {{ super() }}
 {% if page and page.meta.section %}
 {% set related=page.parent.children if page.parent else [] %}
