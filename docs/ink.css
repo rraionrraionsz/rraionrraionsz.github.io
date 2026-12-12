@@ -1,0 +1,10 @@
+:root{--md-text-font:"Segoe UI","Microsoft YaHei",sans-serif;--md-code-font:Consolas,monospace}
+.md-header{box-shadow:none;background:#095957}
+.md-main{background:radial-gradient(#09635c18 .8px,transparent 1px) 0 0/18px 18px,#f7fbfa}
+.md-content{max-width:40rem;margin:auto;width:100%}
+.md-typeset{color:#153a40;line-height:1.95}
+.md-typeset h1{font-weight:750;letter-spacing:-.04em;color:#123e42;font-size:clamp(1.45rem,4vw,2.2rem);margin:.8em 0 .5em}
+.md-typeset h2{font-weight:600;margin-top:2em}
+.md-typeset a{color:#006962;text-decoration:underline;text-underline-offset:.23em}
+.md-typeset a strong{font-size:1.22em}
+.md-footer{background:#123e42}
