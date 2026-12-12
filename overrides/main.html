@@ -28,6 +28,24 @@
 <a class="more" href="{{menu['项目']}}">全部项目 →</a></section>{% endif %}
 </div>
 </div>
+{% elif page and page.meta.category %}
+{% set entries=config.extra.cards[page.title] %}
+<section class="collection">
+<h1>{{page.title}}{% if entries %}<small>{{entries|length}} 篇文章</small>{% endif %}</h1>
+{% if page.title=='AIx商业' %}<p class="intro">探索 AI 如何帮助企业了解客户、改善服务、优化运营与决策。</p>{% endif %}
+{% if entries %}
+<div class="post-grid">
+{% for item in entries %}{% set i=loop.index0 %}
+<a class="post-card" href="{{item.url|e}}">
+<div class="art" aria-hidden="true">{% include "cover.inc" %}</div>
+<div class="copy"><h2>{{item.title|e}}</h2><p>{{item.summary|e}}</p><span>阅读全文 {{icon('arrow-up-right')}}</span></div>
+</a>
+{% endfor %}
+</div>
+{% else %}
+<div class="coming">{{icon('briefcase-outline')}}<h2>首篇文章筹备中</h2><a href="/ai/">先看看 AI 实践 →</a></div>
+{% endif %}
+</section>
 {% else %}
 {{ super() }}
 {% if page and page.meta.section %}
@@ -44,8 +62,5 @@
 {% endif %}</nav>
 <dialog id="drawer"><form method="dialog"><button aria-label="关闭">×</button></form><div></div></dialog>
 <div class="signature wrap"><a href="/">Rraion</a>{% if '关于我' in menu %}<a href="/about/">关于我</a>{% endif %}<a href="https://github.com/rraionrraionsz">GitHub ↗</a></div>
-{{super()}}
+{% if not (page and page.meta.category) %}{{super()}}{% endif %}
 {% endblock %}
-
-
-

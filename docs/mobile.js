@@ -1,6 +1,20 @@
 (()=>{
 const $=s=>document.querySelector(s),dock=$('#dock'),dialog=$('#drawer'),box=$('#drawer div');
 if(!dock)return;
+const toggle=$('.md-header label[for="__drawer"]'),side=$('#__drawer');
+toggle.setAttribute('role','button');toggle.setAttribute('aria-label','打开侧栏');toggle.tabIndex=0;
+toggle.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();toggle.click()}};
+function syncSide(){
+ toggle.setAttribute('aria-expanded',String(side.checked));
+ if(side.checked) $('.md-sidebar--primary a')?.focus({preventScroll:true});
+}
+side.addEventListener('change',syncSide);
+document.addEventListener('keydown',e=>{
+ if(e.key==='Escape'&&side.checked){side.checked=false;syncSide();toggle.focus()}
+});
+document.querySelector('.md-sidebar--primary')?.addEventListener('click',e=>{
+ if(e.target.closest('a')){side.checked=false;syncSide()}
+});
 let last=scrollY;
 addEventListener('scroll',()=>{
  if(Math.abs(scrollY-last)<8 && scrollY>30)return;
