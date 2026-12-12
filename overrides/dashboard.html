@@ -34,8 +34,61 @@
 .s18{--mountains:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 80' preserveAspectRatio='none'%3E%3Cpath fill='%235d817d' opacity='.17' d='M150 80L290 42 320 47 390 24 410 30 450 17 505 44 551 35 613 55 700 34 800 80Z'/%3E%3Cpath fill='%23365b58' opacity='.24' d='M255 80L360 55 400 61 464 45 489 54 527 42 555 50 624 22 688 49 740 53 825 80Z'/%3E%3Ccircle cx='573' cy='20' r='12' fill='%23b0442c' opacity='.8'/%3E%3C/svg%3E")}
 .alt .plot{height:18em}.alt .kpi{padding:1.55em 1.1em}.alt .product{padding:.9em 0}.alt .item{margin-top:1.35em}.alt .goal .val{margin:1.15em auto .85em}.s11 .kpi:after{width:6em;height:6em}#home{background:none;color:#5549ec;padding:6px}#home[hidden]{display:none}
 @media(max-width:560px){header>svg{display:none}header b{font-size:14px}header{padding:0 2%;gap:4px;font-size:13px}#home span{display:none}#home{font-size:20px;order:-1}header a,header button{white-space:nowrap;padding:7px 5px}}
-</style>
-<body><header><svg width="29" height="29" viewBox="0 0 30 30" fill="#5549ec"><rect width="13" height="18" rx="3"/><rect y="21" width="13" height="9" rx="3"/><rect x="16" width="14" height="10" rx="3"/><rect x="16" y="13" width="14" height="17" rx="3"/></svg><b>Dashboard Atlas</b><a id="home" href="/resources/">← <span>资源收藏</span></a><span class="push"></span><button onclick="if(current<0)filter=0;go(-1)" id="back">全部风格</button><a download="dashboard-atlas.html" href="index.html">↓ 下载<span class="hide">HTML</span></a></header><main></main>
+
+.studio,.swatches,dialog section{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.studio{background:white;border:1px solid #e1e4ec;padding:12px 16px;border-radius:16px;margin:0 0 18px}
+.swatches{margin-right:auto;gap:12px}.swatches b{min-width:3em}
+.swatches button{width:34px;height:24px;border-radius:7px;box-shadow:0 0 0 1px #151c2a12}
+.swatches [aria-pressed=true]{outline:2px solid #282849;outline-offset:3px}
+.studio select,.studio .control,.primary,.reset{font:inherit;border:1px solid #dde0eb;border-radius:9px;background:white;padding:9px 12px;cursor:pointer}
+.reset{border-color:transparent;color:#51576a}.primary{background:#5549ec;color:white;border-color:#5549ec;font-weight:600}
+dialog{border:none;padding:24px;width:min(660px,94vw);border-radius:20px;color:#191b23}
+dialog::backdrop{background:#141c3e75;backdrop-filter:blur(5px)}
+dialog section{justify-content:space-between;font-size:18px}
+dialog textarea{width:100%;height:45vh;margin:16px 0;padding:14px;resize:vertical;line-height:1.75;background:#f6f7fb;border:1px solid #dce0ef;border-radius:10px}
+dialog .primary{width:100%}
+.big [role=button],.chart{cursor:pointer}
+.big .kpi[aria-pressed=true]{outline:2px solid var(--a);outline-offset:-2px}
+.big .item[aria-pressed=true],.big .item:hover,.product [role=button]:hover{background:color-mix(in srgb,currentColor 10%,transparent)}
+.big .plot{position:relative}.tip{position:absolute;z-index:4;top:0;pointer-events:none;border-radius:6px;padding:.55em .85em;background:#121829;color:white;font-size:1em;box-shadow:0 2px 14px #0002}
+.goal input{display:block;width:100%;margin:1em 0 0;accent-color:var(--a);cursor:ew-resize}
+.big .tint{--rail:color-mix(in srgb,var(--a) 12%,var(--card));--railink:var(--ink)}
+.tint:is(.s9,.s14) .trend{background:var(--card);color:var(--ink);--a:inherit;--b:inherit;--mut:inherit;--line:inherit}
+.tint:is(.s2,.s5,.s14,.s16) .kpi,.tint:is(.s5,.s16) .channel,.tint:is(.s5,.s9,.s14,.s16) .goal,.tint.s16 .date{background:color-mix(in srgb,var(--tone,var(--a)) 18%,var(--card))}
+.tint .kpi:nth-child(2),.tint .channel{--tone:var(--b)}.tint .kpi:nth-child(3),.tint .goal{--tone:var(--c)}
+.tint.s5 .ring div{background:var(--card)}.tint.s15 .val,.tint.s15 h2{color:var(--a);text-shadow:0 0 .6em var(--a)}
+.tint.s15{background:radial-gradient(ellipse at 70% 0,color-mix(in srgb,var(--a) 40%,var(--bg)),transparent 55%),var(--bg)}
+@media(prefers-reduced-motion:no-preference){
+.animate .kpi,.animate .track div,.animate nav button{transition:transform .2s,width .2s,background-color .2s}
+.animate .kpi:hover{transform:translateY(-3px)}
+.animate .chart,.animate .spark{animation:reveal .48s ease-out}
+.animate .chart rect,.animate .track div{transform-origin:bottom;transform-box:fill-box;animation:grow .42s ease-out}
+.animate .track div{animation-name:fillBar;transform-origin:left}
+.animate .val{animation:lift .28s ease-out}
+@keyframes reveal{from{clip-path:inset(-10% 100% -10% -10%)}to{clip-path:inset(-10%)}}
+@keyframes grow{from{transform:scaleY(.05)}}
+@keyframes fillBar{from{transform:scaleX(.02)}}
+@keyframes lift{from{opacity:.35;transform:translateY(4px)}}}
+@media(max-width:800px){.studio{gap:6px;padding:12px 8px;font-size:12px}.swatches{width:100%;justify-content:space-around;margin-bottom:8px;gap:4px}.swatches button{width:11%;height:27px}.studio :is(.control,select,.primary,.reset){padding:9px 6px}.studio .primary{margin-left:auto}}
+
+@media(max-width:800px){
+.big .frame{min-width:0}
+.big .dash{font-size:clamp(11px,3.3cqw,14px);padding:0 1em 1.2em;--gap:.85em;--pad:1em}
+.big .dash nav{display:grid;grid-template-columns:repeat(4,1fr);position:static;width:auto;height:auto;gap:3px!important;padding:1em .5em;margin:0 -1em}
+.big .dash nav button{padding:10px 0;display:block;text-align:center;font-size:1.05em;white-space:nowrap}
+.big .dash nav :is(.brand,.push,svg){display:none}
+.big .dash .heading{height:auto;min-height:5.6em;flex-wrap:wrap;gap:5px;padding:.8em 0}
+.big .dash h2{font-size:1.5em}.big .dash .date{padding:.7em .45em;position:relative}
+.big .dash .layout{grid-template-columns:repeat(2,minmax(0,1fr))}
+.big .dash .box{grid-area:auto/1/auto/-1;order:0;padding:1.1em}
+.big .dash .kpi{grid-area:auto;order:-1;padding:1em .8em}
+.big .dash .kpi .val{font-size:1.65em}
+.big .spark,.big .s15 .heading:before{display:none}
+.big .dash .product{grid-template-columns:1.55fr .68fr 1fr .8fr}
+.big .days{font-size:.76em}.big .item{min-height:32px}
+.big .goal input{height:28px}.big .trend h3{flex-wrap:wrap}
+}</style>
+<body><header><svg width="29" height="29" viewBox="0 0 30 30" fill="#5549ec"><rect width="13" height="18" rx="3"/><rect y="21" width="13" height="9" rx="3"/><rect x="16" width="14" height="10" rx="3"/><rect x="16" y="13" width="14" height="17" rx="3"/></svg><b>Dashboard Atlas</b><a id="home" href="/resources/">← <span>资源收藏</span></a><span class="push"></span><button onclick="if(current<0)filter=0;go(-1)" id="back">全部风格</button><a download="dashboard-atlas.html" href="index.html">↓ 下载<span class="hide">HTML</span></a></header><main></main><dialog id="ai" aria-label="生成 AI 提示词"><section><b>当前控制台 · AI 提示词</b><button aria-label="关闭" onclick="this.closest('dialog').close()">✕</button></section><textarea aria-label="提示词内容" id="prompt"></textarea><button class="primary" id="copy" onclick="copyPrompt()">复制提示词</button></dialog>
 <script>
 if(location.protocol==='file:')document.getElementById('home').hidden=true;
 document.getElementById('home').setAttribute('aria-label','返回资源收藏');
@@ -64,27 +117,135 @@ const themes=[
 let current=-1,filter=0,period=0,metric=0
 const icons=['M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z','M3 20V4M3 20h18M6 15l5-6 4 3 6-8','M4 7h16l1 14H3zM8 9V6a4 4 0 0 1 8 0v3','M15 8a4 4 0 1 1-8 0 4 4 0 0 1 8 0M3 21a8 7 0 0 1 16 0','M4 19L20 5M9 6a3 3 0 1 1-6 0 3 3 0 1 1 6 0M21 18a3 3 0 1 1-6 0 3 3 0 1 1 6 0']
 function icon(i){return `<svg width="1.2em" height="1.2em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="${icons[i]}"/></svg>`}
-const names=['销售额','订单量','访客数','转化率'],colors=['a','b','c'],dot=i=>`<i class="dot" style="--c:var(--${colors[i]})"></i>`
+const names=['销售额','订单量','访客数','转化率'],colors=['a','b','c'],dot=i=>`<i class="dot" style="background:var(--${colors[i]})"></i>`
 function line(i,m,mini=false){
 let vals=[31,38,35,51,44,47,67,58,62,48,65,76,69,84,80,94].map((v,j)=>v+Math.sin((j+1)*(m+1)+period)*6)
 let path=(v)=>v.map((y,j)=>j?[10,12,13,19].includes(i)?(i===13?'H'+j*40+'V':'L'+j*40+' ')+(110-y):'C'+(j*40-20)+' '+(110-v[j-1])+' '+(j*40-20)+' '+(110-y)+' '+j*40+' '+(110-y):'M0 '+(110-y)).join(' ')
-let id='grad'+i+m+mini,stroke=mini&&i===0&&m===0?'white':'var(--a)',bars=[2,5,6,8,11,16,17].includes(i)
-return `<svg class="${mini?'spark':'chart'}" viewBox="0 0 600 110" preserveAspectRatio="none"><defs><linearGradient id="${id}" x2="0" y2="1"><stop stop-color="${stroke}" stop-opacity=".36"/><stop offset="1" stop-color="${stroke}" stop-opacity="0"/></linearGradient></defs>${mini?'':[0,27.5,55,82.5,110].map(y=>`<path d="M0 ${y}h600" stroke="var(--line)" stroke-width=".7" stroke-dasharray="4 4"/>`).join('')}${bars?vals.map((v,j)=>`<rect x="${j*37.5+4}" y="${110-v}" width="19" height="${v}" fill="${stroke}" rx="${i===2?6:0}"/><rect x="${j*37.5+24}" y="${110-v*.68}" width="10" height="${v*.68}" fill="var(--b)"/>`).join(''):`<path d="${path(vals)} L600 110H0Z" fill="url(#${id})"/><path d="${path(vals)}" stroke="${stroke}" fill="none" stroke-width="${mini?7:2.4}"/>${mini?'':`<path d="${path(vals.map((v,j)=>v*.63+8*Math.cos(j)))}" stroke="var(--b)" stroke-width="1.8" stroke-dasharray="6 4" fill="none"/>`}`}</svg>`}
+let id='grad'+i+m+mini,stroke=mini&&i===0&&m===0?'white':'var(--a)',bars=mini||chartMode==='原图'?[2,5,6,8,11,16,17].includes(i):chartMode==='柱状'
+return `<svg data-samples="${vals.join(',')}" class="${mini?'spark':'chart'}" viewBox="0 0 600 110" preserveAspectRatio="none"><defs><linearGradient id="${id}" x2="0" y2="1"><stop stop-color="${stroke}" stop-opacity=".36"/><stop offset="1" stop-color="${stroke}" stop-opacity="0"/></linearGradient></defs>${mini?'':[0,27.5,55,82.5,110].map(y=>`<path d="M0 ${y}h600" stroke="var(--line)" stroke-width=".7" stroke-dasharray="4 4"/>`).join('')}${bars?vals.map((v,j)=>`<rect x="${j*37.5+4}" y="${110-v}" width="19" height="${v}" fill="${stroke}" rx="${i===2?6:0}"/><rect x="${j*37.5+24}" y="${110-v*.68}" width="10" height="${v*.68}" fill="var(--b)"/>`).join(''):`<path d="${path(vals)} L600 110H0Z" fill="url(#${id})"/><path d="${path(vals)}" stroke="${stroke}" fill="none" stroke-width="${mini?7:2.4}"/>${mini?'':`<path d="${path(vals.map((v,j)=>v*.63+8*Math.cos(j)))}" stroke="var(--b)" stroke-width="1.8" stroke-dasharray="6 4" fill="none"/>`}`}</svg>`}
 function board(i,small){
-let [name,desc,pal,type]=themes[i], [bg,card,ink,a,b,c]=pal.split(' '),dark=type==='dark',m=small?0:metric,t=small?0:period,values=t?['¥68,240','628','16,000','3.93%']:['¥284,680','2,486','65,420','3.80%'], tag=small?'span':'button'
+let [name,desc,pal,type]=themes[i], [bg,card,ink,a,b,c]=(small?pal:palette(i)).split(' '),dark=type==='dark',m=small?0:metric,t=small?0:period,values=t?['¥68,240','628','16,000','3.93%']:['¥284,680','2,486','65,420','3.80%'], tag=small?'span':'button'
 return `<div class="frame"><section class="dash s${i} ${type} ${[10,12,14,17,19].includes(i)?'alt':''}" style="--sweep:${t?153.54:146.34}deg;--bg:#${bg};--ink:#${ink};--card:#${card};--a:#${a};--b:#${b};--c:#${c};--on:${dark?'#101917':'white'};--up:${dark?'#63efb8':'#087956'}">
 <nav><div class="brand"><svg viewBox="0 0 32 32" fill="currentColor"><path d="M1 26L12 5h8L9 26zm12 0L24 5l5 9-6 12z"/></svg>Forma</div>${['经营概览','订单分析','访客分析','转化分析'].map((x,j)=>`<${tag} class="${m===j?'active':''}" onclick="metric=${j};render()">${type==='side'?icon([0,2,3,1][j]):''}${x}</${tag}>`).join('')}<div class="push row"><span class="avatar">林</span> 林晓</div></nav>
 <div class="heading row"><h2>${['经营概览','订单分析','访客分析','转化分析'][m]}</h2><${tag} class="date push" onclick="period=1-period;render()">${t?'12.06 – 12.12　近 7 天':'11.13 – 12.12　近 30 天'}　⇄</${tag}></div>
 <div class="layout">${names.map((x,j)=>`<div class="box kpi"><div class="metric">${icon(j+1)}${x}</div><div class="val">${values[j]}</div><div class="sub"><b>↗ ${(t?[9.5,7.6,4.3,3.1]:[18.6,12.4,8.2,3.9])[j]}%</b> 较上期</div>${line(i,j,true)}</div>`).join('')}
-<div class="box trend"><h3>${names[m]}趋势 <span class="legend">${dot(0)}本期 ${dot(1)}上期</span></h3><div class="plot"><div class="ticks">${[4,3,2,1,0].map(n=>'<span>'+n*[4,40,900,1.5][m]+['k','','','%'][m]+'</span>').join('')}</div>${line(i,m)}</div><div class="days">${(t?'12/06 12/07 12/08 12/09 12/10 12/11 12/12':'11/13 11/18 11/23 11/28 12/03 12/08 12/12').split(' ').map(x=>'<span>'+x+'</span>').join('')}</div></div>
+<div class="box trend"><h3>${names[m]}趋势 <span class="legend">${dot(0)}本期 ${dot(1)}上期</span></h3><div class="plot"><div class="ticks">${[4,3,2,1,0].map(n=>'<span>'+n*[4,40,900,1.5][m]+['k','','','%'][m]+'</span>').join('')}</div>${line(i,m)}</div><div class="days">${(t?'12/06 12/07 12/08 12/09 12/10 12/11 12/12':'11/13 11/18 11/23 11/28 12/02 12/07 12/12').split(' ').map(x=>'<span>'+x+'</span>').join('')}</div></div>
 <div class="box channel"><h3>访客来源</h3><div class="ring"><div><strong>${values[2]}</strong><span class="sub">总访客</span></div></div>${['自然搜索','社交媒体','直接访问'].map((x,j)=>`<div class="item">${dot(j)}${x}<strong>${[46,32,22][j]}%</strong></div>`).join('')}</div>
 <div class="box rank"><h3>热销商品</h3>${['商品名称 销量 销售额 环比',...(t?['云感降噪耳机 124 ¥24,676 +12.5%','随行保温杯 108 ¥9,612 +8.6%','轻量双肩包 82 ¥12,218 +5.4%']:['云感降噪耳机 526 ¥104,674 +21.8%','随行保温杯 418 ¥37,202 +14.6%','轻量双肩包 362 ¥53,938 +9.3%'])].map(x=>'<div class="product">'+x.split(' ').map(v=>'<span>'+v+'</span>').join('')+'</div>').join('')}</div>
 <div class="box goal"><h3>销售目标达成率</h3><div class="val">${t?'85.3':'81.3'}%</div><div class="track"><div style="width:${t?85.3:81.3}%"></div></div><div class="row sub">本期目标 <b class="push">${t?'¥80,000':'¥350,000'}</b></div></div></div></section></div>`}
+
+const palettes=[
+ ['原配色'],
+ ['海湾','edf6fa ffffff 103344 006b94 14afa8 ff9945','071c29 103043 e2faff 5ad4ff 48ebbf f6b15e'],
+ ['松林','edf4eb fbfff9 19352d 17634a 90b85b e28b52','09221e 153831 eaffef 72edba b7da71 fbad76'],
+ ['莓果','fff1f5 ffffff 421d39 b02161 8859db ffaf57','270f23 401c38 ffeef8 ff86ad b995ff ffd27e'],
+ ['暮紫','f4f1fc ffffff 271c48 6441ce e46695 42bbc1','17142e 272044 f6f2ff bc9aff ff8db6 63ded5'],
+ ['琥珀','faf4e8 fffdf8 382518 a3450a 248591 eeb941','221b14 382c21 fff5df ffb455 64ced2 f48365']
+]
+let scheme=0,chartMode='原图',motion=!matchMedia('(prefers-reduced-motion: reduce)').matches
+const goals=[350000,80000],sales=[284680,68240]
+const $=s=>document.querySelector(s)
+function palette(i,k=scheme){return k?palettes[k][themes[i][3]==='dark'?2:1]:themes[i][2]}
+function toolbar(i){
+ return `<div class="studio"><div class="swatches"><b>${palettes[scheme][0]}</b>${palettes.map(([name],j)=>{
+ const [a,b,c]=palette(i,j).split(' ').slice(3)
+ return `<button aria-label="${name}" title="${name}" aria-pressed="${scheme===j}" style="background:linear-gradient(115deg,#${a} 43%,#${b} 43% 72%,#${c} 72%)" onclick="scheme=${j};render()"></button>`}).join('')}</div>
+ <select aria-label="趋势图类型" onchange="chartMode=this.value;render()">${['原图','折线','柱状'].map(x=>`<option ${x===chartMode?'selected':''}>${x}</option>`).join('')}</select>
+ <button class="control" aria-pressed="${motion}" onclick="motion=!motion;render()">动效 ${motion?'开':'关'}</button>
+ <button class="reset" onclick="scheme=0;chartMode='原图';period=metric=0;goals.splice(0,2,350000,80000);render()">重置</button>
+ <button class="primary" onclick="showPrompt()">✧ AI 提示词</button></div>`
+}
+function updateTarget(){
+ const goal=goals[period],pct=sales[period]/goal*100
+ $('.goal .val').textContent=pct.toFixed(1)+'%'
+ $('.goal .track div').style.width=Math.min(100,pct)+'%'
+ $('.goal').style.setProperty('--sweep',Math.min(100,pct)*1.8+'deg')
+ $('.goal b').textContent='¥'+goal.toLocaleString('en-US')
+}
+function wire(){
+ const dash=$('.big .dash')
+ dash.classList.toggle('animate',motion)
+ dash.classList.toggle('tint',scheme>0)
+ const slider=document.createElement('input')
+ slider.type='range';slider.min=period?40000:200000;slider.max=period?150000:600000;slider.step=period?1000:5000
+ slider.value=goals[period];slider.setAttribute('aria-label','调整销售目标')
+ slider.oninput=()=>{goals[period]=+slider.value;updateTarget()}
+ $('.goal').append(slider);updateTarget()
+ function action(node,fn,active){
+  node.tabIndex=0;node.setAttribute('role','button')
+  node.setAttribute('aria-pressed',active)
+  node.onclick=fn
+  node.onkeydown=e=>{if(['Enter',' '].includes(e.key)){e.preventDefault();fn()}}
+ }
+ dash.querySelectorAll('.kpi').forEach((node,j)=>action(node,()=>{metric=j;render()},j===metric))
+ const ring=$('.ring div'),original=ring.innerHTML
+ dash.querySelectorAll('.channel .item').forEach((node,j)=>action(node,()=>{
+  const on=node.getAttribute('aria-pressed')==='false'
+  dash.querySelectorAll('.channel .item').forEach(x=>x.setAttribute('aria-pressed',on&&x===node))
+  const n=Math.round((period?16000:65420)*[.46,.32,.22][j]).toLocaleString()
+  ring.innerHTML=on?`<strong>${n}</strong><span class="sub">${['自然搜索','社交媒体','直接访问'][j]}</span>`:original
+  $('.channel h3').textContent=on?'访客来源 · '+n+' 人':'访客来源'
+ },false))
+ const rows=[...dash.querySelectorAll('.product')],head=rows.shift()
+ ;[1,2,3].forEach(j=>{
+ const cell=head.children[j],title=cell.textContent
+ action(cell,()=>{
+ const desc=cell.getAttribute('aria-pressed')==='false'
+ ;[...head.children].slice(1).forEach(x=>{x.textContent=x.textContent.replace(/[↑↓]/g,'');x.setAttribute('aria-pressed','false')})
+ cell.textContent=title+(desc?'↓':'↑');cell.setAttribute('aria-pressed',desc)
+ const value=r=>Number(r.children[j].textContent.replace(/[^0-9.]/g,''))
+ rows.sort((a,b)=>(desc?-1:1)*(value(a)-value(b))).forEach(r=>head.parentNode.append(r))
+ },false)
+ })
+ const graph=$('.chart'),tip=document.createElement('output')
+ tip.className='tip';tip.hidden=true;$('.plot').append(tip)
+ const samples=graph.dataset.samples.split(',').map(Number)
+ function probe(e){
+ const rect=graph.getBoundingClientRect(),ratio=Math.min(1,Math.max(0,(e.clientX-rect.left)/rect.width))
+ const j=graph.querySelector("rect")?Math.min(samples.length-1,Math.floor(ratio*samples.length)):Math.round(ratio*(samples.length-1))
+ const date=new Date(Date.UTC(2026,11,12-Math.round((period?6:29)*(1-j/(samples.length-1)))))
+ const fmt=v=>{const n=v/110*[16000,160,3600,6][metric];return metric===3?n.toFixed(2)+'%':(metric===0?'¥':'')+Math.round(n).toLocaleString()}
+ tip.textContent=`${date.toISOString().slice(5,10).replace('-','/')} · ${names[metric]} ${fmt(samples[j])}`
+ tip.hidden=false;tip.style.left=Math.max(0,Math.min($('.plot').clientWidth-tip.offsetWidth,e.clientX-$('.plot').getBoundingClientRect().left-tip.offsetWidth/2))+'px'
+ }
+ graph.onpointermove=probe;graph.onclick=probe;graph.onpointerleave=()=>tip.hidden=true
+}
+function showPrompt(){
+ const i=current,dash=$('.big .dash'),css=getComputedStyle(dash)
+ const layout=dash.classList.contains('alt')?'左侧四项指标按 2×2 排列，右侧趋势图占 8 列，下方来源、商品和目标分别占 3、6、3 列':'顶部四项指标等宽，下方趋势图与商品表各占 8 列，来源与目标各占 4 列'
+ const shape=$('.chart rect')?'分组柱状图':[10,12,13,19].includes(i)?i===13?'阶梯折线图':'直线折线图':'平滑面积折线图'
+ const tokens=palette(i).split(' ').map((x,j)=>['页面','面板','正文','主色','对比色','辅助色'][j]+' #'+x).join('，')
+ const style=['nav','h2','.kpi','.kpi .val','.trend','.channel','.goal'].map(s=>{
+ const el=dash.querySelector(s),c=getComputedStyle(el)
+ return `${s}：底色 ${c.backgroundColor}，前景 ${c.color}，圆角 ${c.borderRadius}，描边 ${c.borderTop}，阴影 ${c.boxShadow}，字体 ${c.fontFamily} ${c.fontSize}/${c.fontWeight}`
+ }).join('\n')
+ $('#prompt').value=`请生成一份可直接保存为 index.html 运行的中文电商经营控制台，内联 CSS、JS 与 SVG，无需外部依赖。只输出控制台本身，不要图鉴、配色工具栏或提示词窗口。
+风格：Dashboard Atlas ${i+1}「${themes[i][0]}」。${scheme?'保留原风格的构图、字形和材质，以以下色板为准。':themes[i][1]}
+配色：${palettes[scheme][0]}，${tokens}。使用这些颜色派生网格线、阴影和次级文本，并保证对比度。
+布局：Forma 品牌，${dash.classList.contains('side')?'左侧固定宽度导航':'水平顶栏导航'}，右上角用户头像。12 列网格，间距 ${css.getPropertyValue('--gap')}。${layout}。桌面端按 1280px 宽画布适配，小屏改为顶部四项导航、两列指标卡、单列图表与表格。
+样式参考（选择器仅用于说明）：
+${style}
+本风格的专属 CSS，请沿用对应类名，色板优先：
+${[...document.styleSheets[0].cssRules].filter(r=>r.selectorText&&new RegExp('\\.s'+i+'(?!\\d)').test(r.selectorText)).map(r=>r.cssText).join('\n')}
+默认展示近 ${period?7:30} 天，选中${names[metric]}。四张可点击指标卡：${[...dash.querySelectorAll('.kpi .val')].map((x,j)=>names[j]+x.textContent).join('、')}，包含环比和迷你图。导航与指标联动，日期切换 7/30 天。${shape}对比本期和上期，悬停或触摸显示数值。来源使用${dash.classList.contains('alt')?'水平进度条':'环图'}，自然搜索、社交媒体、直接访问分别占 46%、32%、22%，点击显示人数。热销商品支持按销量、销售额和环比排序。销售目标为 ¥${goals[period]}，拖动滑块实时更新${dash.classList.contains('alt')||i===16?'半圆仪表':'进度条'}和百分比。全部使用本地模拟数据。
+${motion?'加入轻盈的卡片浮起、趋势图展开、进度条增长动效，持续 200–500ms，尊重减少动态效果偏好。':'关闭动画。'}`
+ $('#copy').textContent='复制提示词';$('#ai').showModal()
+}
+async function copyPrompt(){
+ const field=$('#prompt')
+ let ok=false
+ try{await navigator.clipboard.writeText(field.value);ok=true}catch{
+ field.focus();field.select()
+ try{ok=document.execCommand('copy')}catch{}
+ }
+ $('#copy').textContent=ok?'已复制 ✓':'已选中，请手动复制'
+}
+
 function go(i){location.hash=i<0?['all','light','dark','new'][filter]:i+1}
 function render(){
 document.querySelector('#back').textContent=current<0?'全部风格':'返回图鉴';let main=document.querySelector('main'),i=current
-if(i<0){period=metric=0;main.innerHTML=`<div class="title"><div><h1>仪表盘风格图鉴</h1><p>20 种设计风格 · 同一组电商模拟数据 · 点击查看大图</p></div><div class="push filters">${['全部','浅色','深色','新增 10 套'].map((x,j)=>`<button class="${filter===j?'on':''}" onclick="filter=${j};go(-1)">${x}</button>`).join('')}</div></div><div class="grid">${themes.map(([name,d,p,type],j)=>(filter===3?j<10:filter&&filter!==(type==='dark'?2:1))?'':`<button class="tile" onclick="go(${j})" aria-label="${name}">${board(j,true)}<footer><small>${String(j+1).padStart(2,'0')}</small><b>${name}</b><span class="push"></span>${p.split(' ').slice(2).map(c=>`<i style="background:#${c}"></i>`).join('')} ↗</footer></button>`).join('')}</div>`;return}
-main.innerHTML=`<div class="title"><div><h1>${themes[i][0]}</h1><p>${themes[i][1]}</p></div><button class="control push" onclick="go(${(i+themes.length-1)%themes.length})">← 上一套</button><span class="num">${i+1} / ${themes.length}</span><button class="control" onclick="go(${(i+1)%themes.length})">下一套 →</button></div><div class="big">${board(i,false)}</div><p>模拟数据 · 点击导航切换分析指标，点击日期切换周期。小屏可左右滑动查看全图。</p>`}
+if(i<0){period=metric=0;main.innerHTML=`<div class="title"><div><h1>仪表盘风格图鉴</h1><p>20 种设计风格 · 同一组电商模拟数据 · 点击试用与配色</p></div><div class="push filters">${['全部','浅色','深色','新增 10 套'].map((x,j)=>`<button class="${filter===j?'on':''}" onclick="filter=${j};go(-1)">${x}</button>`).join('')}</div></div><div class="grid">${themes.map(([name,d,p,type],j)=>(filter===3?j<10:filter&&filter!==(type==='dark'?2:1))?'':`<button class="tile" onclick="go(${j})" aria-label="${name}">${board(j,true)}<footer><small>${String(j+1).padStart(2,'0')}</small><b>${name}</b><span class="push"></span>${p.split(' ').slice(2).map(c=>`<i style="background:#${c}"></i>`).join('')} ↗</footer></button>`).join('')}</div>`;return}
+main.innerHTML=`<div class="title"><div><h1>${themes[i][0]}</h1><p>${themes[i][1]}</p></div><button class="control push" onclick="go(${(i+themes.length-1)%themes.length})">← 上一套</button><span class="num">${i+1} / ${themes.length}</span><button class="control" onclick="go(${(i+1)%themes.length})">下一套 →</button></div>${toolbar(i)}<div class="big">${board(i,false)}</div><p>模拟数据 · 点击指标卡、日期或访客来源，移动指针查看趋势，点击表头排序，拖动滑块调整销售目标。</p>`;wire()}
 function route(){let f=["all","light","dark","new"].indexOf(location.hash.slice(1));if(f>=0)filter=f;let j=Number(location.hash.slice(1));current=Number.isInteger(j)&&j>=1&&j<=themes.length?j-1:-1;render();scrollTo(0,0)}
-onhashchange=route;onkeydown=e=>{if(current>=0&&['ArrowLeft','ArrowRight'].includes(e.key))go((current+(e.key==='ArrowRight'?1:themes.length-1))%themes.length)};route()
+onhashchange=route;onkeydown=e=>{if(!$("#ai").open&&!e.target.matches("input,select,textarea")&&current>=0&&['ArrowLeft','ArrowRight'].includes(e.key))go((current+(e.key==='ArrowRight'?1:themes.length-1))%themes.length)};route()
 </script></body></html>
