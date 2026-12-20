@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 314" width="960" height="314" role="img" aria-label="持久 AI 运维工作流的持续演进闭环">
+  <defs>
+    <pattern id="dotgrid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="11" cy="11" r="1" fill="#cbd5e1" opacity="0.55"/>
+    </pattern>
+    <filter id="cardshadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#475569"/>
+    </marker>
+    <marker id="arr-cobalt" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2154e8"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#d9820b"/>
+    </marker>
+    <marker id="arr-coral" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#d94f47"/>
+    </marker>
+    <marker id="arr-emerald" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#15803d"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="958" height="312" rx="16" fill="#f8fafd" stroke="#d5dfee" stroke-width="1.5"/>
+  <rect x="2" y="2" width="956" height="310" rx="15" fill="url(#dotgrid)"/>
+  <!-- Header bar -->
+  <rect x="24" y="20" width="6" height="42" rx="3" fill="#2154e8"/>
+  <text x="42" y="39" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="19" font-weight="700" fill="#0f172a">持久 AI 运维工作流的持续演进闭环</text>
+  <text x="42" y="59" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12.5" fill="#64748b">不是一次性脚本，而是一套会随着你的反馈不断积累站点记忆、减少误报的活工作流</text>
+  <line x1="24" y1="74" x2="936" y2="74" stroke="#e2e8f0" stroke-width="1.2"/>
+  <rect x="28" y="100" width="206" height="134" rx="11" fill="#eef3ff" stroke="#2154e8" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <text x="42" y="128" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="13" font-weight="700" fill="#1a3fa8">① 规则与记忆沉淀</text>
+  <rect x="38" y="140" width="186" height="84" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="48" y="160.0" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" font-weight="400" fill="#334155">AGENTS.md 写死红线</text>
+  <text x="48" y="177.5" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" font-weight="400" fill="#334155">SKILL.md 固定日报模板</text>
+  <text x="48" y="195.0" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" font-weight="400" fill="#334155">known-issues.md 记噪音</text>
+  <text x="48" y="212.5" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" font-weight="400" fill="#334155">全套目录用 Git 持久化</text>
+  <line x1="234" y1="167" x2="262" y2="167" stroke="#2154e8" stroke-width="2.2" marker-end="url(#arr)"/>
+  <rect x="264" y="100" width="206" height="134" rx="11" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <text x="278" y="128" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="13" font-weight="700" fill="#4c1d95">② 每日定时自动巡检</text>
+  <rect x="274" y="140" width="186" height="84" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="284" y="160.0" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" font-weight="400" fill="#334155">08:30 自动采集并诊断</text>
+  <text x="284" y="177.5" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" font-weight="400" fill="#334155">对比昨日报告追踪趋势</text>
+  <text x="284" y="195.0" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" font-weight="400" fill="#334155">区分人工 UV vs 爬虫</text>
+  <text x="284" y="212.5" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" font-weight="400" fill="#334155">按 P0/P1/P2 分级排序</text>
+  <line x1="470" y1="167" x2="498" y2="167" stroke="#6d28d9" stroke-width="2.2" marker-end="url(#arr)"/>
+  <rect x="500" y="100" width="206" height="134" rx="11" fill="#ecfdf3" stroke="#15803d" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <text x="514" y="128" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="13" font-weight="700" fill="#14532d">③ 后台可视化审阅</text>
+  <rect x="510" y="140" width="186" height="84" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="520" y="160.0" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" font-weight="400" fill="#334155">打开后台「运维」目录</text>
+  <text x="520" y="177.5" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" font-weight="400" fill="#334155">一眼看清延迟/UV/Bug</text>
+  <text x="520" y="195.0" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" font-weight="400" fill="#334155">按日期回溯历史报告</text>
+  <text x="520" y="212.5" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" font-weight="400" fill="#334155">展开查看原始错误样本</text>
+  <line x1="706" y1="167" x2="734" y2="167" stroke="#15803d" stroke-width="2.2" marker-end="url(#arr)"/>
+  <rect x="736" y="100" width="196" height="134" rx="11" fill="#fff8e6" stroke="#d9820b" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <text x="750" y="128" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="13" font-weight="700" fill="#925400">④ 在 Pi 中快速调优</text>
+  <rect x="746" y="140" width="176" height="84" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="756" y="160.0" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" font-weight="400" fill="#334155">!!systemctl 零耗看状态</text>
+  <text x="756" y="177.5" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" font-weight="400" fill="#334155">/ops 模板一键拉取汇总</text>
+  <text x="756" y="195.0" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" font-weight="400" fill="#334155">确认噪音追加白名单</text>
+  <text x="756" y="212.5" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" font-weight="400" fill="#334155">迭代脚本越跑越聪明</text>
+  <path d="M 834 234 L 834 274 L 131 274 L 131 238" fill="none" stroke="#2154e8" stroke-width="2.2" stroke-dasharray="5 4" marker-end="url(#arr-cobalt)"/>
+  <rect x="286" y="256" width="388" height="34" rx="17" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="480" y="277" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="700" fill="#1a3fa8">持续正反馈闭环：把每次人工排查经验沉淀回 known-issues 与 SKILL.md</text>
+
+</svg>
