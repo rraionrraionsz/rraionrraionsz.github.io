@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 436" width="960" height="436" role="img" aria-label="AGY 斜杠命令三层全景：跨端工作流 × CLI 操控 × 自定义扩展">
+  <defs>
+    <pattern id="dotgrid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="11" cy="11" r="1" fill="#cbd5e1" opacity="0.55"/>
+    </pattern>
+    <filter id="cardshadow" x="-10%" y="-20%" width="120%" height="155%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arr-cobalt" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2154e8"/>
+    </marker>
+    <marker id="arr-emerald" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#15803d"/>
+    </marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#6d28d9"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="958" height="434" rx="16" fill="#f8fafd" stroke="#d5dfee" stroke-width="1.5"/>
+  <rect x="2" y="2" width="956" height="432" rx="15" fill="url(#dotgrid)"/>
+
+  <!-- Header -->
+  <rect x="24" y="20" width="6" height="42" rx="3" fill="#6d28d9"/>
+  <text x="42" y="39" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="19" font-weight="700" fill="#0f172a">AGY 斜杠命令三层全景：跨端工作流 × CLI 操控 × 自定义扩展</text>
+  <text x="42" y="59" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12.5" fill="#64748b">输入 / 即可检索内置工作流、终端控制台与本地/插件技能；支持连续串联多个命令按序激活</text>
+  <line x1="24" y1="74" x2="936" y2="74" stroke="#e2e8f0" stroke-width="1.2"/>
+
+  <!-- 1. 跨端 Agent 工作流 -->
+  <rect x="24" y="94" width="288" height="248" rx="12" fill="#eef3ff" stroke="#2154e8" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <rect x="38" y="108" width="260" height="26" rx="13" fill="#2154e8"/>
+  <text x="168" y="125" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12.5" font-weight="700" fill="#ffffff">1. 跨端 Agent 工作流</text>
+  <text x="38" y="153" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12" font-weight="700" fill="#1a3fa8">App / CLI / IDE 扩展</text>
+  <rect x="36" y="164" width="264" height="44" rx="8" fill="#ffffff" stroke="#c7d6fa" stroke-width="1.2"/>
+  <text x="48" y="181" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="700" fill="#0f172a">规划</text>
+  <text xml:space="preserve" x="48" y="199" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="11.5" fill="#334155">/plan  /grill-me</text>
+  <rect x="36" y="214" width="264" height="55" rx="8" fill="#ffffff" stroke="#c7d6fa" stroke-width="1.2"/>
+  <text x="48" y="229" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="700" fill="#0f172a">委派</text>
+  <text xml:space="preserve" x="48" y="245" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="11.5" fill="#334155">/goal  /swarm  /boost</text>
+  <text xml:space="preserve" x="48" y="261" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="11.5" fill="#334155">/teamwork  /browser  /schedule</text>
+  <rect x="36" y="275" width="264" height="55" rx="8" fill="#ffffff" stroke="#c7d6fa" stroke-width="1.2"/>
+  <text x="48" y="295" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="700" fill="#0f172a">旁白与治理</text>
+  <text xml:space="preserve" x="48" y="313" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="11.5" fill="#334155">/btw  /compact  /learn</text>
+  <line x1="168" y1="342" x2="168" y2="368" stroke="#2154e8" stroke-width="2" marker-end="url(#arr-cobalt)"/>
+
+  <!-- 2. CLI 终端操控台 -->
+  <rect x="336" y="94" width="288" height="248" rx="12" fill="#ecfdf3" stroke="#15803d" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <rect x="350" y="108" width="260" height="26" rx="13" fill="#15803d"/>
+  <text x="480" y="125" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12.5" font-weight="700" fill="#ffffff">2. CLI 终端操控台</text>
+  <text x="350" y="153" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12" font-weight="700" fill="#14532d">agy TUI 专属高效面板</text>
+  <rect x="348" y="164" width="264" height="44" rx="8" fill="#ffffff" stroke="#bbf7d0" stroke-width="1.2"/>
+  <text x="360" y="181" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="700" fill="#0f172a">会话</text>
+  <text xml:space="preserve" x="360" y="199" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="11.5" fill="#334155">/resume  /fork  /rewind  /clear</text>
+  <rect x="348" y="214" width="264" height="55" rx="8" fill="#ffffff" stroke="#bbf7d0" stroke-width="1.2"/>
+  <text x="360" y="229" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="700" fill="#0f172a">审查</text>
+  <text xml:space="preserve" x="360" y="245" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="11.5" fill="#334155">/diff  /artifact  /context</text>
+  <text xml:space="preserve" x="360" y="261" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="11.5" fill="#334155">/agents  /tasks</text>
+  <rect x="348" y="275" width="264" height="55" rx="8" fill="#ffffff" stroke="#bbf7d0" stroke-width="1.2"/>
+  <text x="360" y="290" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="700" fill="#0f172a">配置与额度</text>
+  <text xml:space="preserve" x="360" y="306" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="11.5" fill="#334155">/model  /effort  /permissions</text>
+  <text xml:space="preserve" x="360" y="322" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="11.5" fill="#334155">/usage  /voice</text>
+  <line x1="480" y1="342" x2="480" y2="368" stroke="#15803d" stroke-width="2" marker-end="url(#arr-emerald)"/>
+
+  <!-- 3. 自定义技能 & 命令串联 -->
+  <rect x="648" y="94" width="288" height="248" rx="12" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <rect x="662" y="108" width="260" height="26" rx="13" fill="#6d28d9"/>
+  <text x="792" y="125" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12.5" font-weight="700" fill="#ffffff">3. 自定义技能 &amp; 命令串联</text>
+  <text x="662" y="153" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12" font-weight="700" fill="#5b21b6">按需扩展</text>
+  <rect x="660" y="164" width="264" height="44" rx="8" fill="#ffffff" stroke="#ddd6fe" stroke-width="1.2"/>
+  <text x="672" y="181" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="700" fill="#0f172a">自动注册为 /&lt;name&gt;</text>
+  <text x="672" y="199" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="11.5" fill="#334155">.agents/skills/&lt;name&gt;/SKILL.md</text>
+  <rect x="660" y="214" width="264" height="44" rx="8" fill="#ffffff" stroke="#ddd6fe" stroke-width="1.2"/>
+  <text x="672" y="231" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="700" fill="#0f172a">隐藏自定义命令</text>
+  <text x="672" y="249" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="11.5" fill="#334155">disable-slash-command: true</text>
+  <rect x="660" y="264" width="264" height="66" rx="8" fill="#ffffff" stroke="#ddd6fe" stroke-width="1.2"/>
+  <text x="672" y="279" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="700" fill="#0f172a">多命令串联</text>
+  <text x="750" y="279" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="11.5" font-weight="700" fill="#5b21b6">/plan /grill-me</text>
+  <text x="672" y="300" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="700" fill="#0f172a">无头模式禁用展开</text>
+  <text x="672" y="318" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="11.5" fill="#334155">--disable-slash-commands</text>
+  <line x1="792" y1="342" x2="792" y2="368" stroke="#6d28d9" stroke-width="2" marker-end="url(#arr-purple)"/>
+
+  <!-- Summary -->
+  <rect x="24" y="372" width="912" height="44" rx="11" fill="#0f172a" filter="url(#cardshadow)"/>
+  <text x="480" y="398" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12.5" font-weight="700" fill="#f8fafc">提示：/model &lt;模型&gt; &lt;任务&gt; 支持单次临时切换模型不改默认；/skills reload 随时热重载本地自定义斜杠命令</text>
+</svg>
