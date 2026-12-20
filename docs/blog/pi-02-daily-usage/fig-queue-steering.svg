@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 434" width="960" height="434" role="img" aria-label="运行中纠偏：Steering 实时转向 vs Follow-up 排队机制">
+  <defs>
+    <pattern id="dotgrid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="11" cy="11" r="1" fill="#cbd5e1" opacity="0.55"/>
+    </pattern>
+    <filter id="cardshadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#475569"/>
+    </marker>
+    <marker id="arr-cobalt" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2154e8"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#d9820b"/>
+    </marker>
+    <marker id="arr-coral" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#d94f47"/>
+    </marker>
+    <marker id="arr-emerald" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#15803d"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="958" height="432" rx="16" fill="#f8fafd" stroke="#d5dfee" stroke-width="1.5"/>
+  <rect x="2" y="2" width="956" height="430" rx="15" fill="url(#dotgrid)"/>
+  <!-- Header bar -->
+  <rect x="24" y="20" width="6" height="42" rx="3" fill="#2154e8"/>
+  <text x="42" y="39" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="19" font-weight="700" fill="#0f172a">运行中纠偏：Steering 实时转向 vs Follow-up 排队机制</text>
+  <text x="42" y="59" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12.5" fill="#64748b">不必干等 AI 跑完或暴力杀进程，用好 Enter、Alt+Enter 和 Esc 掌控运行节奏</text>
+  <line x1="24" y1="74" x2="936" y2="74" stroke="#e2e8f0" stroke-width="1.2"/>
+  <rect x="28" y="96" width="904" height="110" rx="11" fill="#fff8e6" stroke="#d9820b" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <rect x="44" y="108" width="224" height="24" rx="12.0" fill="#d9820b"/>
+  <text x="156.0" y="124.025" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="700" fill="#ffffff">场景 A：Steering 实时转向（Enter）</text>
+  <text x="280" y="125" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12" font-weight="600" fill="#925400">适用：发现 AI 方向跑偏，想在当前回合结束后立刻插队纠正</text>
+  <rect x="44" y="146" width="175" height="48" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="54" y="166" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12" font-weight="700" fill="#0f172a">Turn 1 执行中</text>
+  <text x="54" y="184" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" font-weight="400" fill="#475569">正在读文件/跑工具</text>
+  <line x1="219" y1="170" x2="244" y2="170" stroke="#d9820b" stroke-width="2" marker-end="url(#arr-amber)"/>
+  <rect x="246" y="146" width="185" height="48" rx="8" fill="#fff1f0" stroke="#d94f47" stroke-width="1.5"/>
+  <text x="256" y="166" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12" font-weight="700" fill="#0f172a">你按下 Enter 发送纠偏</text>
+  <text x="256" y="184" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" font-weight="400" fill="#475569">“先别改 API，先补测试”</text>
+  <line x1="431" y1="170" x2="456" y2="170" stroke="#d9820b" stroke-width="2" marker-end="url(#arr-amber)"/>
+  <rect x="458" y="146" width="195" height="48" rx="8" fill="#fff8e6" stroke="#d9820b" stroke-width="1.5"/>
+  <text x="468" y="166" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12" font-weight="700" fill="#0f172a">当前工具收尾后立即切入</text>
+  <text x="468" y="184" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" font-weight="400" fill="#475569">未执行的旧工具被跳过</text>
+  <line x1="653" y1="170" x2="678" y2="170" stroke="#d9820b" stroke-width="2" marker-end="url(#arr-amber)"/>
+  <rect x="680" y="146" width="232" height="48" rx="8" fill="#ecfdf3" stroke="#15803d" stroke-width="1.5"/>
+  <text x="690" y="166" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12" font-weight="700" fill="#0f172a">Turn 2 立刻按新指示执行</text>
+  <text x="690" y="184" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" font-weight="400" fill="#475569">无需等完整任务跑完</text>
+  <rect x="28" y="224" width="904" height="110" rx="11" fill="#eef3ff" stroke="#2154e8" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <rect x="44" y="236" width="256" height="24" rx="12.0" fill="#2154e8"/>
+  <text x="172.0" y="252.025" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="700" fill="#ffffff">场景 B：Follow-up 排队跟进（Alt+Enter）</text>
+  <text x="312" y="253" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12" font-weight="600" fill="#1a3fa8">适用：当前任务没问题，提前把下一步任务放进队列，做完自动衔接</text>
+  <rect x="44" y="274" width="175" height="48" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="54" y="294" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12" font-weight="700" fill="#0f172a">Turn 1..N 正常推进</text>
+  <text x="54" y="312" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" font-weight="400" fill="#475569">不被打断，完成全部修改</text>
+  <line x1="219" y1="298" x2="244" y2="298" stroke="#2154e8" stroke-width="2" marker-end="url(#arr-cobalt)"/>
+  <rect x="246" y="274" width="185" height="48" rx="8" fill="#eef3ff" stroke="#2154e8" stroke-width="1.5"/>
+  <text x="256" y="294" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12" font-weight="700" fill="#0f172a">你按 Alt+Enter 提前排队</text>
+  <text x="256" y="312" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" font-weight="400" fill="#475569">“跑完测试顺便写 CHANGELOG”</text>
+  <line x1="431" y1="298" x2="456" y2="298" stroke="#2154e8" stroke-width="2" marker-end="url(#arr-cobalt)"/>
+  <rect x="458" y="274" width="195" height="48" rx="8" fill="#edf7fc" stroke="#2b7ea6" stroke-width="1.5"/>
+  <text x="468" y="294" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12" font-weight="700" fill="#0f172a">等待当前待办全部结束</text>
+  <text x="468" y="312" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" font-weight="400" fill="#475569">消息静候在 Follow-up 队列</text>
+  <line x1="653" y1="298" x2="678" y2="298" stroke="#2154e8" stroke-width="2" marker-end="url(#arr-cobalt)"/>
+  <rect x="680" y="274" width="232" height="48" rx="8" fill="#ecfdf3" stroke="#15803d" stroke-width="1.5"/>
+  <text x="690" y="294" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12" font-weight="700" fill="#0f172a">自动拉起下一轮任务</text>
+  <text x="690" y="312" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" font-weight="400" fill="#475569">无缝连续执行，省去守候</text>
+  <rect x="28" y="352" width="904" height="62" rx="11" fill="#fff1f0" stroke="#d94f47" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <rect x="44" y="370" width="152" height="24" rx="12.0" fill="#d94f47"/>
+  <text x="120.0" y="386.025" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="700" fill="#ffffff">紧急刹车：Esc 中断</text>
+  <text x="212" y="379" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12" font-weight="600" fill="#7f1d1d">按 Esc 立即中止当前推理或工具执行；已排队但未发出的 Steering / Follow-up 消息会自动退回编辑器，不会丢失！</text>
+  <text x="212" y="399" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="400" fill="#475569">提示：可在 /settings 中配置 steeringMode 与 followUpMode（one-at-a-time 逐条发送 或 all 合并发送）。</text>
+
+</svg>

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 474" width="960" height="474" role="img" aria-label="Pi 终端交互界面解剖与高频输入语法">
+  <defs>
+    <pattern id="dotgrid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="11" cy="11" r="1" fill="#cbd5e1" opacity="0.55"/>
+    </pattern>
+    <filter id="cardshadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#475569"/>
+    </marker>
+    <marker id="arr-cobalt" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2154e8"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#d9820b"/>
+    </marker>
+    <marker id="arr-coral" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#d94f47"/>
+    </marker>
+    <marker id="arr-emerald" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#15803d"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="958" height="472" rx="16" fill="#f8fafd" stroke="#d5dfee" stroke-width="1.5"/>
+  <rect x="2" y="2" width="956" height="470" rx="15" fill="url(#dotgrid)"/>
+  <!-- Header bar -->
+  <rect x="24" y="20" width="6" height="42" rx="3" fill="#2154e8"/>
+  <text x="42" y="39" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="19" font-weight="700" fill="#0f172a">Pi 终端交互界面解剖与高频输入语法</text>
+  <text x="42" y="59" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12.5" fill="#64748b">一图看懂对话流、工具输出、编辑器四大前缀语法（@ / ! !!）及状态栏快捷控制</text>
+  <line x1="24" y1="74" x2="936" y2="74" stroke="#e2e8f0" stroke-width="1.2"/>
+  <rect x="28" y="94" width="560" height="356" rx="12" fill="#0f172a" stroke="#334155" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <circle cx="48" cy="112" r="5" fill="#f08f88"/><circle cx="65" cy="112" r="5" fill="#f1be58"/><circle cx="82" cy="112" r="5" fill="#4ade80"/>
+  <text x="308" y="116" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, Menlo, 'WenQuanYi Zen Hei Mono', monospace" font-size="12" font-weight="400" fill="#94a3b8">pi — ~/workspace/my-app</text>
+  <line x1="28" y1="128" x2="588" y2="128" stroke="#1e293b" stroke-width="1"/>
+  <rect x="42" y="138" width="532" height="176" rx="8" fill="#172033" stroke="#26344f"/>
+  <text x="54" y="158" text-anchor="start" font-family="'JetBrains Mono', 'Fira Code', Consolas, Menlo, 'WenQuanYi Zen Hei Mono', monospace" font-size="12" font-weight="400" fill="#93c5fd">▶ [用户] 请排查 @src/auth.ts 的登录超时问题</text>
+  <text x="54" y="180" text-anchor="start" font-family="'JetBrains Mono', 'Fira Code', Consolas, Menlo, 'WenQuanYi Zen Hei Mono', monospace" font-size="11.5" font-weight="400" fill="#f1be58">◆ [思考] 检查 token 校验逻辑与超时期限...</text>
+  <text x="54" y="202" text-anchor="start" font-family="'JetBrains Mono', 'Fira Code', Consolas, Menlo, 'WenQuanYi Zen Hei Mono', monospace" font-size="11.5" font-weight="400" fill="#6ee7b7">⚙ read src/auth.ts (lines 1-80)  ✓ 120ms</text>
+  <text x="54" y="224" text-anchor="start" font-family="'JetBrains Mono', 'Fira Code', Consolas, Menlo, 'WenQuanYi Zen Hei Mono', monospace" font-size="11.5" font-weight="400" fill="#6ee7b7">⚙ edit src/auth.ts  (+3 / -1 lines)  ✓</text>
+  <text x="54" y="246" text-anchor="start" font-family="'JetBrains Mono', 'Fira Code', Consolas, Menlo, 'WenQuanYi Zen Hei Mono', monospace" font-size="11.5" font-weight="400" fill="#6ee7b7">⚙ bash npm test  → 18 passed (0 failed)</text>
+  <text x="54" y="272" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="400" fill="#e2e8f0">✓ 已定位根因：JWT exp 按毫秒而非秒比较，现已修复并</text>
+  <text x="54" y="290" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="400" fill="#94a3b8">  通过全部 18 项单元测试。按 Ctrl+O 可折叠/展开工具输出。</text>
+  <rect x="42" y="324" width="532" height="72" rx="8" fill="#1e293b" stroke="#446cff" stroke-width="1.5"/>
+  <text x="54" y="346" text-anchor="start" font-family="'JetBrains Mono', 'Fira Code', Consolas, Menlo, 'WenQuanYi Zen Hei Mono', monospace" font-size="11.5" font-weight="400" fill="#f8fafc">&gt; /compact  |  @文件补全  |  !git status  |  !!私密命令</text>
+  <text x="54" y="368" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" font-weight="400" fill="#94a3b8">  Shift+Enter 换行 · Enter 发送/转向 · Alt+Enter 排队跟进</text>
+  <text x="54" y="386" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" font-weight="400" fill="#94a3b8">  Ctrl+V 粘贴剪贴板图片 · Tab 自动补全命令与文件路径</text>
+  <rect x="42" y="406" width="532" height="30" rx="6" fill="#0b1125" stroke="#26344f"/>
+  <text x="54" y="425" text-anchor="start" font-family="'JetBrains Mono', 'Fira Code', Consolas, Menlo, 'WenQuanYi Zen Hei Mono', monospace" font-size="11" font-weight="400" fill="#7dd3fc">claude-sonnet  |  thinking: medium  |  ctx 24k/200k  |  $0.04</text>
+  <rect x="616" y="138" width="316" height="108" rx="10" fill="#eef3ff" stroke="#2154e8" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <text x="630" y="162" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="13" font-weight="700" fill="#1a3fa8">① 流式输出与工具区块</text>
+  <text x="630" y="182" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="400" fill="#334155">• Ctrl+O 切换工具详情展开/折叠</text>
+  <text x="630" y="199" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="400" fill="#334155">• Ctrl+T 切换思考过程显示/隐藏</text>
+  <text x="630" y="216" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="400" fill="#334155">• Ctrl+G 打开外部编辑器编写长文本</text>
+  <text x="630" y="233" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="400" fill="#334155">• 全部对话可 /export 导出为 HTML</text>
+  <line x1="616" y1="192.0" x2="588" y2="192.0" stroke="#2154e8" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="616" y="260" width="316" height="108" rx="10" fill="#fff8e6" stroke="#d9820b" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <text x="630" y="284" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="13" font-weight="700" fill="#925400">② 富输入编辑器语法</text>
+  <text x="630" y="304" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="400" fill="#334155">• @path 模糊搜索并附加文件内容</text>
+  <text x="630" y="321" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="400" fill="#334155">• /cmd 调用内置命令或 Prompt 模板</text>
+  <text x="630" y="338" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="400" fill="#334155">• !cmd 运行 Shell 并把输出送入上下文</text>
+  <text x="630" y="355" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="400" fill="#334155">• !!cmd 仅本地运行，不发给大模型</text>
+  <line x1="616" y1="314.0" x2="588" y2="314.0" stroke="#d9820b" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="616" y="382" width="316" height="68" rx="10" fill="#ecfdf3" stroke="#15803d" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <text x="630" y="406" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="13" font-weight="700" fill="#14532d">③ 底部状态栏（Footer）</text>
+  <text x="630" y="426" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="400" fill="#334155">• Ctrl+L 选模型 · Ctrl+P 循环切换模型</text>
+  <text x="630" y="443" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="400" fill="#334155">• Shift+Tab 快速切换思考深度等级</text>
+  <line x1="616" y1="416.0" x2="588" y2="416.0" stroke="#15803d" stroke-width="2" marker-end="url(#arr)"/>
+
+</svg>

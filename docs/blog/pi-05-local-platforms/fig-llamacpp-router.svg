@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 366" width="960" height="366" role="img" aria-label="Pi + llama.cpp Router + NVIDIA RTX 本地推理架构">
+  <defs>
+    <pattern id="dotgrid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="11" cy="11" r="1" fill="#cbd5e1" opacity="0.55"/>
+    </pattern>
+    <filter id="cardshadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#475569"/>
+    </marker>
+    <marker id="arr-cobalt" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2154e8"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#d9820b"/>
+    </marker>
+    <marker id="arr-coral" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#d94f47"/>
+    </marker>
+    <marker id="arr-emerald" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#15803d"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="958" height="364" rx="16" fill="#f8fafd" stroke="#d5dfee" stroke-width="1.5"/>
+  <rect x="2" y="2" width="956" height="362" rx="15" fill="url(#dotgrid)"/>
+  <!-- Header bar -->
+  <rect x="24" y="20" width="6" height="42" rx="3" fill="#2154e8"/>
+  <text x="42" y="39" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="19" font-weight="700" fill="#0f172a">Pi + llama.cpp Router + NVIDIA RTX 本地推理架构</text>
+  <text x="42" y="59" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12.5" fill="#64748b">通过 llama-server 路由模式统一管理多款本地 GGUF 模型，实现自动按需显存调度与完全离线编码</text>
+  <line x1="24" y1="74" x2="936" y2="74" stroke="#e2e8f0" stroke-width="1.2"/>
+  <rect x="28" y="104" width="210" height="236" rx="12" fill="#eef3ff" stroke="#2154e8" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <rect x="44" y="118" width="132" height="24" rx="12.0" fill="#2154e8"/>
+  <text x="110.0" y="134.025" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="700" fill="#ffffff">Pi 客户端</text>
+  <text x="44" y="162" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="400" fill="#334155">/login llama.cpp 绑定端点</text>
+  <text x="44" y="181" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="400" fill="#334155">或 models.json 自定义覆写</text>
+  <text x="44" y="200" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="400" fill="#334155">默认连接本地路由端口：</text>
+  <text x="44" y="219" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="400" fill="#334155">http://127.0.0.1:8080</text>
+  <text x="44" y="238" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="400" fill="#334155"></text>
+  <text x="44" y="257" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="400" fill="#334155">• /llama 加载/下载/卸载模型</text>
+  <text x="44" y="276" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="400" fill="#334155">• Ctrl+L 选模 · Shift+Tab 思考</text>
+  <text x="44" y="295" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="400" fill="#334155">• 支持 classifier 决策模型</text>
+  <line x1="238" y1="222" x2="286" y2="222" stroke="#2154e8" stroke-width="2.4" marker-end="url(#arr-cobalt)"/>
+  <text x="262" y="208" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.5" font-weight="700" fill="#2154e8">Router API</text>
+  <rect x="292" y="104" width="290" height="236" rx="12" fill="#fff8e6" stroke="#d9820b" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <rect x="308" y="118" width="226" height="24" rx="12.0" fill="#d9820b"/>
+  <text x="421.0" y="134.025" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="700" fill="#ffffff">llama-server（Router 模式）</text>
+  <text x="308" y="162" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="400" fill="#334155">llama-server（不传 -m/--model）</text>
+  <text x="308" y="181" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="400" fill="#334155"></text>
+  <text x="308" y="200" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="400" fill="#334155">核心优势：</text>
+  <text x="308" y="219" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="400" fill="#334155">• 单端口同时托管多个 GGUF 模型</text>
+  <text x="308" y="238" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="400" fill="#334155">• 按请求自动加载/卸载显存（LRU）</text>
+  <text x="308" y="257" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="400" fill="#334155">• 通过 /props 同步思考等级映射</text>
+  <text x="308" y="276" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="400" fill="#334155">• 支持 /v1/systemone 分类决策路由</text>
+  <text x="308" y="295" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="400" fill="#334155">• 支持 NVIDIA RTX 官方配方转 .ini</text>
+  <rect x="632" y="104" width="300" height="68" rx="10" fill="#ecfdf3" stroke="#15803d" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <text x="648" y="130" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12" font-weight="700" fill="#14532d">主力编码模型（如 Qwen/GLM/GPT-OSS）</text>
+  <text x="648" y="152" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" font-weight="400" fill="#475569">大上下文窗口 + 工具调用 + 思考等级</text>
+  <path d="M 582 222 C 606 222, 606 138, 628 138" fill="none" stroke="#15803d" stroke-width="1.8" marker-end="url(#arr)"/>
+  <rect x="632" y="188" width="300" height="68" rx="10" fill="#edf7fc" stroke="#2b7ea6" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <text x="648" y="214" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12" font-weight="700" fill="#1d5b7a">轻量分类/摘要模型</text>
+  <text x="648" y="236" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" font-weight="400" fill="#475569">毫秒级响应 · 负责会话压缩与辅助决策</text>
+  <path d="M 582 222 C 606 222, 606 222, 628 222" fill="none" stroke="#2b7ea6" stroke-width="1.8" marker-end="url(#arr)"/>
+  <rect x="632" y="272" width="300" height="68" rx="10" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <text x="648" y="298" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12" font-weight="700" fill="#4c1d95">NVIDIA RTX 加速层（CUDA / FlashAttn）</text>
+  <text x="648" y="320" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" font-weight="400" fill="#475569">KV Cache 量化 + 最大化显存吞吐</text>
+  <path d="M 582 222 C 606 222, 606 306, 628 306" fill="none" stroke="#6d28d9" stroke-width="1.8" marker-end="url(#arr)"/>
+
+</svg>

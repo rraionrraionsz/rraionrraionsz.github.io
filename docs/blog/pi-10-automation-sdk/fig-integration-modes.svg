@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 394" width="960" height="394" role="img" aria-label="Pi 四种自动化与嵌入式集成模式选型对比">
+  <defs>
+    <pattern id="dotgrid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="11" cy="11" r="1" fill="#cbd5e1" opacity="0.55"/>
+    </pattern>
+    <filter id="cardshadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#475569"/>
+    </marker>
+    <marker id="arr-cobalt" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2154e8"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#d9820b"/>
+    </marker>
+    <marker id="arr-coral" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#d94f47"/>
+    </marker>
+    <marker id="arr-emerald" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#15803d"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="958" height="392" rx="16" fill="#f8fafd" stroke="#d5dfee" stroke-width="1.5"/>
+  <rect x="2" y="2" width="956" height="390" rx="15" fill="url(#dotgrid)"/>
+  <!-- Header bar -->
+  <rect x="24" y="20" width="6" height="42" rx="3" fill="#2154e8"/>
+  <text x="42" y="39" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="19" font-weight="700" fill="#0f172a">Pi 四种自动化与嵌入式集成模式选型对比</text>
+  <text x="42" y="59" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12.5" fill="#64748b">所有模式共享同一套 Agent 循环与会话引擎：从一行 Shell 脚本平滑演进到原生 SDK 产品集成</text>
+  <line x1="24" y1="74" x2="936" y2="74" stroke="#e2e8f0" stroke-width="1.2"/>
+  <rect x="28" y="96" width="214" height="274" rx="12" fill="#eef3ff" stroke="#2154e8" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <rect x="28" y="96" width="214" height="8" rx="4" fill="#2154e8"/>
+  <text x="42" y="128" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="14" font-weight="700" fill="#1a3fa8">Print 模式</text>
+  <text x="42" y="148" text-anchor="start" font-family="'JetBrains Mono', 'Fira Code', Consolas, Menlo, 'WenQuanYi Zen Hei Mono', monospace" font-size="11" font-weight="400" fill="#334155">pi -p "..."</text>
+  <rect x="42" y="160" width="186" height="22" rx="11.0" fill="#2154e8"/>
+  <text x="135.0" y="174.675" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.5" font-weight="700" fill="#ffffff">单次脚本 · CI 流水线</text>
+  <rect x="38" y="194" width="194" height="164" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="48" y="216" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" font-weight="700" fill="#0f172a">• 输入：</text>
+  <text x="56" y="232" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.5" font-weight="400" fill="#475569">命令行参数或管道 stdin</text>
+  <text x="48" y="253" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" font-weight="700" fill="#0f172a">• 输出：</text>
+  <text x="56" y="269" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.5" font-weight="400" fill="#475569">最终回答纯文本到 stdout</text>
+  <text x="48" y="290" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" font-weight="700" fill="#0f172a">• 会话：</text>
+  <text x="56" y="306" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.5" font-weight="400" fill="#475569">适合 --no-session 一次性任务</text>
+  <text x="48" y="327" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" font-weight="700" fill="#0f172a">• 门槛：</text>
+  <text x="56" y="343" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.5" font-weight="400" fill="#475569">最低（1 行 Shell 搞定）</text>
+  <rect x="258" y="96" width="214" height="274" rx="12" fill="#edf7fc" stroke="#2b7ea6" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <rect x="258" y="96" width="214" height="8" rx="4" fill="#2b7ea6"/>
+  <text x="272" y="128" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="14" font-weight="700" fill="#1d5b7a">JSON 事件流</text>
+  <text x="272" y="148" text-anchor="start" font-family="'JetBrains Mono', 'Fira Code', Consolas, Menlo, 'WenQuanYi Zen Hei Mono', monospace" font-size="11" font-weight="400" fill="#334155">pi --mode json -p</text>
+  <rect x="272" y="160" width="186" height="22" rx="11.0" fill="#2b7ea6"/>
+  <text x="365.0" y="174.675" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.5" font-weight="700" fill="#ffffff">日志采集 · 实时进度解析</text>
+  <rect x="268" y="194" width="194" height="164" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="278" y="216" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" font-weight="700" fill="#0f172a">• 输入：</text>
+  <text x="286" y="232" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.5" font-weight="400" fill="#475569">单次 Prompt 启动运行</text>
+  <text x="278" y="253" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" font-weight="700" fill="#0f172a">• 输出：</text>
+  <text x="286" y="269" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.5" font-weight="400" fill="#475569">stdout 逐行发射 JSONL 事件</text>
+  <text x="278" y="290" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" font-weight="700" fill="#0f172a">• 能力：</text>
+  <text x="286" y="306" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.5" font-weight="400" fill="#475569">实时追踪思考、工具与用量</text>
+  <text x="278" y="327" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" font-weight="700" fill="#0f172a">• 门槛：</text>
+  <text x="286" y="343" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.5" font-weight="400" fill="#475569">低（任意语言按行 parse JSON）</text>
+  <rect x="488" y="96" width="214" height="274" rx="12" fill="#fff8e6" stroke="#d9820b" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <rect x="488" y="96" width="214" height="8" rx="4" fill="#d9820b"/>
+  <text x="502" y="128" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="14" font-weight="700" fill="#925400">RPC 控制模式</text>
+  <text x="502" y="148" text-anchor="start" font-family="'JetBrains Mono', 'Fira Code', Consolas, Menlo, 'WenQuanYi Zen Hei Mono', monospace" font-size="11" font-weight="400" fill="#334155">pi --mode rpc</text>
+  <rect x="502" y="160" width="186" height="22" rx="11.0" fill="#d9820b"/>
+  <text x="595.0" y="174.675" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.5" font-weight="700" fill="#ffffff">跨语言 IDE / 桌面 / Web 壳</text>
+  <rect x="498" y="194" width="194" height="164" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="508" y="216" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" font-weight="700" fill="#0f172a">• 通信：</text>
+  <text x="516" y="232" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.5" font-weight="400" fill="#475569">stdin 发命令 ↔ stdout 收响应/事件</text>
+  <text x="508" y="253" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" font-weight="700" fill="#0f172a">• 能力：</text>
+  <text x="516" y="269" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.5" font-weight="400" fill="#475569">长驻进程、多轮交互、支持 UI 代理</text>
+  <text x="508" y="290" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" font-weight="700" fill="#0f172a">• 语言：</text>
+  <text x="516" y="306" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.5" font-weight="400" fill="#475569">Python / Go / Rust / Swift 皆可</text>
+  <text x="508" y="327" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" font-weight="700" fill="#0f172a">• 门槛：</text>
+  <text x="516" y="343" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.5" font-weight="400" fill="#475569">中（处理 LF 分隔 JSONL 协议）</text>
+  <rect x="718" y="96" width="214" height="274" rx="12" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <rect x="718" y="96" width="214" height="8" rx="4" fill="#6d28d9"/>
+  <text x="732" y="128" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="14" font-weight="700" fill="#4c1d95">TypeScript SDK</text>
+  <text x="732" y="148" text-anchor="start" font-family="'JetBrains Mono', 'Fira Code', Consolas, Menlo, 'WenQuanYi Zen Hei Mono', monospace" font-size="11" font-weight="400" fill="#334155">createAgentSession()</text>
+  <rect x="732" y="160" width="186" height="22" rx="11.0" fill="#6d28d9"/>
+  <text x="825.0" y="174.675" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.5" font-weight="700" fill="#ffffff">Node.js / TS 应用原生内嵌</text>
+  <rect x="728" y="194" width="194" height="164" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="738" y="216" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" font-weight="700" fill="#0f172a">• 运行：</text>
+  <text x="746" y="232" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.5" font-weight="400" fill="#475569">同进程直接调用，零子进程开销</text>
+  <text x="738" y="253" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" font-weight="700" fill="#0f172a">• 能力：</text>
+  <text x="746" y="269" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.5" font-weight="400" fill="#475569">完全自定义认证、模型、存储与扩展</text>
+  <text x="738" y="290" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" font-weight="700" fill="#0f172a">• 体验：</text>
+  <text x="746" y="306" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.5" font-weight="400" fill="#475569">强类型 TypeScript API + 事件订阅</text>
+  <text x="738" y="327" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" font-weight="700" fill="#0f172a">• 门槛：</text>
+  <text x="746" y="343" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.5" font-weight="400" fill="#475569">开发者首选（深度产品化嵌入）</text>
+
+</svg>

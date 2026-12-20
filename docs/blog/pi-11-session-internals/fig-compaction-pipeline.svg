@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 424" width="960" height="424" role="img" aria-label="上下文自动压缩（Compaction）与分支摘要处理管线">
+  <defs>
+    <pattern id="dotgrid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="11" cy="11" r="1" fill="#cbd5e1" opacity="0.55"/>
+    </pattern>
+    <filter id="cardshadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#475569"/>
+    </marker>
+    <marker id="arr-cobalt" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2154e8"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#d9820b"/>
+    </marker>
+    <marker id="arr-coral" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#d94f47"/>
+    </marker>
+    <marker id="arr-emerald" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#15803d"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="958" height="422" rx="16" fill="#f8fafd" stroke="#d5dfee" stroke-width="1.5"/>
+  <rect x="2" y="2" width="956" height="420" rx="15" fill="url(#dotgrid)"/>
+  <!-- Header bar -->
+  <rect x="24" y="20" width="6" height="42" rx="3" fill="#2154e8"/>
+  <text x="42" y="39" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="19" font-weight="700" fill="#0f172a">上下文自动压缩（Compaction）与分支摘要处理管线</text>
+  <text x="42" y="59" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12.5" fill="#64748b">在不丢失原始 JSONL 记录的前提下，通过安全切分点与六段式结构化摘要实现长会话“无限续航”</text>
+  <line x1="24" y1="74" x2="936" y2="74" stroke="#e2e8f0" stroke-width="1.2"/>
+  <rect x="28" y="96" width="198" height="232" rx="12" fill="#eef3ff" stroke="#2154e8" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <rect x="42" y="110" width="170" height="24" rx="12.0" fill="#2154e8"/>
+  <text x="127.0" y="126.025" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="700" fill="#ffffff">1. 触发检测</text>
+  <rect x="38" y="146" width="178" height="170" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="48" y="168" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.3" font-weight="400" fill="#334155">自动触发条件：</text>
+  <text x="48" y="188" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.3" font-weight="400" fill="#334155">contextTokens &gt;</text>
+  <text x="48" y="208" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.3" font-weight="400" fill="#334155">contextWindow -</text>
+  <text x="48" y="228" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.3" font-weight="400" fill="#334155">reserveTokens</text>
+  <text x="48" y="248" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.3" font-weight="400" fill="#334155"></text>
+  <text x="48" y="268" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.3" font-weight="400" fill="#334155">或用户执行 /compact</text>
+  <text x="48" y="288" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.3" font-weight="400" fill="#334155">或扩展调 ctx.compact()</text>
+  <line x1="226" y1="212" x2="252" y2="212" stroke="#2154e8" stroke-width="2.2" marker-end="url(#arr)"/>
+  <rect x="254" y="96" width="214" height="232" rx="12" fill="#fff8e6" stroke="#d9820b" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <rect x="268" y="110" width="186" height="24" rx="12.0" fill="#d9820b"/>
+  <text x="361.0" y="126.025" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="700" fill="#ffffff">2. 寻找安全切分点</text>
+  <rect x="264" y="146" width="194" height="170" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="274" y="168" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.3" font-weight="400" fill="#334155">从末尾倒推保留约</text>
+  <text x="274" y="188" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.3" font-weight="400" fill="#334155">keepRecentTokens 原文；</text>
+  <text x="274" y="208" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.3" font-weight="400" fill="#334155"></text>
+  <text x="274" y="228" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.3" font-weight="400" fill="#334155">严格切分规则：</text>
+  <text x="274" y="248" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.3" font-weight="400" fill="#334155">• 落在完整用户/助手边界</text>
+  <text x="274" y="268" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.3" font-weight="400" fill="#334155">• 绝不割裂 toolCall 与</text>
+  <text x="274" y="288" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.3" font-weight="400" fill="#334155">  对应的 toolResult！</text>
+  <line x1="468" y1="212" x2="494" y2="212" stroke="#d9820b" stroke-width="2.2" marker-end="url(#arr)"/>
+  <rect x="496" y="96" width="214" height="232" rx="12" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <rect x="510" y="110" width="186" height="24" rx="12.0" fill="#6d28d9"/>
+  <text x="603.0" y="126.025" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="700" fill="#ffffff">3. 生成结构化摘要</text>
+  <rect x="506" y="146" width="194" height="170" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="516" y="168" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.3" font-weight="400" fill="#334155">调用模型汇总旧段内容：</text>
+  <text x="516" y="188" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.3" font-weight="400" fill="#334155">• Goal（核心目标）</text>
+  <text x="516" y="208" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.3" font-weight="400" fill="#334155">• Constraints（约束偏好）</text>
+  <text x="516" y="228" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.3" font-weight="400" fill="#334155">• Progress（已完成/进行中）</text>
+  <text x="516" y="248" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.3" font-weight="400" fill="#334155">• Key Decisions（关键决策）</text>
+  <text x="516" y="268" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.3" font-weight="400" fill="#334155">• Next Steps（下一步）</text>
+  <text x="516" y="288" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.3" font-weight="400" fill="#334155">• 自动追踪读写文件清单</text>
+  <line x1="710" y1="212" x2="736" y2="212" stroke="#6d28d9" stroke-width="2.2" marker-end="url(#arr)"/>
+  <rect x="738" y="96" width="194" height="232" rx="12" fill="#ecfdf3" stroke="#15803d" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <rect x="752" y="110" width="166" height="24" rx="12.0" fill="#15803d"/>
+  <text x="835.0" y="126.025" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="700" fill="#ffffff">4. 写回与扩展钩子</text>
+  <rect x="748" y="146" width="174" height="170" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="758" y="168" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.3" font-weight="400" fill="#334155">追加 compaction 条目</text>
+  <text x="758" y="188" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.3" font-weight="400" fill="#334155">(含 firstKeptEntryId)；</text>
+  <text x="758" y="208" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.3" font-weight="400" fill="#334155"></text>
+  <text x="758" y="228" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.3" font-weight="400" fill="#334155">原始历史完整留存！</text>
+  <text x="758" y="248" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.3" font-weight="400" fill="#334155">扩展可通过：</text>
+  <text x="758" y="268" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.3" font-weight="400" fill="#334155">session_before_compact</text>
+  <text x="758" y="288" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.3" font-weight="400" fill="#334155">接管或定制摘要策略</text>
+  <rect x="28" y="346" width="904" height="58" rx="10" fill="#edf7fc" stroke="#2b7ea6" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <text x="46" y="370" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12" font-weight="700" fill="#1d5b7a">分支摘要（Branch Summarization）同理：当你用 /tree 离开一条分支时，Pi 可自动把离开分支的探索结论压缩成</text>
+  <text x="46" y="391" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12" font-weight="400" fill="#334155">一条 branch_summary 节点挂到新分支起点，让你在新方向上既不丢经验、又不背负旧分支的冗余 Token！</text>
+
+</svg>

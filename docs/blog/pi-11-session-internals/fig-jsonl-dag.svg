@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 434" width="960" height="434" role="img" aria-label="JSONL 会话文件 parentId 链式树结构与活跃上下文重建">
+  <defs>
+    <pattern id="dotgrid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="11" cy="11" r="1" fill="#cbd5e1" opacity="0.55"/>
+    </pattern>
+    <filter id="cardshadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#475569"/>
+    </marker>
+    <marker id="arr-cobalt" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2154e8"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#d9820b"/>
+    </marker>
+    <marker id="arr-coral" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#d94f47"/>
+    </marker>
+    <marker id="arr-emerald" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#15803d"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="958" height="432" rx="16" fill="#f8fafd" stroke="#d5dfee" stroke-width="1.5"/>
+  <rect x="2" y="2" width="956" height="430" rx="15" fill="url(#dotgrid)"/>
+  <!-- Header bar -->
+  <rect x="24" y="20" width="6" height="42" rx="3" fill="#2154e8"/>
+  <text x="42" y="39" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="19" font-weight="700" fill="#0f172a">JSONL 会话文件 parentId 链式树结构与活跃上下文重建</text>
+  <text x="42" y="59" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12.5" fill="#64748b">磁盘上是一行一条的纯文本日志，加载到内存后沿 parentId 瞬间还原完整分支树并精准装配模型消息数组</text>
+  <line x1="24" y1="74" x2="936" y2="74" stroke="#e2e8f0" stroke-width="1.2"/>
+  <rect x="28" y="94" width="434" height="320" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <rect x="44" y="108" width="240" height="22" rx="11.0" fill="#475569"/>
+  <text x="164.0" y="123.025" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="700" fill="#ffffff">磁盘存储：只追加 JSONL 文件（v3）</text>
+  <text x="42" y="148" text-anchor="start" font-family="'JetBrains Mono', 'Fira Code', Consolas, Menlo, 'WenQuanYi Zen Hei Mono', monospace" font-size="10.2" font-weight="400" fill="#475569">L1  {"type":"session","version":3,"id":"s1",...}</text>
+  <text x="42" y="171" text-anchor="start" font-family="'JetBrains Mono', 'Fira Code', Consolas, Menlo, 'WenQuanYi Zen Hei Mono', monospace" font-size="10.2" font-weight="400" fill="#1e293b">L2  {"type":"message","id":"e1","parentId":null,...}</text>
+  <text x="42" y="194" text-anchor="start" font-family="'JetBrains Mono', 'Fira Code', Consolas, Menlo, 'WenQuanYi Zen Hei Mono', monospace" font-size="10.2" font-weight="400" fill="#1e293b">L3  {"type":"message","id":"e2","parentId":"e1",...}</text>
+  <text x="42" y="217" text-anchor="start" font-family="'JetBrains Mono', 'Fira Code', Consolas, Menlo, 'WenQuanYi Zen Hei Mono', monospace" font-size="10.2" font-weight="400" fill="#2b7ea6">L4  {"type":"model_change","id":"e3","parentId":"e2"}</text>
+  <text x="42" y="240" text-anchor="start" font-family="'JetBrains Mono', 'Fira Code', Consolas, Menlo, 'WenQuanYi Zen Hei Mono', monospace" font-size="10.2" font-weight="400" fill="#94a3b8">L5  {"type":"message","id":"e4","parentId":"e3",...}</text>
+  <text x="42" y="263" text-anchor="start" font-family="'JetBrains Mono', 'Fira Code', Consolas, Menlo, 'WenQuanYi Zen Hei Mono', monospace" font-size="10.2" font-weight="400" fill="#d9820b">L6  {"type":"branch_summary","id":"e5","parentId":"e2"}</text>
+  <text x="42" y="286" text-anchor="start" font-family="'JetBrains Mono', 'Fira Code', Consolas, Menlo, 'WenQuanYi Zen Hei Mono', monospace" font-size="10.2" font-weight="400" fill="#2154e8">L7  {"type":"message","id":"e6","parentId":"e5",...}</text>
+  <text x="42" y="309" text-anchor="start" font-family="'JetBrains Mono', 'Fira Code', Consolas, Menlo, 'WenQuanYi Zen Hei Mono', monospace" font-size="10.2" font-weight="400" fill="#d94f47">L8  {"type":"compaction","id":"e7","parentId":"e6",...}</text>
+  <text x="42" y="332" text-anchor="start" font-family="'JetBrains Mono', 'Fira Code', Consolas, Menlo, 'WenQuanYi Zen Hei Mono', monospace" font-size="10.2" font-weight="400" fill="#2154e8">L9  {"type":"message","id":"e8","parentId":"e7",...}</text>
+  <text x="42" y="355" text-anchor="start" font-family="'JetBrains Mono', 'Fira Code', Consolas, Menlo, 'WenQuanYi Zen Hei Mono', monospace" font-size="10.2" font-weight="400" fill="#15803d">L10 {"type":"label","id":"e9","targetId":"e6",...}</text>
+  <text x="44" y="396" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" font-weight="600" fill="#475569">特点：永远只向文件末尾 append，不改写旧行 → 崩溃安全、零损坏</text>
+  <line x1="462" y1="246" x2="502" y2="246" stroke="#2154e8" stroke-width="2.4" marker-end="url(#arr-cobalt)"/>
+  <text x="482" y="232" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.5" font-weight="700" fill="#2154e8">内存重建</text>
+  <rect x="508" y="94" width="424" height="320" rx="12" fill="#eef3ff" stroke="#2154e8" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <rect x="524" y="108" width="248" height="22" rx="11.0" fill="#2154e8"/>
+  <text x="648.0" y="123.025" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="700" fill="#ffffff">按 parentId 重建树 &amp; 提取活跃上下文</text>
+  <rect x="534" y="148" width="92" height="30" rx="7" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.6"/>
+  <text x="580.0" y="167.0" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, Menlo, 'WenQuanYi Zen Hei Mono', monospace" font-size="11" font-weight="700" fill="#0f172a">e1 (root)</text>
+  <line x1="626" y1="163" x2="660" y2="163" stroke="#475569" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="666" y="148" width="92" height="30" rx="7" fill="#edf7fc" stroke="#2b7ea6" stroke-width="1.6"/>
+  <text x="712.0" y="167.0" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, Menlo, 'WenQuanYi Zen Hei Mono', monospace" font-size="11" font-weight="700" fill="#1d5b7a">e2 (分叉点)</text>
+  <path d="M 758 156 L 800 156" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#arr)"/>
+  <rect x="804" y="141" width="110" height="30" rx="7" fill="#f1f5f9" stroke="#475569" stroke-width="1.6"/>
+  <text x="859.0" y="160.0" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, Menlo, 'WenQuanYi Zen Hei Mono', monospace" font-size="11" font-weight="700" fill="#1e293b">e3 → e4 (旧分支)</text>
+  <path d="M 712 178 L 712 214" fill="none" stroke="#2154e8" stroke-width="2.2" marker-end="url(#arr-cobalt)"/>
+  <rect x="636" y="218" width="152" height="30" rx="7" fill="#fff8e6" stroke="#d9820b" stroke-width="1.6"/>
+  <text x="712.0" y="237.0" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, Menlo, 'WenQuanYi Zen Hei Mono', monospace" font-size="11" font-weight="700" fill="#925400">e5 branch_summary</text>
+  <line x1="712" y1="248" x2="712" y2="268" stroke="#2154e8" stroke-width="2.2" marker-end="url(#arr-cobalt)"/>
+  <rect x="656" y="272" width="112" height="30" rx="7" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.6"/>
+  <text x="712.0" y="291.0" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, Menlo, 'WenQuanYi Zen Hei Mono', monospace" font-size="11" font-weight="700" fill="#0f172a">e6 message</text>
+  <line x1="712" y1="302" x2="712" y2="322" stroke="#d94f47" stroke-width="2.2" marker-end="url(#arr-coral)"/>
+  <rect x="544" y="326" width="156" height="30" rx="7" fill="#fff1f0" stroke="#d94f47" stroke-width="1.6"/>
+  <text x="622.0" y="345.0" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, Menlo, 'WenQuanYi Zen Hei Mono', monospace" font-size="11" font-weight="700" fill="#992b24">e7 compaction (摘要)</text>
+  <line x1="700" y1="341" x2="738" y2="341" stroke="#2154e8" stroke-width="2.2" marker-end="url(#arr-cobalt)"/>
+  <rect x="744" y="326" width="158" height="30" rx="7" fill="#ecfdf3" stroke="#15803d" stroke-width="1.6"/>
+  <text x="823.0" y="345.0" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, Menlo, 'WenQuanYi Zen Hei Mono', monospace" font-size="11" font-weight="700" fill="#14532d">e8 message (leaf★)</text>
+  <rect x="524" y="368" width="392" height="34" rx="7" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="720" y="389" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" font-weight="700" fill="#1a3fa8">实际发给 LLM 的上下文 = e7 摘要 + e7 之后的保留消息 + e8</text>
+
+</svg>

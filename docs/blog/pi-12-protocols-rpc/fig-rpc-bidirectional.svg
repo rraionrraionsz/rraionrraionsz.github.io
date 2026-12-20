@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 444" width="960" height="444" role="img" aria-label="RPC 双向控制协议与 Extension UI 宿主回调交互全景图">
+  <defs>
+    <pattern id="dotgrid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="11" cy="11" r="1" fill="#cbd5e1" opacity="0.55"/>
+    </pattern>
+    <filter id="cardshadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#475569"/>
+    </marker>
+    <marker id="arr-cobalt" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2154e8"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#d9820b"/>
+    </marker>
+    <marker id="arr-coral" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#d94f47"/>
+    </marker>
+    <marker id="arr-emerald" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#15803d"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="958" height="442" rx="16" fill="#f8fafd" stroke="#d5dfee" stroke-width="1.5"/>
+  <rect x="2" y="2" width="956" height="440" rx="15" fill="url(#dotgrid)"/>
+  <!-- Header bar -->
+  <rect x="24" y="20" width="6" height="42" rx="3" fill="#2154e8"/>
+  <text x="42" y="39" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="19" font-weight="700" fill="#0f172a">RPC 双向控制协议与 Extension UI 宿主回调交互全景图</text>
+  <text x="42" y="59" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12.5" fill="#64748b">通过标准 stdin/stdout 实现跨语言双向控制：发命令、收事件，并把 Pi 扩展弹窗无缝原生化到你的 GUI</text>
+  <line x1="24" y1="74" x2="936" y2="74" stroke="#e2e8f0" stroke-width="1.2"/>
+  <rect x="28" y="96" width="224" height="326" rx="12" fill="#eef3ff" stroke="#2154e8" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <rect x="44" y="110" width="174" height="24" rx="12.0" fill="#2154e8"/>
+  <text x="131.0" y="126.025" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="700" fill="#ffffff">宿主程序（Host App）</text>
+  <text x="44" y="152" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="400" fill="#334155">IDE 插件 / 桌面应用 /</text>
+  <text x="44" y="172" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="400" fill="#334155">Web 后端 / 任意语言客户端</text>
+  <text x="44" y="192" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="400" fill="#334155"></text>
+  <text x="44" y="212" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="400" fill="#334155">职责：</text>
+  <text x="44" y="232" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="400" fill="#334155">• 经 stdin 下发 JSON 命令</text>
+  <text x="44" y="252" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="400" fill="#334155">• 匹配 id 接收 response</text>
+  <text x="44" y="272" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="400" fill="#334155">• 订阅 stdout 实时事件流</text>
+  <text x="44" y="292" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="400" fill="#334155">• 响应 Pi 发起的 UI 请求</text>
+  <text x="44" y="312" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="400" fill="#334155">  （弹出确认框/选择菜单）</text>
+  <text x="44" y="332" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="400" fill="#334155">• 优雅发送关闭并回收子进程</text>
+  <rect x="708" y="96" width="224" height="326" rx="12" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <rect x="724" y="110" width="184" height="24" rx="12.0" fill="#6d28d9"/>
+  <text x="816.0" y="126.025" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="700" fill="#ffffff">Pi 子进程（--mode rpc）</text>
+  <text x="724" y="152" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="400" fill="#334155">无头长驻 Agent 进程</text>
+  <text x="724" y="172" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="400" fill="#334155">pi --mode rpc</text>
+  <text x="724" y="192" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="400" fill="#334155"></text>
+  <text x="724" y="212" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="400" fill="#334155">职责：</text>
+  <text x="724" y="232" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="400" fill="#334155">• 解析并执行 11 大类命令</text>
+  <text x="724" y="252" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="400" fill="#334155">  (prompt/steer/follow_up/</text>
+  <text x="724" y="272" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="400" fill="#334155">   set_model/compact/fork...)</text>
+  <text x="724" y="292" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="400" fill="#334155">• 推流所有 Agent &amp; Tool 事件</text>
+  <text x="724" y="312" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="400" fill="#334155">• 扩展调用 ctx.ui 时发出</text>
+  <text x="724" y="332" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="400" fill="#334155">  extension_ui_request 回调</text>
+  <rect x="284" y="114" width="392" height="62" rx="9" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="480" y="137" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12" font-weight="700" fill="#2154e8">① Command（宿主 → Pi stdin）</text>
+  <text x="480" y="159" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, Menlo, 'WenQuanYi Zen Hei Mono', monospace" font-size="10" font-weight="400" fill="#475569">{"id":"req-1","type":"prompt","message":"重构认证模块"}</text>
+  <line x1="252" y1="145" x2="282" y2="145" stroke="#2154e8" stroke-width="2.2" marker-end="url(#arr-cobalt)"/>
+  <line x1="676" y1="145" x2="706" y2="145" stroke="#2154e8" stroke-width="2.2" marker-end="url(#arr-cobalt)"/>
+  <rect x="284" y="194" width="392" height="62" rx="9" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="480" y="217" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12" font-weight="700" fill="#15803d">② Response（Pi stdout → 宿主）</text>
+  <text x="480" y="239" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, Menlo, 'WenQuanYi Zen Hei Mono', monospace" font-size="10" font-weight="400" fill="#475569">{"id":"req-1","type":"response","success":true,...}</text>
+  <line x1="706" y1="225" x2="676" y2="225" stroke="#15803d" stroke-width="2.2" marker-end="url(#arr-emerald)"/>
+  <line x1="282" y1="225" x2="252" y2="225" stroke="#15803d" stroke-width="2.2" marker-end="url(#arr-emerald)"/>
+  <rect x="284" y="274" width="392" height="62" rx="9" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="480" y="297" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12" font-weight="700" fill="#6d28d9">③ Streaming Events（Pi stdout 持续推流）</text>
+  <text x="480" y="319" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, Menlo, 'WenQuanYi Zen Hei Mono', monospace" font-size="10" font-weight="400" fill="#475569">{"type":"message_update"} / {"type":"tool_execution_end"}</text>
+  <line x1="706" y1="305" x2="676" y2="305" stroke="#6d28d9" stroke-width="2.2" marker-end="url(#arr)"/>
+  <line x1="282" y1="305" x2="252" y2="305" stroke="#6d28d9" stroke-width="2.2" marker-end="url(#arr)"/>
+  <rect x="284" y="354" width="392" height="62" rx="9" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="480" y="377" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12" font-weight="700" fill="#d9820b">④ Extension UI 双向代理（select / confirm / input）</text>
+  <text x="480" y="399" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, Menlo, 'WenQuanYi Zen Hei Mono', monospace" font-size="10" font-weight="400" fill="#475569">Pi 发 extension_ui_request ⇄ 宿主弹窗回传 extension_ui_response</text>
+  <line x1="706" y1="376" x2="676" y2="376" stroke="#d9820b" stroke-width="2" marker-end="url(#arr-amber)"/>
+  <line x1="282" y1="376" x2="252" y2="376" stroke="#d9820b" stroke-width="2" marker-end="url(#arr-amber)"/>
+  <line x1="252" y1="396" x2="282" y2="396" stroke="#2154e8" stroke-width="2" marker-end="url(#arr-cobalt)"/>
+  <line x1="676" y1="396" x2="706" y2="396" stroke="#2154e8" stroke-width="2" marker-end="url(#arr-cobalt)"/>
+
+</svg>

@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 516" width="960" height="516" role="img" aria-label="Pi 定制机制选型决策表（由轻到重）">
+  <defs>
+    <pattern id="dotgrid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="11" cy="11" r="1" fill="#cbd5e1" opacity="0.55"/>
+    </pattern>
+    <filter id="cardshadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#475569"/>
+    </marker>
+    <marker id="arr-cobalt" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2154e8"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#d9820b"/>
+    </marker>
+    <marker id="arr-coral" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#d94f47"/>
+    </marker>
+    <marker id="arr-emerald" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#15803d"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="958" height="514" rx="16" fill="#f8fafd" stroke="#d5dfee" stroke-width="1.5"/>
+  <rect x="2" y="2" width="956" height="512" rx="15" fill="url(#dotgrid)"/>
+  <!-- Header bar -->
+  <rect x="24" y="20" width="6" height="42" rx="3" fill="#2154e8"/>
+  <text x="42" y="39" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="19" font-weight="700" fill="#0f172a">Pi 定制机制选型决策表（由轻到重）</text>
+  <text x="42" y="59" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12.5" fill="#64748b">从纯文本说明到 TypeScript 扩展与 npm 分发包，按需选用最低复杂度的定制方式</text>
+  <line x1="24" y1="74" x2="936" y2="74" stroke="#e2e8f0" stroke-width="1.2"/>
+  <rect x="28" y="94" width="272" height="46" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <text x="44" y="122" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12.5" font-weight="600" fill="#0f172a">固定项目规范 / 编码风格</text>
+  <line x1="300" y1="117" x2="336" y2="117" stroke="#2154e8" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="342" y="94" width="368" height="46" rx="8" fill="#eef3ff" stroke="#2154e8" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <text x="358" y="122" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="13" font-weight="700" fill="#1a3fa8">上下文文件 AGENTS.md / SYSTEM.md</text>
+  <line x1="710" y1="117" x2="738" y2="117" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="744" y="94" width="188" height="46" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <text x="838" y="122" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="400" fill="#475569">最轻量 · 纯 Markdown</text>
+  <rect x="28" y="150" width="272" height="46" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <text x="44" y="178" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12.5" font-weight="600" fill="#0f172a">反复使用的固定提示词</text>
+  <line x1="300" y1="173" x2="336" y2="173" stroke="#2b7ea6" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="342" y="150" width="368" height="46" rx="8" fill="#edf7fc" stroke="#2b7ea6" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <text x="358" y="178" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="13" font-weight="700" fill="#1d5b7a">Prompt Templates（提示词模板）</text>
+  <line x1="710" y1="173" x2="738" y2="173" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="744" y="150" width="188" height="46" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <text x="838" y="178" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="400" fill="#475569">斜杠快捷展开 · 支持参数</text>
+  <rect x="28" y="206" width="272" height="46" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <text x="44" y="234" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12.5" font-weight="600" fill="#0f172a">复杂工作流 / 领域操作手册</text>
+  <line x1="300" y1="229" x2="336" y2="229" stroke="#15803d" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="342" y="206" width="368" height="46" rx="8" fill="#ecfdf3" stroke="#15803d" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <text x="358" y="234" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="13" font-weight="700" fill="#14532d">Agent Skills（按需加载技能）</text>
+  <line x1="710" y1="229" x2="738" y2="229" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="744" y="206" width="188" height="46" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <text x="838" y="234" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="400" fill="#475569">渐进式披露 · 省 Token</text>
+  <rect x="28" y="262" width="272" height="46" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <text x="44" y="290" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12.5" font-weight="600" fill="#0f172a">修改终端界面配色方案</text>
+  <line x1="300" y1="285" x2="336" y2="285" stroke="#d9820b" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="342" y="262" width="368" height="46" rx="8" fill="#fff8e6" stroke="#d9820b" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <text x="358" y="290" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="13" font-weight="700" fill="#925400">Themes（主题 JSON）</text>
+  <line x1="710" y1="285" x2="738" y2="285" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="744" y="262" width="188" height="46" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <text x="838" y="290" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="400" fill="#475569">支持热重载与颜色 Token</text>
+  <rect x="28" y="318" width="272" height="46" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <text x="44" y="346" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12.5" font-weight="600" fill="#0f172a">接入外部工具与数据源</text>
+  <line x1="300" y1="341" x2="336" y2="341" stroke="#6d28d9" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="342" y="318" width="368" height="46" rx="8" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <text x="358" y="346" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="13" font-weight="700" fill="#4c1d95">MCP Servers（标准协议）</text>
+  <line x1="710" y1="341" x2="738" y2="341" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="744" y="318" width="188" height="46" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <text x="838" y="346" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="400" fill="#475569">复用现成 MCP 生态</text>
+  <rect x="28" y="374" width="272" height="46" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <text x="44" y="402" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12.5" font-weight="600" fill="#0f172a">拦截事件 / 新工具 / 改 UI / 路由</text>
+  <line x1="300" y1="397" x2="336" y2="397" stroke="#d94f47" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="342" y="374" width="368" height="46" rx="8" fill="#fff1f0" stroke="#d94f47" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <text x="358" y="402" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="13" font-weight="700" fill="#992b24">Extensions（TypeScript 扩展）</text>
+  <line x1="710" y1="397" x2="738" y2="397" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="744" y="374" width="188" height="46" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <text x="838" y="402" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="400" fill="#475569">零编译加载 · 深度编程控制</text>
+  <rect x="28" y="430" width="272" height="46" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <text x="44" y="458" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12.5" font-weight="600" fill="#0f172a">团队共享或公开发布上述资源</text>
+  <line x1="300" y1="453" x2="336" y2="453" stroke="#475569" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="342" y="430" width="368" height="46" rx="8" fill="#f1f5f9" stroke="#475569" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <text x="358" y="458" text-anchor="start" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="13" font-weight="700" fill="#1e293b">Pi Packages（npm / git 分发包）</text>
+  <line x1="710" y1="453" x2="738" y2="453" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#arr)"/>
+  <rect x="744" y="430" width="188" height="46" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <text x="838" y="458" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="400" fill="#475569">一键安装 · 统一版本管理</text>
+  <text x="480" y="496" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12.5" font-weight="700" fill="#2154e8">黄金原则：永远优先选择“能满足需求的最小机制”——能用 AGENTS.md 解决就别写扩展！</text>
+
+</svg>
