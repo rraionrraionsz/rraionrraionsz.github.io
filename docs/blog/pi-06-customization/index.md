@@ -5,6 +5,8 @@ section: 博客
 cover: covers/pi-06-customization.webp
 order: 6
 updated: "2026-12-20"
+in_collection: pi-guide
+stage: 个性定制
 ---
 
 # Pi 指南 06：打造专属工作流——配置体系、模板、Skills 与主题

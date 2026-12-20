@@ -5,6 +5,8 @@ section: 博客
 cover: covers/pi-12-protocols-rpc.webp
 order: 12
 updated: "2026-12-20"
+in_collection: pi-guide
+stage: 协议手册
 ---
 
 # Pi 指南 12：协议参考手册——JSON 事件流与 RPC 双向控制协议

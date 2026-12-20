@@ -5,6 +5,8 @@ section: 博客
 cover: covers/pi-05-local-platforms.webp
 order: 5
 updated: "2026-12-20"
+in_collection: pi-guide
+stage: 本地全平台
 ---
 
 # Pi 指南 05：本地大模型与全平台运行——llama.cpp、RTX 与跨端调优

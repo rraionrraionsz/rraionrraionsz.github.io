@@ -37,7 +37,7 @@
 <div class="post-grid">
 {% for item in entries %}
 <a class="post-card" href="{{item.url|e}}">
-<div class="art" aria-hidden="true"><img src="/{{item.cover|e}}" alt="" width="692" height="272" decoding="async" loading="{{ 'eager' if loop.index <= 3 else 'lazy' }}"></div>
+<div class="art" aria-hidden="true"><img src="/{{item.cover|e}}" alt="" width="692" height="272" decoding="async" loading="{{ 'eager' if loop.index <= 3 else 'lazy' }}">{% if item.count %}<span class="card-badge">合集 · {{item.count}} 篇</span>{% endif %}</div>
 <div class="copy"><h2>{{item.title|e}}</h2>{{icon('arrow-up-right')}}</div>
 </a>
 {% endfor %}
@@ -46,7 +46,29 @@
 <div class="coming">{{icon('briefcase-outline')}}<h2>首篇文章筹备中</h2><a href="/notes/">先看看知识库 →</a></div>
 {% endif %}
 </section>
+{% elif page and page.meta.collection_id %}
+{% set entries=config.extra.collections.get(page.meta.collection_id, []) %}
+<section class="collection">
+<a class="collection-back" href="{{menu.get(page.meta.section, '/blog/')}}">← 返回{{page.meta.section}}</a>
+<h1>{{page.title}}{% if entries %}<small>合集 · 共 {{entries|length}} 篇</small>{% endif %}</h1>
+{% if page.meta.description %}<p class="intro">{{page.meta.description|e}}</p>{% endif %}
+<div class="post-grid">
+{% for item in entries %}
+<a class="post-card post-card--series" href="{{item.url|e}}">
+<div class="art" aria-hidden="true"><img src="/{{item.cover|e}}" alt="" width="692" height="272" decoding="async" loading="{{ 'eager' if loop.index <= 6 else 'lazy' }}">{% if item.stage %}<span class="card-badge">{{ '%02d'|format(loop.index) }} · {{item.stage|e}}</span>{% endif %}</div>
+<div class="copy">
+<div class="copy-text"><h2>{{item.title|e}}</h2>{% if item.summary %}<p class="summary">{{item.summary|e}}</p>{% endif %}</div>
+{{icon('arrow-up-right')}}
+</div>
+</a>
+{% endfor %}
+</div>
+</section>
 {% else %}
+{% if page and page.meta.in_collection %}
+{% set parent_col=config.extra.collection_meta.get(page.meta.in_collection) %}
+{% if parent_col %}<a class="collection-back" href="{{parent_col.url|e}}">← 返回合集：{{parent_col.title|e}}（共 {{parent_col.count}} 篇）</a>{% endif %}
+{% endif %}
 {% if page and page.meta.resource_url %}
 <a class="resource-visit" href="{{ page.meta.resource_url|e }}" target="_blank" rel="noopener noreferrer">
   <img src="/{{ page.meta.cover|e }}" alt="" width="920" height="400">
@@ -56,7 +78,7 @@
 {{ super() }}
 {% if page and page.meta.section %}
 {% set related=page.parent.children if page.parent else [] %}
-{% if related|length > 2 %}<aside class="related"><h2>同栏阅读</h2>{% for other in related if other!=page and not other.meta.category %}{% if loop.index<=3 %}<a href="{{other.url|url}}">{{other.title}}</a>{% endif %}{% endfor %}</aside>{% endif %}
+{% if related|length > 2 %}<aside class="related"><h2>同栏阅读</h2>{% for other in related if other!=page and (other.is_section or (other.is_page and not other.meta.category and not other.meta.collection_id)) %}{% if loop.index<=3 %}{% set target=other.children[0] if other.is_section else other %}<a href="{{target.url|url}}">{{other.title}}</a>{% endif %}{% endfor %}</aside>{% endif %}
 {% endif %}{% endif %}
 {% endblock %}
 {% block footer %}
@@ -68,5 +90,5 @@
 {% endif %}</nav>
 <dialog id="drawer"><form method="dialog"><button aria-label="关闭">×</button></form><div></div></dialog>
 <div class="signature wrap"><a href="/">Rraion</a>{% if '关于我' in menu %}<a href="/about/">关于我</a>{% endif %}<a href="https://github.com/rraionrraionsz">GitHub ↗</a></div>
-{% if not (page and page.meta.category) %}{{super()}}{% endif %}
+{% if not (page and (page.meta.category or page.meta.collection_id)) %}{{super()}}{% endif %}
 {% endblock %}

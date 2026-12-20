@@ -5,6 +5,8 @@ section: 博客
 cover: covers/pi-03-models-sessions.webp
 order: 3
 updated: "2026-12-20"
+in_collection: pi-guide
+stage: 入门实战
 ---
 
 # Pi 指南 03：模型、Provider 认证与树状会话管理

@@ -5,6 +5,8 @@ section: 博客
 cover: covers/pi-11-session-internals.webp
 order: 11
 updated: "2026-12-20"
+in_collection: pi-guide
+stage: 内核解剖
 ---
 
 # Pi 指南 11：内核解剖——JSONL 会话树、消息类型与压缩算法

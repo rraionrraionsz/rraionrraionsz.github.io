@@ -5,6 +5,8 @@ section: 博客
 cover: covers/pi-01-quickstart.webp
 order: 1
 updated: "2026-12-20"
+in_collection: pi-guide
+stage: 入门实战
 ---
 
 # Pi 指南 01：初识 Pi——5 分钟跑通你的终端 AI 智能体

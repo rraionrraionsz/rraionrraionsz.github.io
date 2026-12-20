@@ -5,6 +5,8 @@ section: 博客
 cover: covers/pi-08-extensions-core.webp
 order: 8
 updated: "2026-12-20"
+in_collection: pi-guide
+stage: 扩展开发
 ---
 
 # Pi 指南 08：扩展开发入门——事件钩子、上下文与 ExtensionAPI

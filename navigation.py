@@ -56,6 +56,7 @@ def on_files(files, config, **kwargs):
     files.append(File.generated(config, 'blog/orbit/film.mp4', content=orbit))
     nav = [{'首页':'index.md'}]
     posts = {s:[] for s in SECTIONS}
+    collections = {}
     for f in files.documentation_pages():
         if f.src_uri == 'index.md':
             continue
@@ -66,8 +67,31 @@ def on_files(files, config, **kwargs):
         cover = meta.get('cover', 'covers/alpine.webp')
         if not files.get_file_from_path(cover):
             raise PluginError(f'Missing cover for {f.src_uri}: {cover}')
-        posts[section].append(dict(cover=cover, summary=meta.get('description') or EXCERPTS.get(meta['title'], '查看'+section+'文章详情。'), title=meta['title'], url='/'+f.url, path=f.src_uri,
-                                   date=str(meta.get('updated','')), section=section, order=meta.get('order',99)))
+        entry = dict(
+            cover=cover,
+            summary=meta.get('description') or EXCERPTS.get(meta['title'], '查看'+section+'文章详情。'),
+            title=meta['title'],
+            url='/'+f.url,
+            path=f.src_uri,
+            date=str(meta.get('updated','')),
+            section=section,
+            order=meta.get('order',99),
+            collection_id=meta.get('collection_id'),
+            in_collection=meta.get('in_collection'),
+            stage=meta.get('stage', ''),
+        )
+        if entry['in_collection']:
+            collections.setdefault(entry['in_collection'], []).append(entry)
+        else:
+            posts[section].append(entry)
+    for cid, items in collections.items():
+        collections[cid] = sorted(items, key=lambda p:(p['order'], p['title']))
+    collection_meta = {}
+    for label in posts:
+        for row in posts[label]:
+            if row['collection_id']:
+                row['count'] = len(collections.get(row['collection_id'], []))
+                collection_meta[row['collection_id']] = row
     menu = {'首页':'/'}
     for label, slug in SECTIONS.items():
         items = sorted(posts[label],key=lambda p:(p['order'],p['title']))
@@ -82,12 +106,18 @@ def on_files(files, config, **kwargs):
         links = [name]
         for row in items:
             lines.append('- ['+row['title']+']('+posixpath.relpath(row['path'],slug)+')')
-            links.append({row['title']:row['path']})
+            if row['collection_id'] and collections.get(row['collection_id']):
+                sub = [row['path']] + [{child['title']:child['path']} for child in collections[row['collection_id']]]
+                links.append({row['title']:sub})
+            else:
+                links.append({row['title']:row['path']})
         files.append(File.generated(config,name,content='\n'.join(lines)+'\n'))
         nav.append({label:links})
     config.nav=nav
     config.extra['menu']=menu
     config.extra['cards']=posts
+    config.extra['collections']=collections
+    config.extra['collection_meta']=collection_meta
     all_posts = sum(posts.values(),[])
     config.extra['news']=sorted([p for p in all_posts if p.get('date')],key=lambda p:(p['date'], -p['order']), reverse=True)[:5]
     config.extra['projects']=posts['项目']

@@ -5,6 +5,8 @@ section: 博客
 cover: covers/pi-02-daily-usage.webp
 order: 2
 updated: "2026-12-20"
+in_collection: pi-guide
+stage: 入门实战
 ---
 
 # Pi 指南 02：终端日常实战——高效提问、实时纠偏与快捷键大全

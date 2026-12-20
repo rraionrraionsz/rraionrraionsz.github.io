@@ -5,6 +5,8 @@ section: 博客
 cover: covers/pi-10-automation-sdk.webp
 order: 10
 updated: "2026-12-20"
+in_collection: pi-guide
+stage: 自动化与 SDK
 ---
 
 # Pi 指南 10：自动化、SDK 与 Codemode——把 Pi 嵌入脚本与应用

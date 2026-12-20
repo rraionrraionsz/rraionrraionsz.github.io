@@ -5,6 +5,8 @@ section: 博客
 cover: covers/pi-09-extensions-advanced.webp
 order: 9
 updated: "2026-12-20"
+in_collection: pi-guide
+stage: 扩展开发
 ---
 
 # Pi 指南 09：扩展进阶——自定义工具、TUI 组件与虚拟模型路由

@@ -5,6 +5,8 @@ section: 博客
 cover: covers/pi-04-security-isolation.webp
 order: 4
 updated: "2026-12-20"
+in_collection: pi-guide
+stage: 安全隔离
 ---
 
 # Pi 指南 04：安全防线与容器隔离——放心把代码库交给 AI

@@ -5,6 +5,8 @@ section: 博客
 cover: covers/pi-07-packages-mcp.webp
 order: 7
 updated: "2026-12-20"
+in_collection: pi-guide
+stage: 生态扩展
 ---
 
 # Pi 指南 07：连接整个生态——Pi 包管理与 MCP 服务器实战
