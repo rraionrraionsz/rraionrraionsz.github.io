@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 426" width="960" height="426" role="img" aria-label="Harness、Loop、Graph 三层架构分工与排障顺序">
+  <defs>
+    <pattern id="dotgrid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="11" cy="11" r="1" fill="#cbd5e1" opacity="0.55"/>
+    </pattern>
+    <filter id="cardshadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arr-cobalt" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2154e8"/>
+    </marker>
+    <marker id="arr-emerald" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#15803d"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#d9820b"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="958" height="424" rx="16" fill="#f8fafd" stroke="#d5dfee" stroke-width="1.5"/>
+  <rect x="2" y="2" width="956" height="422" rx="15" fill="url(#dotgrid)"/>
+
+  <!-- Header -->
+  <rect x="24" y="20" width="6" height="42" rx="3" fill="#2154e8"/>
+  <text x="42" y="39" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="19" font-weight="700" fill="#0f172a">Harness · Loop · Graph 三层分工与演进顺序</text>
+  <text x="42" y="59" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12.5" fill="#64748b">先搭稳外围边界，再跑通单个有界循环，最后只在出现并行、硬门禁或断点续跑需求时引入图编排</text>
+  <line x1="24" y1="74" x2="936" y2="74" stroke="#e2e8f0" stroke-width="1.2"/>
+
+  <!-- Card 1: Harness -->
+  <rect x="24" y="94" width="280" height="232" rx="12" fill="#eef3ff" stroke="#2154e8" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <rect x="38" y="108" width="252" height="26" rx="13" fill="#2154e8"/>
+  <text x="164" y="125" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12.5" font-weight="700" fill="#ffffff">第 1 层 · Harness（底座边界）</text>
+  <text x="38" y="153" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12" font-weight="700" fill="#1a3fa8">管「能碰什么、怎么安全运行」</text>
+  <rect x="36" y="164" width="256" height="72" rx="8" fill="#ffffff" stroke="#c7d6fa" stroke-width="1.2"/>
+  <text x="46" y="182" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.2" font-weight="700" fill="#0f172a">最小组成</text>
+  <text x="46" y="200" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.8" fill="#334155">• 确定性采数/校验脚本与权限白名单</text>
+  <text x="46" y="218" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.8" fill="#334155">• AGENTS.md、Skills 与上下文截断</text>
+  <rect x="36" y="244" width="256" height="70" rx="8" fill="#ffffff" stroke="#c7d6fa" stroke-width="1.2"/>
+  <text x="46" y="262" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.2" font-weight="700" fill="#b42318">缺位时的典型症状</text>
+  <text x="46" y="280" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.8" fill="#334155">• 误改线上文件、被外部日志注入</text>
+  <text x="46" y="298" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.8" fill="#334155">• 原始日志撑爆上下文、数字抄错</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="304" y1="210" x2="334" y2="210" stroke="#2154e8" stroke-width="2.2" marker-end="url(#arr-cobalt)"/>
+
+  <!-- Card 2: Loop -->
+  <rect x="340" y="94" width="280" height="232" rx="12" fill="#fff8e6" stroke="#d9820b" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <rect x="354" y="108" width="252" height="26" rx="13" fill="#d9820b"/>
+  <text x="480" y="125" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12.5" font-weight="700" fill="#ffffff">第 2 层 · Loop（单点收敛）</text>
+  <text x="354" y="153" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12" font-weight="700" fill="#925400">管「执行 → 外部验收 → 纠偏止损」</text>
+  <rect x="352" y="164" width="256" height="72" rx="8" fill="#ffffff" stroke="#fde68a" stroke-width="1.2"/>
+  <text x="362" y="182" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.2" font-weight="700" fill="#0f172a">最小组成（~65 行代码）</text>
+  <text x="362" y="200" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.8" fill="#334155">• max_steps 预算 + 确定性 verify()</text>
+  <text x="362" y="218" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.8" fill="#334155">• 错误指纹停滞熔断 + trace.jsonl</text>
+  <rect x="352" y="244" width="256" height="70" rx="8" fill="#ffffff" stroke="#fde68a" stroke-width="1.2"/>
+  <text x="362" y="262" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.2" font-weight="700" fill="#b42318">缺位时的典型症状</text>
+  <text x="362" y="280" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.8" fill="#334155">• 模型自评“已完成”却漏字段/造假</text>
+  <text x="362" y="298" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.8" fill="#334155">• 裸 while True 反复踩同一报错烧额度</text>
+
+  <!-- Arrow 2 -> 3 -->
+  <line x1="620" y1="210" x2="650" y2="210" stroke="#d9820b" stroke-width="2.2" marker-end="url(#arr-amber)"/>
+
+  <!-- Card 3: Graph -->
+  <rect x="656" y="94" width="280" height="232" rx="12" fill="#ecfdf3" stroke="#15803d" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <rect x="670" y="108" width="252" height="26" rx="13" fill="#15803d"/>
+  <text x="796" y="125" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12.5" font-weight="700" fill="#ffffff">第 3 层 · Graph（多路编排）</text>
+  <text x="670" y="153" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12" font-weight="700" fill="#14532d">管「并行协作、硬门禁与局部重跑」</text>
+  <rect x="668" y="164" width="256" height="72" rx="8" fill="#ffffff" stroke="#bbf7d0" stroke-width="1.2"/>
+  <text x="678" y="182" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.2" font-weight="700" fill="#0f172a">最小组成（~85 行代码）</text>
+  <text x="678" y="200" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.8" fill="#334155">• 声明式依赖图 + 同层并行 Fan-out</text>
+  <text x="678" y="218" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.8" fill="#334155">• 条件边门禁 + 按节点哈希缓存续跑</text>
+  <rect x="668" y="244" width="256" height="70" rx="8" fill="#ffffff" stroke="#bbf7d0" stroke-width="1.2"/>
+  <text x="678" y="262" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.2" font-weight="700" fill="#b42318">过度设计的典型症状</text>
+  <text x="678" y="280" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.8" fill="#334155">• 单 Loop 还没跑稳就画 30 个节点</text>
+  <text x="678" y="298" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.8" fill="#334155">• 节点间透传海量对话导致状态耦合</text>
+
+  <!-- Bottom rule bar -->
+  <line x1="164" y1="326" x2="164" y2="352" stroke="#2154e8" stroke-width="2" marker-end="url(#arr-cobalt)"/>
+  <line x1="480" y1="326" x2="480" y2="352" stroke="#d9820b" stroke-width="2" marker-end="url(#arr-amber)"/>
+  <line x1="796" y1="326" x2="796" y2="352" stroke="#15803d" stroke-width="2" marker-end="url(#arr-emerald)"/>
+
+  <rect x="24" y="356" width="912" height="50" rx="11" fill="#0f172a" filter="url(#cardshadow)"/>
+  <text x="480" y="377" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12.5" font-weight="700" fill="#f8fafc">工程铁律：不要用上一层的复杂度，去修下一层的地基漏洞</text>
+  <text x="480" y="395" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" fill="#94a3b8">先用 Harness 锁住工具与事实 → 再用最小 Loop 跑通外部验收收敛 → 最后仅在并行/门禁/续跑处上 Graph</text>
+</svg>

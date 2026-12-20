@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 444" width="960" height="444" role="img" aria-label="最小 Graph of Loops 执行与按节点哈希断点续跑架构图">
+  <defs>
+    <pattern id="dotgrid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="11" cy="11" r="1" fill="#cbd5e1" opacity="0.55"/>
+    </pattern>
+    <filter id="cardshadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arr-cobalt" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2154e8"/>
+    </marker>
+    <marker id="arr-emerald" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#15803d"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#d9820b"/>
+    </marker>
+    <marker id="arr-coral" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#d94f47"/>
+    </marker>
+    <marker id="arr-slate" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#475569"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="958" height="442" rx="16" fill="#f8fafd" stroke="#d5dfee" stroke-width="1.5"/>
+  <rect x="2" y="2" width="956" height="440" rx="15" fill="url(#dotgrid)"/>
+
+  <!-- Header -->
+  <rect x="24" y="20" width="6" height="42" rx="3" fill="#15803d"/>
+  <text x="42" y="39" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="19" font-weight="700" fill="#0f172a">最小 Graph of Loops：并行双路 + 硬门禁路由 + 局部缓存续跑</text>
+  <text x="42" y="59" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12.5" fill="#64748b">Graph 负责包裹确定性脚本与有界 Loop：无依赖节点同层并发，证据不齐绝不进入 LLM 节点</text>
+  <line x1="24" y1="74" x2="936" y2="74" stroke="#e2e8f0" stroke-width="1.2"/>
+
+  <!-- Column labels -->
+  <rect x="28" y="86" width="120" height="22" rx="11" fill="#e2e8f0"/>
+  <text x="88" y="101" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.8" font-weight="700" fill="#334155">输入切片</text>
+
+  <rect x="196" y="86" width="214" height="22" rx="11" fill="#dbeafe"/>
+  <text x="303" y="101" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.8" font-weight="700" fill="#1e40af">Layer 1 · 同层并发（Fan-out）</text>
+
+  <rect x="454" y="86" width="174" height="22" rx="11" fill="#fef3c7"/>
+  <text x="541" y="101" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.8" font-weight="700" fill="#925400">Layer 2 · 汇合门禁</text>
+
+  <rect x="688" y="86" width="244" height="22" rx="11" fill="#dcfce7"/>
+  <text x="810" y="101" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.8" font-weight="700" fill="#166534">Layer 3 · 条件路由二选一</text>
+
+  <!-- Initial Inputs box -->
+  <rect x="24" y="176" width="128" height="104" rx="10" fill="#ffffff" stroke="#64748b" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <text x="36" y="198" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12" font-weight="700" fill="#0f172a">initial_inputs</text>
+  <text x="36" y="218" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="10.2" fill="#334155">device_samples</text>
+  <text x="36" y="236" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="10.2" fill="#334155">err_5xx</text>
+  <text x="36" y="254" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="10.2" fill="#334155">tls_days</text>
+  <text x="36" y="271" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10" fill="#64748b">按 input_keys 切片</text>
+
+  <!-- Fan-out edges -->
+  <path d="M 152 208 C 174 208, 174 166, 194 166" fill="none" stroke="#2154e8" stroke-width="2" marker-end="url(#arr-cobalt)"/>
+  <path d="M 152 248 C 174 248, 174 290, 194 290" fill="none" stroke="#2154e8" stroke-width="2" marker-end="url(#arr-cobalt)"/>
+
+  <!-- Parallel Node A: check_device -->
+  <rect x="198" y="122" width="210" height="90" rx="10" fill="#eef3ff" stroke="#2154e8" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <text x="210" y="143" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12" font-weight="700" fill="#1a3fa8">check_device（确定性脚本）</text>
+  <text x="210" y="162" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.6" fill="#334155">• 仅订阅 device_samples</text>
+  <text x="210" y="179" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.6" fill="#334155">• 校验端侧采样是否完整</text>
+  <rect x="210" y="187" width="136" height="18" rx="9" fill="#dbeafe"/>
+  <text x="278" y="200" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="9.8" font-weight="700" fill="#1e40af">平台变更时直接命中缓存</text>
+
+  <!-- Parallel Node B: check_platform -->
+  <rect x="198" y="244" width="210" height="90" rx="10" fill="#eef3ff" stroke="#2154e8" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <text x="210" y="265" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12" font-weight="700" fill="#1a3fa8">check_platform（确定性脚本）</text>
+  <text x="210" y="284" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.6" fill="#334155">• 仅订阅 err_5xx, tls_days</text>
+  <text x="210" y="301" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.6" fill="#334155">• 汇总平台错误与证书余期</text>
+  <rect x="210" y="309" width="136" height="18" rx="9" fill="#dbeafe"/>
+  <text x="278" y="322" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="9.8" font-weight="700" fill="#1e40af">设备变更时直接命中缓存</text>
+
+  <!-- Fan-in edges to join_gate -->
+  <path d="M 408 167 C 430 167, 430 212, 452 212" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#arr-slate)"/>
+  <path d="M 408 289 C 430 289, 430 244, 452 244" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#arr-slate)"/>
+
+  <!-- Node 3: join_gate -->
+  <rect x="456" y="176" width="170" height="104" rx="10" fill="#fff8e6" stroke="#d9820b" stroke-width="1.8" filter="url(#cardshadow)"/>
+  <text x="468" y="198" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12" font-weight="700" fill="#925400">join_gate（硬门禁）</text>
+  <text x="468" y="218" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.6" fill="#334155">• 纯代码判断双路就绪</text>
+  <text x="468" y="236" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.6" fill="#334155">• 输出 route =</text>
+  <text x="468" y="253" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="10.4" font-weight="700" fill="#15803d">  "draft" | "escalate"</text>
+  <text x="468" y="270" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.2" fill="#925400">LLM 无法越权跳过</text>
+
+  <!-- Conditional edges -->
+  <path d="M 626 206 C 656 206, 656 167, 684 167" fill="none" stroke="#15803d" stroke-width="2.2" marker-end="url(#arr-emerald)"/>
+  <text x="656" y="160" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10" font-weight="700" fill="#15803d">pass</text>
+
+  <path d="M 626 250 C 656 250, 656 289, 684 289" fill="none" stroke="#d94f47" stroke-width="2.2" marker-end="url(#arr-coral)"/>
+  <text x="656" y="307" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10" font-weight="700" fill="#d94f47">block</text>
+
+  <!-- Node 4A: draft_brief (Bounded Loop) -->
+  <rect x="688" y="122" width="246" height="90" rx="10" fill="#ecfdf3" stroke="#15803d" stroke-width="1.6" filter="url(#cardshadow)"/>
+  <text x="700" y="143" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12" font-weight="700" fill="#14532d">draft_brief（内嵌最小 Loop）</text>
+  <text x="700" y="162" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.6" fill="#334155">• 内部跑 run_minimal_loop()</text>
+  <text x="700" y="179" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.6" fill="#334155">• 外部验收未过自动带 diff 重试</text>
+  <text x="700" y="196" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.3" fill="#15803d">未收敛时标 __no_cache__ 防污染</text>
+
+  <!-- Node 4B: escalate_human -->
+  <rect x="688" y="244" width="246" height="90" rx="10" fill="#fef2f2" stroke="#d94f47" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <text x="700" y="265" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12" font-weight="700" fill="#b42318">escalate_human（人工复核单）</text>
+  <text x="700" y="284" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.6" fill="#334155">• 证据缺失直接跳过 draft_brief</text>
+  <text x="700" y="301" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.6" fill="#334155">• 产出 MANUAL_REVIEW 缺项清单</text>
+  <text x="700" y="318" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.3" fill="#b42318">零 LLM Token 浪费 · 零幻觉汇报</text>
+
+  <!-- Checkpoint strip at bottom -->
+  <line x1="303" y1="334" x2="303" y2="358" stroke="#475569" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#arr-slate)"/>
+  <line x1="541" y1="280" x2="541" y2="358" stroke="#475569" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#arr-slate)"/>
+  <line x1="811" y1="334" x2="811" y2="358" stroke="#475569" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#arr-slate)"/>
+
+  <rect x="24" y="362" width="912" height="60" rx="11" fill="#0f172a" filter="url(#cardshadow)"/>
+  <text x="44" y="386" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12.5" font-weight="700" fill="#f8fafc">每层原子落盘：graph_state.json（input_hash = sha256(node + version + sliced_inputs + dep_outputs)）</text>
+  <text x="44" y="407" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" fill="#94a3b8">只改平台侧指标时：check_device 命中缓存 0ms 跳过，仅重跑 check_platform → join_gate → draft_brief；中途失败也可原地续跑</text>
+</svg>

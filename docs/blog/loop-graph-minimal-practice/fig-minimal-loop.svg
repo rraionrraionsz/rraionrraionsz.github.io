@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" width="960" height="400" role="img" aria-label="最小生产级 Agent Loop 闭环解剖图">
+  <defs>
+    <pattern id="dotgrid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="11" cy="11" r="1" fill="#cbd5e1" opacity="0.55"/>
+    </pattern>
+    <filter id="cardshadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#475569"/>
+    </marker>
+    <marker id="arr-cobalt" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2154e8"/>
+    </marker>
+    <marker id="arr-emerald" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#15803d"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#d9820b"/>
+    </marker>
+    <marker id="arr-coral" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#d94f47"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="958" height="398" rx="16" fill="#f8fafd" stroke="#d5dfee" stroke-width="1.5"/>
+  <rect x="2" y="2" width="956" height="396" rx="15" fill="url(#dotgrid)"/>
+
+  <!-- Header -->
+  <rect x="24" y="20" width="6" height="42" rx="3" fill="#d9820b"/>
+  <text x="42" y="39" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="19" font-weight="700" fill="#0f172a">最小生产级 Loop 解剖：5 个不可再减原语</text>
+  <text x="42" y="59" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12.5" fill="#64748b">告别裸 while True：把“完成判定、停滞熔断、预算封顶与轨迹落盘”全部握在确定性代码手里</text>
+  <line x1="24" y1="74" x2="936" y2="74" stroke="#e2e8f0" stroke-width="1.2"/>
+
+  <!-- Step 1: Input & Budget -->
+  <rect x="24" y="114" width="168" height="106" rx="10" fill="#eef3ff" stroke="#2154e8" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <text x="36" y="136" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12" font-weight="700" fill="#1a3fa8">① 事实快照 + 预算</text>
+  <text x="36" y="156" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.8" fill="#334155">• facts: 结构化真值</text>
+  <text x="36" y="174" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.8" fill="#334155">• feedback: 上轮报错</text>
+  <text x="36" y="192" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.8" fill="#334155">• max_steps = 4</text>
+  <text x="36" y="210" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.4" fill="#64748b">硬上限防无限循环</text>
+
+  <line x1="192" y1="167" x2="220" y2="167" stroke="#2154e8" stroke-width="2" marker-end="url(#arr-cobalt)"/>
+
+  <!-- Step 2: Act (LLM / Pi) -->
+  <rect x="226" y="114" width="194" height="106" rx="10" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <text x="238" y="136" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12" font-weight="700" fill="#4c1d95">② act_fn(facts, feedback)</text>
+  <text x="238" y="156" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.8" fill="#334155">• 调用模型 / pi -p 出稿</text>
+  <text x="238" y="174" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.8" fill="#334155">• 只产出结构化 draft JSON</text>
+  <text x="238" y="192" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.8" fill="#334155">• 不负责判定自己是否通过</text>
+  <text x="238" y="210" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.4" fill="#64748b">5 行即可切换任意模型供应商</text>
+
+  <line x1="420" y1="167" x2="448" y2="167" stroke="#475569" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- Step 3: External Verifier -->
+  <rect x="450" y="114" width="204" height="106" rx="10" fill="#fff8e6" stroke="#d9820b" stroke-width="1.8" filter="url(#cardshadow)"/>
+  <text x="462" y="136" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12" font-weight="700" fill="#925400">③ 确定性外部验收 verify()</text>
+  <text x="462" y="156" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.8" fill="#334155">• 校验必填结构字段完整</text>
+  <text x="462" y="174" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.8" fill="#334155">• 核对硬指标与告警下限一致</text>
+  <text x="462" y="192" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.8" fill="#334155">• 生成排序后的错误指纹 fp</text>
+  <text x="462" y="210" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.4" fill="#925400">核心原则：外部测试说了算</text>
+
+  <!-- Pass exit (top right) -->
+  <path d="M 654 144 L 728 144" fill="none" stroke="#15803d" stroke-width="2.2" marker-end="url(#arr-emerald)"/>
+  <text x="691" y="135" text-anchor="middle" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="10" font-weight="700" fill="#15803d">errors=[]</text>
+
+  <rect x="734" y="102" width="202" height="72" rx="10" fill="#ecfdf3" stroke="#15803d" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <text x="746" y="124" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12" font-weight="700" fill="#14532d">④ 正常收敛 · passed</text>
+  <text x="746" y="143" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.8" fill="#334155">• 返回结构化 output 与步数</text>
+  <text x="746" y="160" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.8" fill="#334155">• 允许下游缓存与正式交付</text>
+
+  <!-- Stop / Circuit Breaker exit (bottom right) -->
+  <path d="M 654 194 L 694 194 L 694 228 L 728 228" fill="none" stroke="#d94f47" stroke-width="2.2" marker-end="url(#arr-coral)"/>
+  <rect x="734" y="190" width="202" height="90" rx="10" fill="#fef2f2" stroke="#d94f47" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <text x="746" y="211" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12" font-weight="700" fill="#b42318">⑤ 熔断 / 耗尽 · 提前止损</text>
+  <text x="746" y="230" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.6" fill="#334155">• 同指纹连错 2 次 → stagnated</text>
+  <text x="746" y="247" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.6" fill="#334155">• 达到 max_steps → exhausted</text>
+  <text x="746" y="264" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.4" fill="#b42318">交由上层降级兜底或人工复核</text>
+
+  <!-- Feedback Loop Arc back to Act -->
+  <path d="M 552 220 L 552 268 L 323 268 L 323 226" fill="none" stroke="#d9820b" stroke-width="2.2" stroke-dasharray="6 3" marker-end="url(#arr-amber)"/>
+  <rect x="346" y="255" width="184" height="24" rx="12" fill="#fff8e6" stroke="#d9820b" stroke-width="1.2"/>
+  <text x="438" y="271" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.6" font-weight="700" fill="#925400">未熔断且有余量：回灌精确 diff</text>
+
+  <!-- Trace Sink at bottom -->
+  <line x1="552" y1="268" x2="552" y2="312" stroke="#475569" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arr)"/>
+  <rect x="24" y="318" width="912" height="60" rx="11" fill="#0f172a" filter="url(#cardshadow)"/>
+  <text x="44" y="342" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12.5" font-weight="700" fill="#f8fafc">每轮强制落盘：trace.jsonl（可调试、可计费、可直接晋升为离线回归样本）</text>
+  <text x="44" y="363" font-family="Consolas, 'SFMono-Regular', Menlo, monospace" font-size="9.8" fill="#94a3b8">{"step": 1, "ok": false, "fingerprint": "3d400f2b6355", "errors": ["missing:actions", "level_floor:must_be_critical"], "elapsed_ms": 0.1}</text>
+</svg>
