@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 412" width="960" height="412" role="img" aria-label="修好智能体循环的三块拼图：Harness²、auto-harness 与轻决策层">
+  <defs>
+    <pattern id="dotgrid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="11" cy="11" r="1" fill="#cbd5e1" opacity="0.55"/>
+    </pattern>
+    <filter id="cardshadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#475569"/>
+    </marker>
+    <marker id="arr-cobalt" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2154e8"/>
+    </marker>
+    <marker id="arr-emerald" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#15803d"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#d9820b"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="958" height="410" rx="16" fill="#f8fafd" stroke="#d5dfee" stroke-width="1.5"/>
+  <rect x="2" y="2" width="956" height="408" rx="15" fill="url(#dotgrid)"/>
+
+  <!-- Header -->
+  <rect x="24" y="20" width="6" height="42" rx="3" fill="#2154e8"/>
+  <text x="42" y="39" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="19" font-weight="700" fill="#0f172a">修好智能体循环的三块拼图：Harness² + auto-harness + 决策层</text>
+  <text x="42" y="59" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12.5" fill="#64748b">模型权重保持不动，围绕外围系统分别解决「无标答进化」「有评测防退化」与「高频小决定降本提速」</text>
+  <line x1="24" y1="74" x2="936" y2="74" stroke="#e2e8f0" stroke-width="1.2"/>
+
+  <!-- Card 1: Harness² -->
+  <rect x="24" y="94" width="292" height="224" rx="12" fill="#eef3ff" stroke="#2154e8" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <rect x="38" y="108" width="264" height="24" rx="12" fill="#2154e8"/>
+  <text x="170" y="124" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12" font-weight="700" fill="#ffffff">1. Harness²（Google Research）</text>
+  <text x="38" y="150" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12" font-weight="700" fill="#1a3fa8">无标准答案 · 双层递归自进化</text>
+  <rect x="36" y="160" width="268" height="72" rx="8" fill="#ffffff" stroke="#c7d6fa" stroke-width="1.2"/>
+  <text x="46" y="178" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.2" font-weight="700" fill="#0f172a">任务级递归：Propose → Probe → Compose</text>
+  <text x="46" y="196" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.8" fill="#334155">• 提出通用(Invariant) + 领域(Domain)修改</text>
+  <text x="46" y="213" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.8" fill="#334155">• 从多轮运行行为差异里合成更优配置</text>
+  <rect x="36" y="240" width="268" height="66" rx="8" fill="#ffffff" stroke="#c7d6fa" stroke-width="1.2"/>
+  <text x="46" y="258" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.2" font-weight="700" fill="#0f172a">跨任务递归：持久经验库（Remember）</text>
+  <text x="46" y="276" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.8" fill="#334155">• 沉淀采纳的 8 类组件 + cue/lesson/evidence</text>
+  <text x="46" y="293" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.8" fill="#334155">• 下一个任务带着历史证据与笔记开工</text>
+
+  <!-- Card 2: auto-harness -->
+  <rect x="334" y="94" width="292" height="224" rx="12" fill="#ecfdf3" stroke="#15803d" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <rect x="348" y="108" width="264" height="24" rx="12" fill="#15803d"/>
+  <text x="480" y="124" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12" font-weight="700" fill="#ffffff">2. auto-harness（NeoSigma AI）</text>
+  <text x="348" y="150" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12" font-weight="700" fill="#14532d">有评测集 · 夜间离线迭代 + 强门禁</text>
+  <rect x="346" y="160" width="268" height="72" rx="8" fill="#ffffff" stroke="#bbf7d0" stroke-width="1.2"/>
+  <text x="356" y="178" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.2" font-weight="700" fill="#0f172a">三步硬门禁（gating.py）</text>
+  <text x="356" y="196" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.8" fill="#334155">• File Guard：白名单拦截越界改动</text>
+  <text x="356" y="213" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.8" fill="#334155">• 回归集 + 全量验证，不升即回滚</text>
+  <rect x="346" y="240" width="268" height="66" rx="8" fill="#ffffff" stroke="#bbf7d0" stroke-width="1.2"/>
+  <text x="356" y="258" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.2" font-weight="700" fill="#0f172a">失败案例自动晋升（Suite Promotion）</text>
+  <text x="356" y="276" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.8" fill="#334155">• 修好的失败用例自动加入常驻回归集</text>
+  <text x="356" y="293" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.8" fill="#334155">• 轨迹记录 results.tsv + learnings.md</text>
+
+  <!-- Card 3: Jev Decision Layer -->
+  <rect x="644" y="94" width="292" height="224" rx="12" fill="#fff8e6" stroke="#d9820b" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <rect x="658" y="108" width="264" height="24" rx="12" fill="#d9820b"/>
+  <text x="790" y="124" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12" font-weight="700" fill="#ffffff">3. Jev 决策层（TypeSafe AI）</text>
+  <text x="658" y="150" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12" font-weight="700" fill="#925400">System 1 · 高频小决定剥离与路由</text>
+  <rect x="656" y="160" width="268" height="72" rx="8" fill="#ffffff" stroke="#fde68a" stroke-width="1.2"/>
+  <text x="666" y="178" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.2" font-weight="700" fill="#0f172a">3 种带概率类型化原语（70–500ms）</text>
+  <text x="666" y="196" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.8" fill="#334155">• Score：文件/输出打分  Choice：模型路由</text>
+  <text x="666" y="213" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.8" fill="#334155">• Noul：风险拦截 &amp; 任务完成度验收</text>
+  <rect x="656" y="240" width="268" height="66" rx="8" fill="#ffffff" stroke="#fde68a" stroke-width="1.2"/>
+  <text x="666" y="258" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.2" font-weight="700" fill="#0f172a">策略留代码 + 影子灰度</text>
+  <text x="666" y="276" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.8" fill="#334155">• 阈值判断写死在代码，硬规则不交模型</text>
+  <text x="666" y="293" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.8" fill="#334155">• 全量记入 decisions.jsonl，先影子跑一周</text>
+
+  <!-- Bottom unified foundation bar -->
+  <line x1="170" y1="318" x2="170" y2="342" stroke="#2154e8" stroke-width="2" marker-end="url(#arr-cobalt)"/>
+  <line x1="480" y1="318" x2="480" y2="342" stroke="#15803d" stroke-width="2" marker-end="url(#arr-emerald)"/>
+  <line x1="790" y1="318" x2="790" y2="342" stroke="#d9820b" stroke-width="2" marker-end="url(#arr-amber)"/>
+
+  <rect x="24" y="346" width="912" height="46" rx="11" fill="#0f172a" filter="url(#cardshadow)"/>
+  <text x="480" y="366" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12.5" font-weight="700" fill="#f8fafc">统一落地原则：确定性硬规则写死在代码里 · 外围 Harness 持续演进 · 一切改动必须有门禁与日志</text>
+  <text x="480" y="383" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.8" fill="#94a3b8">8 大可编辑外围组件：系统提示词 · 护栏 · 记忆 · 工具指引 · 子代理 · 技能 · 脚本 · 插件（前沿大模型只留核心重推理）</text>
+</svg>

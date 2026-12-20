@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 326" width="960" height="326" role="img" aria-label="Pi 运维工作流 Harness 改造三阶段路线图（P0 / P1 / P2）">
+  <defs>
+    <pattern id="dotgrid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="11" cy="11" r="1" fill="#cbd5e1" opacity="0.55"/>
+    </pattern>
+    <filter id="cardshadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arr-cobalt" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2154e8"/>
+    </marker>
+    <marker id="arr-emerald" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#15803d"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="958" height="324" rx="16" fill="#f8fafd" stroke="#d5dfee" stroke-width="1.5"/>
+  <rect x="2" y="2" width="956" height="322" rx="15" fill="url(#dotgrid)"/>
+
+  <!-- Header -->
+  <rect x="24" y="20" width="6" height="42" rx="3" fill="#2154e8"/>
+  <text x="42" y="39" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="19" font-weight="700" fill="#0f172a">分阶段低成本落地路线图：先补硬门禁，再做影子路由与周度进化</text>
+  <text x="42" y="59" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12.5" fill="#64748b">不一口吃成重型框架，每一步都有独立收益，且随时可回退</text>
+  <line x1="24" y1="74" x2="936" y2="74" stroke="#e2e8f0" stroke-width="1.2"/>
+
+  <!-- Stage P0 -->
+  <rect x="24" y="96" width="286" height="206" rx="12" fill="#eef3ff" stroke="#2154e8" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <rect x="38" y="110" width="258" height="24" rx="12" fill="#2154e8"/>
+  <text x="167" y="126" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12" font-weight="700" fill="#ffffff">阶段一 · P0（立即可做，半小时见效）</text>
+  <text x="38" y="152" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12" font-weight="700" fill="#1a3fa8">堵住首日暴露的采数与验收短板</text>
+  <rect x="36" y="162" width="262" height="90" rx="8" fill="#ffffff" stroke="#c7d6fa" stroke-width="1.2"/>
+  <text x="46" y="181" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" fill="#334155">• collect.py 给异常 IP 补 top_routes</text>
+  <text x="46" y="199" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" fill="#334155">• run_daily_ops.py 校验 6 章节完整性</text>
+  <text x="46" y="217" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" fill="#334155">• 校验核心数字与快照一致，不通过重试 1 次</text>
+  <text x="46" y="235" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" fill="#334155">• 补录 /favicon.ico 与 /mcp 噪音规则</text>
+  <rect x="36" y="260" width="262" height="28" rx="8" fill="#dbeafe"/>
+  <text x="167" y="278" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.8" font-weight="700" fill="#1e40af">收益：彻底消除归因盲区与残缺/幻觉日报</text>
+
+  <line x1="310" y1="199" x2="332" y2="199" stroke="#2154e8" stroke-width="2.2" marker-end="url(#arr-cobalt)"/>
+
+  <!-- Stage P1 -->
+  <rect x="338" y="96" width="286" height="206" rx="12" fill="#ecfdf3" stroke="#15803d" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <rect x="352" y="110" width="258" height="24" rx="12" fill="#15803d"/>
+  <text x="481" y="126" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12" font-weight="700" fill="#ffffff">阶段二 · P1（1 周内建立护栏与影子日志）</text>
+  <text x="352" y="152" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12" font-weight="700" fill="#14532d">离线回归集 + 影子路由审计</text>
+  <rect x="350" y="162" width="262" height="90" rx="8" fill="#ffffff" stroke="#bbf7d0" stroke-width="1.2"/>
+  <text x="360" y="181" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" fill="#334155">• 建 eval/suite.json（含故障与注入样本）</text>
+  <text x="360" y="199" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" fill="#334155">• 写 gate.py（File Guard + 结构/事实打分）</text>
+  <text x="360" y="217" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" fill="#334155">• 落地 decisions.jsonl 影子运行 7 天</text>
+  <text x="360" y="235" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" fill="#334155">• 翻车样本一键晋升为常驻回归用例</text>
+  <rect x="350" y="260" width="262" height="28" rx="8" fill="#dcfce7"/>
+  <text x="481" y="278" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.8" font-weight="700" fill="#166534">收益：改 Prompt/Skill 不再靠体感“盲改”</text>
+
+  <line x1="624" y1="199" x2="646" y2="199" stroke="#15803d" stroke-width="2.2" marker-end="url(#arr-emerald)"/>
+
+  <!-- Stage P2 -->
+  <rect x="652" y="96" width="284" height="206" rx="12" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <rect x="666" y="110" width="256" height="24" rx="12" fill="#6d28d9"/>
+  <text x="794" y="126" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12" font-weight="700" fill="#ffffff">阶段三 · P2（沉淀 7–14 天数据后）</text>
+  <text x="666" y="152" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12" font-weight="700" fill="#4c1d95">周度只读进化 + 正式分级路由</text>
+  <rect x="664" y="162" width="260" height="90" rx="8" fill="#ffffff" stroke="#ddd6fe" stroke-width="1.2"/>
+  <text x="674" y="181" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" fill="#334155">• 升级经验库（含 evidence 与 review_by）</text>
+  <text x="674" y="199" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" fill="#334155">• 上线周度只读 Reflector 输出改写草案</text>
+  <text x="674" y="217" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" fill="#334155">• 切正式分级路由：健康日降耗，故障日升档</text>
+  <text x="674" y="235" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" fill="#334155">• 扩展到多站点巡检与企业问答 Agent</text>
+  <rect x="664" y="260" width="260" height="28" rx="8" fill="#ede9fe"/>
+  <text x="794" y="278" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.8" font-weight="700" fill="#5b21b6">收益：越跑越省、越跑越懂业务、风险可控</text>
+</svg>
