@@ -1,0 +1,27 @@
+#cx-guide{margin:1.2em 0 1.8em;color:var(--ink);line-height:1.65}
+#cx-guide [hidden]{display:none!important}
+#cx-guide .cx-bar{padding:16px;border-radius:14px;background:#102a43;color:#ecf7ff}
+#cx-guide .cx-search,#cx-guide .cx-filter{display:flex;gap:8px}
+#cx-guide .cx-filter{margin:12px 0 9px}
+#cx-guide button,#cx-guide input{font:inherit;font-size:.88em;line-height:1.35;min-height:38px;padding:7px 10px;border-radius:8px}
+#cx-guide input{flex:1;min-width:0;background:#f5faff;color:#132338;border:1px solid #c3d5e9}
+#cx-guide button{cursor:pointer;background:#204765;color:white}
+#cx-guide .cx-filter button{flex:1}
+#cx-guide button[aria-pressed=true]{background:#83efd4;color:#102a43;font-weight:700}
+#cx-guide :is(button,input):focus-visible{outline:3px solid #ffae47;outline-offset:2px}
+#cx-guide button:hover{box-shadow:inset 0 0 0 1px #52bfa6}
+#cx-count{font-size:.84em;color:#c4dcf1}
+#cx-guide h3{font-weight:700;margin:1.6em 0 .25em;color:var(--ink)}
+#cx-guide .cx-row{border-bottom:1px solid var(--line);display:grid;grid-template-columns: minmax(150px,24%) 1fr auto;align-items:start;gap:12px;padding:14px 0;font-size:.94em}
+#cx-guide code{color:var(--md-typeset-a-color);font-weight:700;overflow-wrap:anywhere;white-space:normal;font-size:1em;padding:0;background:none}
+#cx-guide small{display:block;font-size:.82em;color:var(--soft);margin-top:3px}
+#cx-guide samp{display:block;background:var(--md-code-bg-color);color:var(--ink);padding:7px 10px;border-radius:6px;font: .9em/1.6 var(--md-code-font-family,monospace);margin-top:6px}
+#cx-guide .cx-row button{color:var(--md-typeset-a-color);background:var(--paper);border:1px solid var(--line);font-size:.83em;min-width:68px}
+@media(max-width:820px){
+ #cx-guide .cx-row{grid-template-columns:minmax(0,1fr) auto;gap:6px;align-items:center}
+ #cx-guide .cx-row>div:nth-child(2){grid-column:1/-1;grid-row:2}
+ #cx-guide .cx-bar{padding:12px}
+ #cx-guide button{padding:6px 8px}
+}
+@media print{#cx-guide .cx-bar,#cx-guide button{display:none}}
+#cx-guide select{display:block;margin:10px 0;padding:6px 10px;background:#204765;border:1px solid #49799e;border-radius:7px;color:#f4fbff;font:inherit;font-size:.85em;width:100%;min-height:38px;appearance:auto}
