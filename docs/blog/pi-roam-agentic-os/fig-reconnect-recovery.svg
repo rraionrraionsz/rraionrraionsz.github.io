@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 518" width="960" height="518" role="img" aria-label="手机半路重连 WebSocket 链路与 Pi Server 重启后的屏幕重建">
+  <defs>
+    <pattern id="dotgrid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="11" cy="11" r="1" fill="#cbd5e1" opacity="0.55"/>
+    </pattern>
+    <filter id="cardshadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arr-cobalt" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2154e8"/>
+    </marker>
+    <marker id="arr-emerald" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#15803d"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#d9820b"/>
+    </marker>
+  </defs>
+
+  <rect x="1" y="1" width="958" height="516" rx="16" fill="#f8fafd" stroke="#d5dfee" stroke-width="1.5"/>
+  <rect x="2" y="2" width="956" height="514" rx="15" fill="url(#dotgrid)"/>
+
+  <!-- Header -->
+  <rect x="24" y="18" width="6" height="42" rx="3" fill="#0f766e"/>
+  <text x="42" y="37" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="18.5" font-weight="700" fill="#0f172a">手机半路重连 WebSocket 链路与 Server 重启屏幕重建</text>
+  <text x="42" y="57" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12.2" fill="#64748b">换设备无需重启开发服务；store.ts 不落盘实时输出，Server 重启后从偏移量 0 重建无界面终端画面</text>
+  <line x1="24" y1="72" x2="936" y2="72" stroke="#e2e8f0" stroke-width="1.2"/>
+
+  <!-- LEFT PANEL: Mobile Reconnect Sequence -->
+  <rect x="20" y="84" width="530" height="378" rx="12" fill="#ffffff" fill-opacity="0.86" stroke="#2154e8" stroke-width="1.4" filter="url(#cardshadow)"/>
+  <rect x="34" y="95" width="320" height="22" rx="11" fill="#2154e8"/>
+  <text x="194" y="110" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.2" font-weight="700" fill="#ffffff">链路 A · 换手机半路接管（沿用在线 Pi Server）</text>
+
+  <!-- 3 Swimlane Headers -->
+  <rect x="36" y="128" width="124" height="28" rx="7" fill="#eef3ff" stroke="#2154e8" stroke-width="1.2"/>
+  <text x="98" y="146" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" font-weight="700" fill="#1a3fa8">手机浏览器</text>
+
+  <rect x="224" y="128" width="124" height="28" rx="7" fill="#ecfdf3" stroke="#15803d" stroke-width="1.2"/>
+  <text x="286" y="146" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" font-weight="700" fill="#14532d">Pi Server</text>
+
+  <rect x="410" y="128" width="124" height="28" rx="7" fill="#fff8e6" stroke="#d9820b" stroke-width="1.2"/>
+  <text x="472" y="146" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" font-weight="700" fill="#925400">远端 pi-env</text>
+
+  <!-- Vertical Lifelines -->
+  <line x1="98" y1="156" x2="98" y2="392" stroke="#93c5fd" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <line x1="286" y1="156" x2="286" y2="392" stroke="#86efac" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <line x1="472" y1="156" x2="472" y2="392" stroke="#fcd34d" stroke-width="1.5" stroke-dasharray="4 4"/>
+
+  <!-- Sequence Messages -->
+  <line x1="98" y1="178" x2="278" y2="178" stroke="#2154e8" stroke-width="1.8" marker-end="url(#arr-cobalt)"/>
+  <text x="188" y="172" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.2" font-weight="700" fill="#1a3fa8">① 持有 Terminals，拉取列表</text>
+
+  <line x1="98" y1="208" x2="278" y2="208" stroke="#2154e8" stroke-width="1.8" marker-end="url(#arr-cobalt)"/>
+  <text x="188" y="202" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.2" font-weight="700" fill="#1a3fa8">② attach(终端 ID) 校验权限</text>
+
+  <line x1="286" y1="238" x2="106" y2="238" stroke="#15803d" stroke-width="1.8" stroke-dasharray="5 3" marker-end="url(#arr-emerald)"/>
+  <text x="196" y="232" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.2" font-weight="700" fill="#14532d">③ 返回一次性连接地址</text>
+
+  <line x1="98" y1="268" x2="278" y2="268" stroke="#2154e8" stroke-width="2" marker-end="url(#arr-cobalt)"/>
+  <text x="188" y="262" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.2" font-weight="700" fill="#1a3fa8">④ 建立专用 WebSocket</text>
+
+  <line x1="286" y1="298" x2="106" y2="298" stroke="#15803d" stroke-width="1.8" marker-end="url(#arr-emerald)"/>
+  <text x="196" y="292" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.2" font-weight="700" fill="#14532d">⑤ 先发完整屏幕快照</text>
+
+  <line x1="472" y1="326" x2="294" y2="326" stroke="#d9820b" stroke-width="1.8" marker-end="url(#arr-amber)"/>
+  <text x="383" y="320" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.2" font-weight="700" fill="#925400">⑥ 持续传回实时输出</text>
+
+  <line x1="286" y1="354" x2="106" y2="354" stroke="#15803d" stroke-width="1.8" marker-end="url(#arr-emerald)"/>
+  <text x="196" y="348" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.2" font-weight="700" fill="#14532d">⑦ 推送增量输出至手机</text>
+
+  <line x1="98" y1="382" x2="464" y2="382" stroke="#2154e8" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#arr-cobalt)"/>
+  <text x="281" y="376" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10" font-weight="700" fill="#1a3fa8">⑧ 仅 Use 权限：按键沿 手机 → Server → 工作机 传递</text>
+
+  <!-- Permission Guard Footnote inside Left Panel -->
+  <rect x="34" y="402" width="502" height="48" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.1"/>
+  <text x="46" y="421" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.6" font-weight="700" fill="#0f172a">权限硬边界（attach-socket.ts）：</text>
+  <text x="46" y="439" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.4" fill="#475569">仅有 Read 权限的用户只能看终端画面；即便客户端强行发按键，Server 也会直接丢弃。</text>
+
+  <!-- RIGHT PANEL: Server Restart & Disconnect Recovery -->
+  <rect x="566" y="84" width="374" height="378" rx="12" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.4"/>
+  <rect x="580" y="95" width="308" height="22" rx="11" fill="#0f766e"/>
+  <text x="734" y="110" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.2" font-weight="700" fill="#ffffff">链路 B · 断线与 Server 重启恢复机制（host.ts）</text>
+
+  <!-- Card B1: Server Restart -->
+  <rect x="580" y="130" width="346" height="106" rx="10" fill="#eef3ff" stroke="#2154e8" stroke-width="1.4" filter="url(#cardshadow)"/>
+  <text x="594" y="150" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.8" font-weight="700" fill="#1a3fa8">1. Pi Server 重启后的屏幕重建</text>
+  <text x="594" y="170" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.5" fill="#1e293b">• 从 TerminalsStore 读出存过的终端记录并重连工作机</text>
+  <text x="594" y="189" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.5" fill="#1e293b">• 从偏移量 0 把工作机仍保留的输出喂给新无界面终端</text>
+  <text x="594" y="208" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.5" fill="#1e293b">• 重建当前屏幕快照供后续浏览器接入查看</text>
+  <text x="594" y="226" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10" fill="#1a3fa8">注：恢复的是当前画面，不代表开服以来全部日志永久落盘</text>
+
+  <!-- Card B2: SSH Transient Disconnect -->
+  <rect x="580" y="248" width="346" height="82" rx="10" fill="#ecfdf3" stroke="#15803d" stroke-width="1.4" filter="url(#cardshadow)"/>
+  <text x="594" y="268" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.8" font-weight="700" fill="#14532d">2. 运行中 SSH 闪断续接</text>
+  <text x="594" y="288" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.5" fill="#1e293b">• 原 Host 仍在且工作机上程序存活</text>
+  <text x="594" y="307" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.5" fill="#1e293b">• 连接恢复后从上次收到的位置尝试续接，无需从头回放</text>
+
+  <!-- Card B3: Hard Lifecycle Boundaries -->
+  <rect x="580" y="342" width="346" height="108" rx="10" fill="#fff1f2" stroke="#d94f47" stroke-width="1.4" filter="url(#cardshadow)"/>
+  <text x="594" y="362" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.8" font-weight="700" fill="#991b1b">3. 不可逆边界（容易混淆！）</text>
+  <text x="594" y="382" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.5" fill="#1e293b">• 关掉浏览器：只断页面连接，远端服务照常运行</text>
+  <text x="594" y="401" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.5" font-weight="700" fill="#b42318">• 归档或移除会话：会直接终止该会话的终端程序</text>
+  <text x="594" y="420" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.5" fill="#1e293b">• 远程机器关机：进程已死，检查点无法令进程续跑</text>
+  <text x="594" y="439" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10" fill="#64748b">三层归属：页面引用 / Server Store / 远端 pi-env</text>
+
+  <!-- Bottom summary bar -->
+  <rect x="20" y="472" width="920" height="34" rx="9" fill="#0f172a"/>
+  <text x="480" y="493" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="700" fill="#f8fafc">实战排障建议：遇到 Agent 卡在「正在启动开发服务」时，先看终端列表与端口占用——Worker 没等到的 ready in 可能早已输出</text>
+</svg>

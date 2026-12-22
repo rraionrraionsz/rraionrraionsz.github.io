@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 536" width="960" height="536" role="img" aria-label="插件 Facet 三端拆分与会话 A 内 Harness 及主子 Agent 编排全景">
+  <defs>
+    <pattern id="dotgrid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="11" cy="11" r="1" fill="#cbd5e1" opacity="0.55"/>
+    </pattern>
+    <filter id="cardshadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#475569"/>
+    </marker>
+    <marker id="arr-cobalt" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2154e8"/>
+    </marker>
+    <marker id="arr-emerald" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#15803d"/>
+    </marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#6d28d9"/>
+    </marker>
+  </defs>
+
+  <rect x="1" y="1" width="958" height="534" rx="16" fill="#f8fafd" stroke="#d5dfee" stroke-width="1.5"/>
+  <rect x="2" y="2" width="956" height="532" rx="15" fill="url(#dotgrid)"/>
+
+  <!-- Header -->
+  <rect x="24" y="18" width="6" height="42" rx="3" fill="#6d28d9"/>
+  <text x="42" y="37" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="18.5" font-weight="700" fill="#0f172a">Facet 三端插件拆分与会话 A 内 Harness / 主子 Agent 编排</text>
+  <text x="42" y="57" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12.2" fill="#64748b">同一插件按 Host 拆出三份 Facet 登记至 Registry；同一会话内主 Agent 与 3 个子 Agent 共用 1 个 Session Worker 进程</text>
+  <line x1="24" y1="72" x2="936" y2="72" stroke="#e2e8f0" stroke-width="1.2"/>
+
+  <!-- SECTION 1: Facets & Registry -->
+  <rect x="24" y="84" width="912" height="36" rx="9" fill="#0f172a" filter="url(#cardshadow)"/>
+  <text x="480" y="106" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12" font-weight="700" fill="#f8fafc">plugins/terminals 共享声明层：contract.ts（工具开关与 ID） + own.ts（远程对象契约） → 登记至 Registry</text>
+
+  <line x1="170" y1="120" x2="170" y2="140" stroke="#2154e8" stroke-width="1.8" marker-end="url(#arr-cobalt)"/>
+  <line x1="480" y1="120" x2="480" y2="140" stroke="#15803d" stroke-width="1.8" marker-end="url(#arr-emerald)"/>
+  <line x1="790" y1="120" x2="790" y2="140" stroke="#6d28d9" stroke-width="1.8" marker-end="url(#arr-purple)"/>
+
+  <!-- Facet 1: Browser -->
+  <rect x="24" y="144" width="292" height="122" rx="11" fill="#eef3ff" stroke="#2154e8" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <rect x="38" y="155" width="264" height="22" rx="11" fill="#2154e8"/>
+  <text x="170" y="170" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.2" font-weight="700" fill="#ffffff">浏览器 Facet（web.tsx · defineFacet）</text>
+  <text x="40" y="196" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.8" fill="#1e293b">• 将终端面板、命令与工具卡片挂入侧栏</text>
+  <text x="40" y="216" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.8" fill="#1e293b">• terminals-pane.tsx 订阅 Terminals 列表</text>
+  <text x="40" y="236" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.8" fill="#1e293b">• attach-socket.ts 收发实时终端流</text>
+  <text x="40" y="255" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10" fill="#1a3fa8">Coding 应用从 Registry 动态加载，无需硬编码</text>
+
+  <!-- Facet 2: Server -->
+  <rect x="334" y="144" width="292" height="122" rx="11" fill="#ecfdf3" stroke="#15803d" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <rect x="348" y="155" width="264" height="22" rx="11" fill="#15803d"/>
+  <text x="480" y="170" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.2" font-weight="700" fill="#ffffff">Pi Server Facet（server.ts · 5 行装配）</text>
+  <text x="350" y="196" font-family="Consolas, monospace" font-size="10.3" font-weight="700" fill="#14532d">serveStore / serveHost / serveTerminals</text>
+  <text x="350" y="213" font-family="Consolas, monospace" font-size="10.3" font-weight="700" fill="#14532d">serveTerminalTools / serveAttach</text>
+  <text x="350" y="234" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.8" fill="#1e293b">• tools-object.ts 校验身份与机器 Work 权限</text>
+  <text x="350" y="254" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10" fill="#15803d">pi-roam apply 按宿主分发，不停远端 pi-env</text>
+
+  <!-- Facet 3: Worker -->
+  <rect x="644" y="144" width="292" height="122" rx="11" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <rect x="658" y="155" width="264" height="22" rx="11" fill="#6d28d9"/>
+  <text x="790" y="170" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.2" font-weight="700" fill="#ffffff">Worker Facet（worker.ts · 工具注入）</text>
+  <text x="660" y="196" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.8" fill="#1e293b">• 按会话开关向 Harness 提供终端工具</text>
+  <text x="660" y="216" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.8" fill="#1e293b">• tools.ts 解析目标机器位置与参数</text>
+  <text x="660" y="236" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.8" fill="#1e293b">• 经 TerminalTools 引用远程调用 Server</text>
+  <text x="660" y="255" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10" fill="#6d28d9">插件可按需只实现部分端（如仅 Web+Server）</text>
+
+  <!-- SECTION 2: Session Worker A Internal Harness & Subagents -->
+  <rect x="20" y="280" width="920" height="200" rx="12" fill="#ffffff" fill-opacity="0.78" stroke="#94a3b8" stroke-width="1.3"/>
+  <rect x="34" y="290" width="430" height="22" rx="11" fill="#475569"/>
+  <text x="249" y="305" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.2" font-weight="700" fill="#ffffff">Session Worker A 内部编排（按需 fork · 持续空闲 5 分钟自动退出）</text>
+
+  <!-- Left: Harness Assembly -->
+  <rect x="34" y="324" width="224" height="142" rx="10" fill="#fff8e6" stroke="#d9820b" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <text x="46" y="344" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12" font-weight="700" fill="#925400">Harness 装配（plugins/harness）</text>
+  <text x="46" y="365" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.6" fill="#334155">• 装配模型、目录、Prompt、Skills</text>
+  <text x="46" y="383" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.6" fill="#334155">• 读取生效 Thing 与 Hooks 配置</text>
+  <rect x="44" y="394" width="204" height="62" rx="7" fill="#ffffff" stroke="#fde68a" stroke-width="1.2"/>
+  <text x="52" y="411" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.4" font-weight="700" fill="#925400">默认 Code Mode 懒加载工具：</text>
+  <text x="52" y="428" font-family="Consolas, monospace" font-size="9.5" fill="#1e293b">api("pi__terminals__tools")</text>
+  <text x="52" y="445" font-family="Consolas, monospace" font-size="9.2" fill="#475569">tools.pi__terminals__tools__open</text>
+
+  <line x1="258" y1="395" x2="284" y2="395" stroke="#475569" stroke-width="1.8" marker-end="url(#arr)"/>
+
+  <!-- Middle: Main Agent + 3 Subagents -->
+  <rect x="288" y="324" width="414" height="142" rx="10" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <!-- Main Agent -->
+  <rect x="302" y="335" width="386" height="46" rx="8" fill="#ffffff" stroke="#6d28d9" stroke-width="1.3"/>
+  <text x="314" y="354" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.6" font-weight="700" fill="#4c1d95">主 Agent（Conversation 0 · 分派并汇总）</text>
+  <text x="314" y="372" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.2" fill="#334155">开交互式终端跑 npm run dev（match 仅控返回时机）；区别于一次性 bash</text>
+
+  <!-- Branches to 3 subagents -->
+  <line x1="364" y1="381" x2="364" y2="401" stroke="#6d28d9" stroke-width="1.5" marker-end="url(#arr-purple)"/>
+  <line x1="495" y1="381" x2="495" y2="401" stroke="#6d28d9" stroke-width="1.5" marker-end="url(#arr-purple)"/>
+  <line x1="626" y1="381" x2="626" y2="401" stroke="#6d28d9" stroke-width="1.5" marker-end="url(#arr-purple)"/>
+
+  <rect x="302" y="405" width="122" height="50" rx="7" fill="#ffffff" stroke="#c4b5fd" stroke-width="1.2"/>
+  <text x="363" y="424" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" font-weight="700" fill="#0f172a">子 Agent 01</text>
+  <text x="363" y="442" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10" fill="#475569">检查入口代码</text>
+
+  <rect x="434" y="405" width="122" height="50" rx="7" fill="#ffffff" stroke="#c4b5fd" stroke-width="1.2"/>
+  <text x="495" y="424" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" font-weight="700" fill="#0f172a">子 Agent 02</text>
+  <text x="495" y="442" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10" fill="#475569">检查依赖配置</text>
+
+  <rect x="566" y="405" width="122" height="50" rx="7" fill="#ffffff" stroke="#c4b5fd" stroke-width="1.2"/>
+  <text x="627" y="424" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" font-weight="700" fill="#0f172a">子 Agent 03</text>
+  <text x="627" y="442" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10" fill="#475569">检查测试用例</text>
+
+  <line x1="702" y1="364" x2="726" y2="364" stroke="#475569" stroke-width="1.8" marker-end="url(#arr)"/>
+  <line x1="702" y1="428" x2="726" y2="428" stroke="#475569" stroke-width="1.8" marker-end="url(#arr)"/>
+
+  <!-- Right: External Boundaries -->
+  <rect x="730" y="324" width="196" height="66" rx="9" fill="#eef3ff" stroke="#2154e8" stroke-width="1.4" filter="url(#cardshadow)"/>
+  <text x="828" y="344" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.4" font-weight="700" fill="#1a3fa8">独立 Conversation 配置</text>
+  <text x="828" y="362" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.2" fill="#334155">各自独立选模型 / 目录 / 工具</text>
+  <text x="828" y="378" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="9.8" fill="#b42318">Worker 崩则 4 段对话同受影响</text>
+
+  <rect x="730" y="400" width="196" height="66" rx="9" fill="#ecfdf3" stroke="#15803d" stroke-width="1.4" filter="url(#cardshadow)"/>
+  <text x="828" y="420" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.4" font-weight="700" fill="#14532d">跨会话协作（连会话 B）</text>
+  <text x="828" y="438" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.2" fill="#334155">走 agent-to-agent 插件</text>
+  <text x="828" y="454" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="9.8" fill="#15803d">受 Agent 网络 / 收件箱 / 权限约束</text>
+
+  <!-- Bottom summary bar -->
+  <rect x="20" y="490" width="920" height="34" rx="9" fill="#0f172a"/>
+  <text x="480" y="511" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="700" fill="#f8fafc">双层隔离防线：Chord 连接侧 Principal + principalKey（admitOwnWorker 拒参数越权） · Pi Roam Place / Thing / 角色 tick（Work vs Read / Use）</text>
+</svg>
