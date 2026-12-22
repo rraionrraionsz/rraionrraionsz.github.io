@@ -84,6 +84,9 @@ body:has(.sky) .md-footer,.md-footer-meta{display:none}
 body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
 .md-typeset h1{font-size:1.65em}
 .md-content{min-width:0}
+#drawer.zoom{padding:10px}
+#drawer.zoom>div{overflow:auto;-webkit-overflow-scrolling:touch;max-height:86dvh;text-align:left}
+#drawer.zoom img{max-width:none;max-height:82dvh;width:auto;height:auto;display:block;margin:0 auto}
 }
 @media(max-width:520px){.sky{background-position:78% center;background-size:auto min(66vw,100%);background-repeat:no-repeat;background-color:var(--paper);height:clamp(242px,66vw,330px)}}
 @media(prefers-reduced-motion:reduce){#dock{transition:none}}
