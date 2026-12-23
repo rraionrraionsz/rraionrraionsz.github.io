@@ -11,7 +11,7 @@ updated: "2026-12-23"
 
 2026 年 12 月 23 日 · Rraion
 
-> 最近在站内陆续梳理了 [《Loop 与 Graph 的最小实践》](../loop-graph-minimal-practice/index.md)、[《读懂 Harness²、auto-harness 与 Jev 决策层》](../harness2-auto-harness-ops/index.md)、[《读懂 Pi Roam：从终端 Agent 到 Agentic OS》](../pi-roam-agentic-os/index.md)，以及 [Codex](../codex-slash-commands-guide/index.md) 和 [Antigravity（AGY）](../agy-slash-commands-guide/index.md) 的斜杠命令体系。顺着「AI 编码工具之上如何搭建工程化 Harness」这条主线，今天系统拆解开源社区超过 5.7 万星的 **BMad Method**——本文严格对照官方最新 **v7.2.1** 文档站点（[docs.bmad-method.org](https://docs.bmad-method.org/)）与开源仓库（[bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD)），前半讲透它的 v7 架构、6+1 专家团队、Ticket Tree 工单树与上下文理论，后半落到**从 0→1 到 1→N 构建一个真实 SaaS 产品**的全流程剧本，讲清楚它在每个环节到底怎样真正起作用。
+> 最近在站内陆续梳理了 [《Loop 与 Graph 的最小实践》](../loop-graph-minimal-practice/index.md)、[《读懂 Harness²、auto-harness 与 Jev 决策层》](../harness2-auto-harness-ops/index.md)、[《读懂 Pi Roam：从终端 Agent 到 Agentic OS》](../pi-roam-agentic-os/index.md)，以及 [Codex](../codex-slash-commands-guide/index.md) 和 [Antigravity（AGY）](../agy-slash-commands-guide/index.md) 的斜杠命令体系。顺着「AI 编码工具之上如何搭建工程化 Harness」这条主线，今天系统拆解开源社区超过 5.7 万星的 **BMad Method**——本文严格对照官方最新 **v7.2.1** 文档站点（[docs.bmad-method.org](https://docs.bmad-method.org/)）与开源仓库（[bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD)），前半讲透它的 v7 架构、6+1 专家团队、Ticket Tree 工单树与上下文理论，后半结合一个**从 0→1 到 1→N 演进的 B2B SaaS 示例场景**，讲清楚它在全流程每个环节到底怎样真正起作用。
 
 ---
 
@@ -66,7 +66,12 @@ npx skills add bmad-code-org/BMAD-METHOD/skills/core-tools --skill '*'
 npx skills add bmad-code-org/BMAD-METHOD/skills/method --skill '*'
 ```
 
-- **原生 Plugin Marketplace（免 Node.js）**：Claude Code（`/plugin marketplace add bmad-code-org/bmad-plugins`）、OpenAI Codex（`codex plugin marketplace add bmad-code-org/bmad-plugins`）、GitHub Copilot CLI、Qwen Code、Cursor 与 Antigravity（`agy plugin install ./bmad-plugins/plugins/bmad`）均提供原生插件市场接入。
+- **原生 Plugin Marketplace（免 Node.js，均须先装 `bmad-core-tools`，再按需加装 `bmad-method` 等扩展插件）**：
+
+    - **Claude Code**：在会话中先执行 `/plugin marketplace add bmad-code-org/bmad-plugins`，再依次 `/plugin install bmad-core-tools@bmad` 与 `/plugin install bmad-method@bmad`（终端亦可用 `claude plugin install`）；
+    - **OpenAI Codex**：先在终端运行 `codex plugin marketplace add bmad-code-org/bmad-plugins` 注册插件市场，再在 Codex CLI 运行 `/plugins`（或打开 Codex App 插件浏览器）安装 `bmad-core-tools` 与 `bmad-method` 等扩展插件，**安装后需新开一个会话生效**；
+    - **Antigravity（AGY）**：先克隆插件仓库 `git clone --depth 1 https://github.com/bmad-code-org/bmad-plugins.git`，再执行 `agy plugin install ./bmad-plugins/plugins/bmad` 安装自包含 bundle（含 `core-tools` + `method` + `toolsmith`），或分别安装 `plugins/` 下的单模块目录；
+    - **GitHub Copilot CLI / Qwen Code / Cursor**：同样提供对应原生插件市场或目录加载方式（先装 `bmad-core-tools`，再装 `bmad-method` 等可选模块）。
 
 不同 AI 编码工具对应的项目级技能目录如下：
 
@@ -129,48 +134,50 @@ BMad Method（`method` 模块）内置 6 位性格与职责分明的专家 Agent
 
 ---
 
-## 二、BMad 的三大工程支柱：三路线、Ticket Tree 四级海拔与项目上下文理论
+## 二、BMad 的三大工程支柱：三路线、Ticket Tree 三级容器海拔与项目上下文理论
 
 ### 1. 三条尺度路线：仪式感严格匹配变更爆炸半径
 
 BMad 官方文档用三个渐进实战示范了「规模分级」（`Walk Through Three Routes`），避免“杀鸡用牛刀”或“裸奔盖大楼”：
 
-| 路线 | 适用规模 | 典型流程 | 耗时参考 |
+| 路线 | 适用规模 | 典型流程 | 官方教程示例耗时 |
 | :--- | :--- | :--- | :--- |
-| **Quick build** | 单一自包含改动或小工具（≤ 500 行净变更） | 直奔 `bmad-build`（≤ 100 行且 ≤ 5 个简单文件自动走 One-shot 免停顿；更大则走 Full 先审计划） | ~15 分钟 |
+| **Quick build** | 单一自包含改动或小工具（单次会话规模参考约 500 行新增或修改代码，不计测试） | 直奔 `bmad-build`（≤ 100 行且 ≤ 5 个简单文件自动走 One-shot 免停顿；更大则走 Full 先审计划） | ~15 分钟 |
 | **Product Owner route** | 规则清晰、含数个关联功能的轻量应用/中型特性 | 跳过 PRD/UX/共享架构，直接找 Sofia 建单 Epic 拆几个 Story → 逐个构建 | ~1 小时 |
-| **Full route** | 多模块、多角色对齐或核心商业产品（典型 SaaS） | Brief → PRD → UX → 切 Epics → 共享架构 → Epic 1 细化 Story → 构建首轮 Epic → 复盘 | ~2 小时规划起步 |
+| **Full route** | 多模块、多角色对齐或核心商业产品（典型 SaaS） | Brief → PRD → UX → 切 Epics → 共享架构 → Epic 1 细化 Story → 构建首轮 Epic → 复盘 | ~2 小时（全流程示例） |
 
 > **极小改动红线**：改个错别字、调一行样式或重命名文案，官方明确建议**根本不用开 BMad 技能**，直接让编码工具改即可。
 
-### 2. Ticket Tree 四级海拔与 Just-in-Time Epic Inception
+### 2. Ticket Tree 三级容器海拔、叶工单与 Just-in-Time Epic Inception
 
-当项目跨出单次对话的边界，所有规划文档、工单和构建记录都收纳在项目内的 **`_bmad-output/`**（多仓项目可放在共享父目录或通过 `git config bmad.workspace` 指向统一规划仓），按范围大小分成四个海拔层级：
+当项目跨出单次对话的边界，所有规划文档、工单和构建记录都收纳在项目内的 **`_bmad-output/`**（多仓项目可放在共享父目录或通过 `git config bmad.workspace` 指向统一规划仓），按范围大小划分为 **3 个容器海拔**（Altitude 0 `program-*` / Altitude 1 `initiative-*` / Altitude 2 `epic-*`）与底层的 **叶工单**（`story` / `bug` / `spike`）：
 
-![Ticket Tree 四级海拔、按需展开与端到端垂直 Story 原则](fig-ticket-tree-altitudes.svg)
+![Ticket Tree 三级容器海拔、叶工单与端到端垂直 Story 原则](fig-ticket-tree-altitudes.svg)
 *点击图片可放大查看细节*
 
 ```text
 _bmad-output/
-├── program-<slug>/                    # Altitude 0（可选）：多 Initiative 组合
+├── program-<slug>/                    # Altitude 0（可选）：多 Initiative 组合容器
 │   ├── program-<slug>.md
-│   └── tickets/tickets.toml           # [[initiative]] 按序排列
-├── initiative-<slug>/                 # Altitude 1：产品级或大型特性集
+│   └── tickets/
+│       ├── tickets.toml               # [[initiative]] 按序排列
+│       └── initiative-<slug>/         # 嵌套子 Initiative（位于 program-*/tickets/ 下）
+├── initiative-<slug>/                 # Altitude 1（亦可作为独立顶层产品级大项）
 │   ├── initiative-<slug>.md           # CAP-N 能力、INV-N 全局不变量、OKR-N
 │   ├── prd-<slug>/                    # John 产出的 PRD
 │   ├── ux-system-<slug>/              # Sally 产出的 DESIGN.md / EXPERIENCE.md
 │   ├── arch-spine-<slug>/             # Winston 产出的共享架构与 ADR
 │   └── tickets/
 │       ├── tickets.toml               # [[epic]] 按构建顺序排列
-│       └── epic-<slug>/               # Altitude 2：单个独立可见业务能力
+│       └── epic-<slug>/               # Altitude 2（亦支持独立顶层单 Epic）
 │           ├── epic-<slug>.md
 │           ├── .memlog.md             # 跨会话记忆日志
 │           ├── epic-<slug>-retrospective.md
 │           └── tickets/
 │               ├── tickets.toml       # [[entry]] Story/Bug/Spike 列表
-│               ├── story-<slug>.md    # Refined Story（原子化 EARS 验收规格）
+│               ├── story-<slug>.md    # Refined Story 叶工单（原子化 EARS 验收规格）
 │               └── story-<slug>-plan.md  # 本地构建计划与实时状态
-└── backlog/                           # 独立 Bug / Spike 工单
+└── backlog/                           # 独立叶工单（不依附 Epic 的 Bug / Spike）
 ```
 
 这套结构里最精妙的机制叫 **Just-in-Time Epic Inception（准时史诗启动）**：
@@ -241,10 +248,10 @@ SaaS 架构最怕“边写边改底座”——前期没想清楚租户隔离和
 ![bmad-build-auto 与 bmad-loop 自主开发循环工程护栏闭环](fig-autonomous-loop-guardrails.svg)
 *点击图片可放大查看细节*
 
-- **不自己发明任务**：单次 `bmad-build-auto` 只执行你或编排器明确传入的一张工单，自动跳过标记需人工介入的 Story，并尊重预设的 `plan_checkpoint`（可在规划后暂停 `Halt after planning.` 待审）与 `done_checkpoint`。
-- **强前置门禁**：开写前强制检查宿主的阻塞式 Subagent 能力、干净 Git 工作区与 Epic 分支匹配度；不满足立刻停机标 `blocked`，绝不带脏工作区硬跑。
-- **强制独立 Subagent 多视角审查**：写完代码与单元测试后，自动拉起隔离的审查子代理过一遍 diff；本次改动引入的 Bug 当场修补重测（修补循环超过 5 轮未收敛直接 `blocked`），顺手发现的历史旧问题写入 `deferred-work.md` 绝不污染当前 Diff。
-- **绝不越权 Push 与结单**：通过后仅在当前 Epic 分支创建规范的**本地 Git Commit**，**永不自动 `git push`**，并将状态停在 **`built`**。对于支付、权限等高风险 SaaS Story，你可以追加一次深度独立审查（`/bmad-code-review` 默认开启 4 个并行透镜：Blind Hunter、Edge Case Hunter、Verification Gap Reviewer、Intent Alignment Auditor），或用 `bmad-qa-generate-e2e-tests` / **TEA 模块（Murat）** 的 `bmad-tea-automate`、`bmad-tea-trace` 补齐 API/E2E 回归与发布门禁，最后经你亲测确认，再告诉 Sofia `mark story 1.2 done`。
+- **不自己发明任务，关卡由外层编排执行**：单次 `bmad-build-auto` 只处理明确传入的一份目标——除工单树 Ticket（如 `ticket 2.3`）外，还可接收已有计划文件、意图文件或自由描述，绝不自行挑选下一张工单；**跳过标记为人工步骤的条目，以及执行 `plan_checkpoint`（规划后暂停待审）与 `done_checkpoint`（构建后暂停）两道关卡，均由 Amelia 或外层编排器（如 `bmad-loop`）负责**，`bmad-build-auto` 自身会忽略这两个字段（人工单跑时若想在规划后停顿，可在提示里显式附加 `Halt after planning.`）。
+- **硬前置门禁**：编码工具**必须支持阻塞式（blocking）Subagent 调用**，否则 `bmad-build-auto` 立刻停机标 `blocked`（`no subagents`）；当项目处于 Git 版本控制（非 `NO_VCS`）时，开写前还会强制校验干净工作区、当前分支匹配所属 Epic 且仓库元数据可写。
+- **独立 Subagent 审查与遗留项记录**：写完代码与单元测试后，会通过阻塞式 Subagent 独立审查 diff——**默认 `quick` 审查深度下运行单名独立审查子代理，仅在 `thorough` 深度时才默认启用四视角并行审查**（Blind Hunter、Edge Case Hunter、Verification Gap Reviewer、Intent Alignment Auditor）；本次引入的问题当场修补重测，若因规划缺陷触发 `bad_plan` 回退且循环超过 **5 轮**仍未收敛则停机 `blocked`；审查顺手发现的历史遗留问题会追加到计划文件头部的 **`deferred` 字段**（而非 `deferred-work.md`），避免污染当前 Diff。
+- **仅本地提交，并严格区分 `bmad-build-auto` 与 `bmad-loop` 的结单行为**：在 Git 仓库（非 `NO_VCS`）中通过后，仅在当前 Epic 分支创建规范的**本地 Git Commit**，**永不自动 `git push`**；`bmad-build-auto` 单次常规成功始终停在 **`built`**、从不自行标 `done`（若因意图缺口或检查失败停机为 `blocked`，需人工查看 `blocked_reason`，停机时不保证工作区绝对干净，可能需人工检查清理）。**但使用外层编排器 `bmad-loop` 时需特别注意**：在 v7 票树模式下，`bmad-loop` 默认 `mark_done = "auto"`，会在验证与审查通过后自动将工单标为 `done`；若希望强制人工终审后再结单，需在 `[tickets]` 下配置 `mark_done = "never"`。对于支付、权限等高风险 SaaS Story，仍建议追加独立 `bmad-code-review`（`thorough`）或搭配 `bmad-qa-generate-e2e-tests` / **TEA 模块（Murat）** 的 `bmad-tea-automate`、`bmad-tea-trace` 补齐 API/E2E 回归与发布门禁，确认无误后再由 Sofia 执行 `mark story 1.2 done`。
 
 ### 阶段 4｜1→N 存量 SaaS 迭代演进：安全接入高风险特性（如上线 Stripe 订阅计费）
 
@@ -255,6 +262,7 @@ SaaS 架构最怕“边写边改底座”——前期没想清楚租户隔离和
 
     - 简单修复或小增强，直接开新会话跑 `bmad-build`（它会先静默扫描现有仓库，主动沿用已有代码模式）；
     - 跨模块的高风险大特性，单独立一个新 Epic：让 John 读完现网代码再补 Epic PRD，Sally 只画新增的定价/账单页与超额拦截状态，Winston 紧贴现网表结构设计 Webhook 幂等表、计费状态机与零停机灰度迁移方案，最后由 Sofia 切出有序 Story。
+
 3. **用 `bmad-customize` 固化团队工程纪律与外部看板同步**：团队可以直接对 `bmad` 说：*“定制 build 技能：凡涉及修改接口必须校验 API 向后兼容，并默认开启 thorough 深度审查”*，规则自动落盘至 `_bmad/custom/` 随 Git 共享给全体成员；如果团队日常用 Jira、Linear、GitHub Issues 或 Notion 协作，还能让 Sofia 执行 `/bmad-agent-po set up the ticket store`，把本地工单树镜像发布到外部看板，同时继续保留仓库内 Markdown 作为编码代理的唯一准确工作源。
 
 ### 阶段 5｜每轮 Epic 复盘与组织资产沉淀：让 AI 工程体系越跑越稳
@@ -280,7 +288,7 @@ SaaS 架构最怕“边写边改底座”——前期没想清楚租户隔离和
 | **3. 粗原型转正式多租户 SaaS** | `Turn a Prototype into a Product` | Sofia + Sally + Winston + Amelia | 经验笔记、正式 `DESIGN.md` / `arch-spine-*`、受测生产代码 | 决定丢弃或保留原型代码、审核共享安全边界 |
 | **4. 存量 SaaS 加 Stripe 计费** | `bmad-project-context` → 独立 Epic | Mary/Winston（读现网）+ Sofia + Amelia + TEA | 精简 `AGENTS.md`、计费 Epic、迁移与 Webhook 幂等方案、E2E | 审阅迁移回滚方案、对高风险 Story 跑 `thorough` 审查 |
 | **5. 紧急修复线上生产 Bug** | 新会话直接 `/bmad-build` | Amelia（`bmad-build` + 必要时 `bmad-code-review`） | 根因修复、回归测试、干净本地提交 | 复核 Diff 与复现验证后人工 Push / 发布 |
-| **6. 多人团队批量推进成熟 Epic** | 确认范式后启自主循环 | Sofia（审 Story）+ `bmad-build-auto` / `bmad-loop` + 外部看板 | 批量本地提交、`built` 计划报告、`deferred-work.md`、史诗复盘 | 处理 `blocked` 阻断、逐项验收标 `done` 与合并 PR |
+| **6. 多人团队批量推进成熟 Epic** | 确认范式后启自主循环 | Sofia（审 Story）+ `bmad-build-auto` / `bmad-loop` + 外部看板 | 批量本地提交、`built` 计划报告（含 `deferred` 遗留记录）、史诗复盘 | 按需将 `bmad-loop` 配为 `mark_done = "never"` 保留人工终审、处理 `blocked` 阻断与合并 PR |
 
 ---
 
@@ -288,10 +296,10 @@ SaaS 架构最怕“边写边改底座”——前期没想清楚租户隔离和
 
 任何工程框架都有适用边界，落地 BMad v7 时以下五条实话务必先看清：
 
-1. **宿主能力与上下文纪律是硬门槛**：BMad 的多视角审查与 `bmad-build-auto` 强依赖宿主工具的 **Skills** 与 **Subagent** 能力（无 Subagent 时无人值守模式会直接 `blocked`）；同时，一定要听从它的提示——**在规划转构建、Story 切换等关键节点主动开新聊天窗口（Fresh Chat）或做上下文压缩**，让 Agent 从落盘的工单文件冷启动，而不是拖着几万 Token 的旧对话硬撑。
+1. **宿主能力与上下文纪律是硬门槛**：BMad 的多视角审查与 `bmad-build-auto` 强依赖宿主工具的 **Skills** 与 **阻塞式 Subagent** 能力（无阻塞式 Subagent 时无人值守模式会直接 `blocked`）；同时，一定要听从它的提示——**在规划转构建、Story 切换等关键节点主动开新聊天窗口（Fresh Chat）或做上下文压缩**，让 Agent 从落盘的工单文件冷启动，而不是拖着几万 Token 的旧对话硬撑。
 2. **警惕“过度仪式化”的惯性**：看到 6 位专家齐全很容易手痒，连改一个列表排序都要走完 Brief → PRD → UX → 架构。记住 BMad 自己的准则：**能 1 句话改完的小事别开 BMad，能单次 `bmad-build` 解决的别立 Initiative**。
-3. **Token 与等待时间成本要按风险分层**：`thorough` 深度审查并行跑 4 个独立透镜、`bmad-party-mode --mode subagent` 消耗约 3 倍 Token，适合核心鉴权、计费和合并 PR 前；日常快速迭代保持默认 `quick` 审查即可，把高算力留给高爆炸半径模块。
-4. **“无人值守循环”绝不等于“无人验收”**：`bmad-build-auto` 和 `bmad-loop` 刻意不自动 `git push`、不自动把工单标 `done`，正是为了守住人类责任边界。把 `built` 当成“已准备就绪的待检半成品”，切忌盲目合入生产分支。
+3. **Token 与等待时间成本要按风险分层**：`thorough` 深度审查并行跑 4 个独立透镜、`bmad-party-mode --mode subagent` 消耗约 3 倍 Token，适合核心鉴权、计费和合并 PR 前；日常快速迭代保持默认 `quick` 审查（单名独立审查子代理）即可，把高算力留给高爆炸半径模块。
+4. **“无人值守循环”绝不等于“无人验收”，且需区分 `build-auto` 与 `bmad-loop` 结单策略**：`bmad-build-auto` 单次常规成功始终停在 `built`、从不自行标 `done` 也绝不自动 `git push`；但外层编排器 `bmad-loop` 在 v7 票树模式下默认 `mark_done = "auto"`，验证审查通过后会自动结单。若你的 SaaS 团队要求所有工单必须人工终审后再标 `done`，务必在 `[tickets]` 下配置 `mark_done = "never"`；同时留意 `blocked` 停机不保证工作区绝对干净，恢复前须先核查并清理现场。
 5. **商业真相库 `company/` 的隐私隔离红线**：如果同时安装了 Founder 模块，Nadia 维护的 `company/` 包含资金跑道、股权表（`cap-table.json`）、投资人名单与客户原始访谈。**若软件仓库是开源或多人可见仓库，务必将 `company/` 放在独立的私有目录，或严格配置 `.gitignore`，切勿误提交到公开仓库。**
 
 ---
