@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 548" width="960" height="548" role="img" aria-label="bmad-build-auto 与 bmad-loop 自主开发循环工程护栏闭环">
+  <defs>
+    <pattern id="dotgrid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="11" cy="11" r="1" fill="#cbd5e1" opacity="0.55"/>
+    </pattern>
+    <filter id="cardshadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arr-cobalt" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2154e8"/>
+    </marker>
+    <marker id="arr-emerald" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#15803d"/>
+    </marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#6d28d9"/>
+    </marker>
+    <marker id="arr-coral" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#d94f47"/>
+    </marker>
+  </defs>
+
+  <rect x="1" y="1" width="958" height="546" rx="16" fill="#f8fafd" stroke="#d5dfee" stroke-width="1.5"/>
+  <rect x="2" y="2" width="956" height="544" rx="15" fill="url(#dotgrid)"/>
+
+  <!-- Header -->
+  <rect x="24" y="18" width="6" height="42" rx="3" fill="#6d28d9"/>
+  <text x="42" y="37" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="18.5" font-weight="700" fill="#0f172a">自主开发循环工程护栏：bmad-build-auto 与 bmad-loop 状态闭环</text>
+  <text x="42" y="57" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12.2" fill="#64748b">单次只跑一张显式指定的工单：强前置门禁 + 独立 Subagent 审查 + 仅本地提交 + 严格区分 built 与 done</text>
+  <line x1="24" y1="72" x2="936" y2="72" stroke="#e2e8f0" stroke-width="1.2"/>
+
+  <!-- Top Entry Bar -->
+  <rect x="24" y="84" width="912" height="50" rx="10" fill="#eef3ff" stroke="#2154e8" stroke-width="1.4" filter="url(#cardshadow)"/>
+  <text x="42" y="105" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.8" font-weight="700" fill="#1a3fa8">外层编排调度（Amelia 批量驱动 / bmad-loop 确定性 CLI·TUI / 人工单次调用）</text>
+  <text x="42" y="124" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.4" fill="#334155">只传一张明确工单（如 /bmad-build-auto ticket 2.3）· 自动跳过标记需人工步骤的 Story · 尊重 plan_checkpoint / done_checkpoint</text>
+
+  <line x1="132" y1="134" x2="132" y2="156" stroke="#2154e8" stroke-width="2" marker-end="url(#arr-cobalt)"/>
+
+  <!-- Main 4-Step Pipeline -->
+  <!-- Step 1: Preflight Guard -->
+  <rect x="24" y="160" width="214" height="168" rx="11" fill="#ffffff" stroke="#2154e8" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <rect x="36" y="171" width="190" height="22" rx="11" fill="#2154e8"/>
+  <text x="131" y="186" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" font-weight="700" fill="#ffffff">① 硬前置护栏校验</text>
+  <text x="36" y="213" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.4" fill="#1e293b">• 强制检测宿主 Subagent 能力</text>
+  <text x="36" y="232" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.4" fill="#1e293b">• 校验干净 Git 工作区</text>
+  <text x="36" y="251" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.4" fill="#1e293b">• 校验当前分支匹配所属 Epic</text>
+  <text x="36" y="270" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.4" fill="#1e293b">• tickets.py find 只读解析工单</text>
+  <text x="36" y="294" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10" font-weight="700" fill="#b42318">任一失败 → 立即停机 blocked</text>
+  <text x="36" y="312" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="9.6" fill="#64748b">（绝不自己发明任务或带脏树硬跑）</text>
+
+  <line x1="238" y1="244" x2="258" y2="244" stroke="#2154e8" stroke-width="2" marker-end="url(#arr-cobalt)"/>
+
+  <!-- Step 2: Plan & Implement -->
+  <rect x="262" y="160" width="214" height="168" rx="11" fill="#ffffff" stroke="#0f766e" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <rect x="274" y="171" width="190" height="22" rx="11" fill="#0f766e"/>
+  <text x="369" y="186" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" font-weight="700" fill="#ffffff">② 局部规划与实现</text>
+  <text x="274" y="213" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.4" fill="#1e293b">• 读取 Story / Epic / UX / 架构</text>
+  <text x="274" y="232" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.4" fill="#1e293b">• 写 story-*-plan.md 锁定意图</text>
+  <text x="274" y="251" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.4" fill="#1e293b">• 可选 Halt after planning 暂停</text>
+  <text x="274" y="270" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.4" fill="#1e293b">• 独立编码实现 + 运行测试套件</text>
+  <text x="274" y="294" font-family="Consolas, monospace" font-size="9.6" font-weight="700" fill="#0f766e">draft → ready-for-dev →</text>
+  <text x="274" y="311" font-family="Consolas, monospace" font-size="9.6" font-weight="700" fill="#0f766e">in-progress → in-review</text>
+
+  <line x1="476" y1="244" x2="496" y2="244" stroke="#6d28d9" stroke-width="2" marker-end="url(#arr-purple)"/>
+
+  <!-- Step 3: Mandatory Independent Subagent Review -->
+  <rect x="500" y="160" width="214" height="168" rx="11" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <rect x="512" y="171" width="190" height="22" rx="11" fill="#6d28d9"/>
+  <text x="607" y="186" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" font-weight="700" fill="#ffffff">③ 独立 Subagent 审查</text>
+  <text x="512" y="213" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.4" fill="#1e293b">• 阻塞调用独立审查视角：</text>
+  <text x="512" y="232" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.2" fill="#4c1d95">  Adversarial / Edge case /</text>
+  <text x="512" y="249" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.2" fill="#4c1d95">  Verification gap / Intent</text>
+  <text x="512" y="270" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.4" fill="#1e293b">• 本次引入问题当场修补重测</text>
+  <text x="512" y="289" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.4" fill="#1e293b">• 历史旧问题记入 deferred-work</text>
+  <text x="512" y="311" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="9.8" font-weight="700" fill="#6d28d9">修补循环上限 5 轮 · 不收敛即停机</text>
+
+  <line x1="714" y1="244" x2="734" y2="244" stroke="#15803d" stroke-width="2" marker-end="url(#arr-emerald)"/>
+
+  <!-- Step 4: Local Commit & Clean Stop -->
+  <rect x="738" y="160" width="198" height="168" rx="11" fill="#ecfdf3" stroke="#15803d" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <rect x="750" y="171" width="174" height="22" rx="11" fill="#15803d"/>
+  <text x="837" y="186" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" font-weight="700" fill="#ffffff">④ 仅本地提交并停机</text>
+  <text x="750" y="213" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.4" fill="#1e293b">• 创建规范本地 Git Commit</text>
+  <text x="750" y="232" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.4" font-weight="700" fill="#b42318">• 绝不自动 git push 远端</text>
+  <text x="750" y="251" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.4" fill="#1e293b">• 二次验证工作区干净</text>
+  <text x="750" y="270" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.4" fill="#1e293b">• 写终态至 plan frontmatter</text>
+  <text x="750" y="294" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.2" font-weight="700" fill="#14532d">停在 status: built</text>
+  <text x="750" y="312" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="9.6" fill="#15803d">（永不越权自动标 done）</text>
+
+  <!-- Two Terminal Outcomes Below -->
+  <line x1="837" y1="328" x2="837" y2="362" stroke="#15803d" stroke-width="2" marker-end="url(#arr-emerald)"/>
+  <line x1="369" y1="328" x2="369" y2="362" stroke="#d94f47" stroke-width="1.8" stroke-dasharray="5 3" marker-end="url(#arr-coral)"/>
+  <line x1="607" y1="328" x2="607" y2="345" stroke="#d94f47" stroke-width="1.8" stroke-dasharray="5 3"/>
+  <path d="M 607 345 L 369 345" fill="none" stroke="#d94f47" stroke-width="1.8" stroke-dasharray="5 3"/>
+
+  <!-- Outcome A: Blocked (Safe Halt) -->
+  <rect x="24" y="366" width="446" height="126" rx="11" fill="#fff1f2" stroke="#d94f47" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <rect x="38" y="377" width="246" height="22" rx="11" fill="#d94f47"/>
+  <text x="161" y="392" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.2" font-weight="700" fill="#ffffff">安全停机分支 · status: blocked</text>
+  <text x="40" y="418" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.5" fill="#1e293b">• 触发条件：产品意图缺口（intent gap）、验证失败、审查不收敛、缺 Subagent</text>
+  <text x="40" y="438" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.5" fill="#1e293b">• 安全动作：写入 blocked_reason 并保持仓库干净，不强行猜需求写烂代码</text>
+  <text x="40" y="458" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.5" fill="#1e293b">• 恢复方式：通过 Sofia 补齐规格或改为交互式 bmad-build 接手清阻</text>
+  <text x="40" y="479" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10" font-weight="700" fill="#991b1b">本质：blocked 是工程安全阀，而非失控崩溃</text>
+
+  <!-- Outcome B: Built -> Human Acceptance -> Done -->
+  <rect x="490" y="366" width="446" height="126" rx="11" fill="#ecfdf3" stroke="#15803d" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <rect x="504" y="377" width="320" height="22" rx="11" fill="#15803d"/>
+  <text x="664" y="392" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.2" font-weight="700" fill="#ffffff">正常交付分支 · built → 人类验收 → done</text>
+  <text x="506" y="418" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.5" fill="#1e293b">• built 即可解除后续依赖工单阻塞，让批量流水线持续推进</text>
+  <text x="506" y="438" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.5" fill="#1e293b">• 高风险 SaaS 变更可追加 bmad-code-review (thorough) 或 bmad-walkthrough</text>
+  <text x="506" y="458" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.5" fill="#1e293b">• 人类亲测确认后，通过 Sofia 执行 mark story X.Y done 正式结单</text>
+  <text x="506" y="479" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10" font-weight="700" fill="#14532d">底线：AI 负责高质量产出 built · 人类始终保留 done 与 push 的拍板权</text>
+
+  <!-- Bottom summary bar -->
+  <rect x="24" y="504" width="912" height="32" rx="9" fill="#0f172a"/>
+  <text x="480" y="524" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.4" font-weight="700" fill="#f8fafc">推荐实践：每个新 Epic 首篇 Story 走交互式 bmad-build 定范式，后续验收标准清晰的常规 Story 交给 bmad-build-auto / bmad-loop 量产</text>
+</svg>

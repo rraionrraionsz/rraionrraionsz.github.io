@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 568" width="960" height="568" role="img" aria-label="BMad 在 SaaS 构建全生命周期中的 5 阶段协同剧本">
+  <defs>
+    <pattern id="dotgrid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="11" cy="11" r="1" fill="#cbd5e1" opacity="0.55"/>
+    </pattern>
+    <filter id="cardshadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arr-cobalt" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2154e8"/>
+    </marker>
+    <marker id="arr-emerald" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#15803d"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#d9820b"/>
+    </marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#6d28d9"/>
+    </marker>
+  </defs>
+
+  <rect x="1" y="1" width="958" height="566" rx="16" fill="#f8fafd" stroke="#d5dfee" stroke-width="1.5"/>
+  <rect x="2" y="2" width="956" height="564" rx="15" fill="url(#dotgrid)"/>
+
+  <!-- Header -->
+  <rect x="24" y="18" width="6" height="42" rx="3" fill="#d9820b"/>
+  <text x="42" y="37" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="18.5" font-weight="700" fill="#0f172a">BMad 在 SaaS 全生命周期中的 5 阶段实战剧本（0→1 到 1→N）</text>
+  <text x="42" y="57" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12.2" fill="#64748b">从商业算账防造伪需求，到多租户/鉴权/计费蓝图冻结、自主循环量产、存量安全演进与复盘反哺闭环</text>
+  <line x1="24" y1="72" x2="936" y2="72" stroke="#e2e8f0" stroke-width="1.2"/>
+
+  <!-- TOP ROW: Stages 1, 2, 3 (0 -> 1 Greenfield) -->
+  <!-- Stage 1 -->
+  <rect x="24" y="88" width="286" height="196" rx="12" fill="#fff8e6" stroke="#d9820b" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <rect x="38" y="99" width="258" height="23" rx="11" fill="#d9820b"/>
+  <text x="167" y="114" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.2" font-weight="700" fill="#ffffff">阶段 1 · 商业验证与定位（先证伪）</text>
+  <text x="40" y="142" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" font-weight="700" fill="#925400">主角：Nadia (Founder) + Mary (Analyst)</text>
+  <text x="40" y="163" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.4" fill="#1e293b">• company/ 统一商业真相库</text>
+  <text x="40" y="182" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.4" fill="#1e293b">• 脚本精算 Runway / Default-Alive</text>
+  <text x="40" y="201" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.4" fill="#1e293b">• Unit Economics / cap-table.json</text>
+  <text x="40" y="220" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.4" fill="#1e293b">• 访谈证据 + Pitch Room 5 投资人压测</text>
+  <text x="40" y="239" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.4" fill="#1e293b">• Mary 竞品/PRFAQ + 事前验尸</text>
+  <rect x="38" y="251" width="258" height="23" rx="6" fill="#ffffff" stroke="#fde68a" stroke-width="1"/>
+  <text x="167" y="266" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10" font-weight="700" fill="#925400">解决痛点：防止花 3 个月做出没人付费的 SaaS</text>
+
+  <line x1="310" y1="186" x2="334" y2="186" stroke="#d9820b" stroke-width="2" marker-end="url(#arr-amber)"/>
+
+  <!-- Stage 2 -->
+  <rect x="338" y="88" width="286" height="196" rx="12" fill="#eef3ff" stroke="#2154e8" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <rect x="352" y="99" width="258" height="23" rx="11" fill="#2154e8"/>
+  <text x="481" y="114" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.2" font-weight="700" fill="#ffffff">阶段 2 · 0→1 绿地蓝图冻结</text>
+  <text x="354" y="142" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" font-weight="700" fill="#1a3fa8">主角：John + Sally + Winston + Sofia</text>
+  <text x="354" y="163" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.4" fill="#1e293b">• John：Initiative PRD（明确边界与非目标）</text>
+  <text x="354" y="182" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.4" fill="#1e293b">• Sally：DESIGN.md / EXPERIENCE.md 交互流</text>
+  <text x="354" y="201" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.4" fill="#1e293b">• Winston：arch-spine（多租户隔离/RBAC/幂等）</text>
+  <text x="354" y="220" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.4" fill="#1e293b">• party-mode 圆桌辩论关键架构取舍</text>
+  <text x="354" y="239" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.4" fill="#1e293b">• Sofia：切 4 个 Epic，仅展开 Epic 1 EARS</text>
+  <rect x="352" y="251" width="258" height="23" rx="6" fill="#ffffff" stroke="#c7d6fa" stroke-width="1"/>
+  <text x="481" y="266" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10" font-weight="700" fill="#1a3fa8">解决痛点：杜绝租户、权限与计费底座互相打架</text>
+
+  <line x1="624" y1="186" x2="648" y2="186" stroke="#2154e8" stroke-width="2" marker-end="url(#arr-cobalt)"/>
+
+  <!-- Stage 3 -->
+  <rect x="652" y="88" width="284" height="196" rx="12" fill="#ecfdf3" stroke="#15803d" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <rect x="666" y="99" width="256" height="23" rx="11" fill="#15803d"/>
+  <text x="794" y="114" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.2" font-weight="700" fill="#ffffff">阶段 3 · 骨架定范式 → 自主循环加速</text>
+  <text x="668" y="142" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" font-weight="700" fill="#14532d">主角：Amelia + bmad-loop + Murat (TEA)</text>
+  <text x="668" y="163" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.4" fill="#1e293b">• 首篇 Story 走交互式 bmad-build 定代码范式</text>
+  <text x="668" y="182" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.4" fill="#1e293b">• 常规 EARS Story 交 bmad-build-auto / loop</text>
+  <text x="668" y="201" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.4" fill="#1e293b">• 强制独立 Subagent 多视角审查 + 仅本地提交</text>
+  <text x="668" y="220" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.4" fill="#1e293b">• 搭配 bmad-qa / TEA 补齐 API 与 E2E 门禁</text>
+  <text x="668" y="239" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.4" fill="#1e293b">• 人类验收后由 Sofia 标 done（built ≠ done）</text>
+  <rect x="666" y="251" width="256" height="23" rx="6" fill="#ffffff" stroke="#bbf7d0" stroke-width="1"/>
+  <text x="794" y="266" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10" font-weight="700" fill="#14532d">解决痛点：既省人工盯盘，又不失控乱改代码</text>
+
+  <!-- Connector down from Stage 3 to Stage 4 -->
+  <path d="M 794 284 L 794 318" fill="none" stroke="#15803d" stroke-width="2" marker-end="url(#arr-emerald)"/>
+
+  <!-- BOTTOM ROW: Stage 4 (right) -> Stage 5 (left) -> Feedback loop up to Stage 2/3 -->
+  <!-- Stage 4 (1 -> N Brownfield) -->
+  <rect x="494" y="322" width="442" height="186" rx="12" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <rect x="508" y="333" width="384" height="23" rx="11" fill="#6d28d9"/>
+  <text x="700" y="348" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.2" font-weight="700" fill="#ffffff">阶段 4 · 1→N 存量 SaaS 安全演进（如接入 Stripe 计费）</text>
+  <text x="510" y="376" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.2" font-weight="700" fill="#4c1d95">核心：bmad-project-context + 存量代码库增量策略 + bmad-customize</text>
+  <text x="510" y="397" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.4" fill="#1e293b">• 先提炼精简且经源码验证的 AGENTS.md（冻结旧计费表 / API 兼容红线）</text>
+  <text x="510" y="416" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.4" fill="#1e293b">• 跳过全量重写历史文档：小改动直走 bmad-build，跨模块大特性立独立 Epic</text>
+  <text x="510" y="435" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.4" fill="#1e293b">• Winston 基于真实源码规划 Webhook 幂等、套餐限额与零停机数据迁移</text>
+  <text x="510" y="454" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.4" fill="#1e293b">• bmad-customize 固化团队审查规则（改接口必查兼容）+ 同步 Jira/Linear</text>
+  <rect x="508" y="468" width="414" height="26" rx="6" fill="#ffffff" stroke="#ddd6fe" stroke-width="1"/>
+  <text x="715" y="485" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.2" font-weight="700" fill="#4c1d95">解决痛点：存量 SaaS 不怕改坏旧逻辑，也不用写没人看的冗长文档</text>
+
+  <line x1="494" y1="415" x2="466" y2="415" stroke="#6d28d9" stroke-width="2" marker-end="url(#arr-purple)"/>
+
+  <!-- Stage 5 (Retrospective & Compounding) -->
+  <rect x="24" y="322" width="438" height="186" rx="12" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <rect x="38" y="333" width="372" height="23" rx="11" fill="#0f766e"/>
+  <text x="224" y="348" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.2" font-weight="700" fill="#ffffff">阶段 5 · 每轮 Epic 复盘与组织资产沉淀（越做越稳）</text>
+  <text x="40" y="376" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.0" font-weight="700" fill="#115e59">核心：bmad-retrospective + Sofia 闭环 + Toolsmith (Smithy + bmad-eval)</text>
+  <text x="40" y="397" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.4" fill="#1e293b">• 审计整个 Epic 合并 Diff，捕捉单 Story 审查看不见的跨模块架构漂移</text>
+  <text x="40" y="416" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.4" fill="#1e293b">• tickets.py trace 核对 REQ / INV / OKR 履约，产出证据化裁决与 ADR</text>
+  <text x="40" y="435" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.4" fill="#1e293b">• 将踩坑教训回写 .memlog.md、更新 AGENTS.md 与 _bmad/custom/ 规则</text>
+  <text x="40" y="454" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.4" fill="#1e293b">• 用 Toolsmith 将团队高频 SaaS 规范封装为可评测、可复用的内部模块</text>
+  <rect x="38" y="468" width="410" height="26" rx="6" fill="#ffffff" stroke="#99f6e4" stroke-width="1"/>
+  <text x="243" y="485" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10.2" font-weight="700" fill="#115e59">复利飞轮：每一轮上线经验都自动沉淀为下一轮更强的工程护栏</text>
+
+  <!-- Feedback Arrow up from Stage 5 to Stage 2 -->
+  <path d="M 412 322 L 412 288" fill="none" stroke="#2154e8" stroke-width="1.9" stroke-dasharray="5 3" marker-end="url(#arr-cobalt)"/>
+  <rect x="358" y="294" width="108" height="18" rx="9" fill="#eef3ff" stroke="#2154e8" stroke-width="1"/>
+  <text x="412" y="306" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="9.6" font-weight="700" fill="#1a3fa8">反哺下轮规划</text>
+
+  <!-- Bottom summary bar -->
+  <rect x="24" y="520" width="912" height="34" rx="9" fill="#0f172a"/>
+  <text x="480" y="541" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.5" font-weight="700" fill="#f8fafc">四个活动（Clarify / Plan / Build &amp; Verify / Learn）不是死板瀑布：可从任意阶段切入，按爆炸半径匹配最轻安全路线</text>
+</svg>

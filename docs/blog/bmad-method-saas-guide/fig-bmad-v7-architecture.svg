@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 568" width="960" height="568" role="img" aria-label="BMad Method v7.2.1 全景架构与模块生态">
+  <defs>
+    <pattern id="dotgrid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="11" cy="11" r="1" fill="#cbd5e1" opacity="0.55"/>
+    </pattern>
+    <filter id="cardshadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.06"/>
+    </filter>
+    <marker id="arr-cobalt" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2154e8"/>
+    </marker>
+    <marker id="arr-emerald" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#15803d"/>
+    </marker>
+    <marker id="arr-purple" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#6d28d9"/>
+    </marker>
+  </defs>
+
+  <rect x="1" y="1" width="958" height="566" rx="16" fill="#f8fafd" stroke="#d5dfee" stroke-width="1.5"/>
+  <rect x="2" y="2" width="956" height="564" rx="15" fill="url(#dotgrid)"/>
+
+  <!-- Header -->
+  <rect x="24" y="18" width="6" height="42" rx="3" fill="#2154e8"/>
+  <text x="42" y="37" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="18.5" font-weight="700" fill="#0f172a">BMad Method（v7.2.1）全景架构与模块化生态</text>
+  <text x="42" y="57" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="12.2" fill="#64748b">在主流 AI 编码工具之上铺设开放 Skills 规范层：Core Tools 总管调度 + 6 位软件交付专家 + 6 大官方扩展模块</text>
+  <line x1="24" y1="72" x2="936" y2="72" stroke="#e2e8f0" stroke-width="1.2"/>
+
+  <!-- Layer 1: Multi-IDE / CLI Host Layer -->
+  <rect x="24" y="84" width="912" height="52" rx="10" fill="#0f172a" filter="url(#cardshadow)"/>
+  <text x="42" y="105" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.8" font-weight="700" fill="#f8fafc">宿主 AI 编码工具接入层（npx bmad-method / Skills CLI / 原生 Plugin Marketplace）</text>
+  <text x="42" y="125" font-family="Consolas, monospace" font-size="10.2" fill="#93c5fd">Claude Code (.claude/skills/)  ·  Codex / Cursor / Windsurf (.agents/skills/)  ·  Antigravity (.agent/skills/)  ·  Cline (.cline/skills/)</text>
+
+  <line x1="480" y1="136" x2="480" y2="154" stroke="#2154e8" stroke-width="2" marker-end="url(#arr-cobalt)"/>
+
+  <!-- Layer 2: Core Tools & Chief of Staff -->
+  <rect x="24" y="158" width="912" height="92" rx="12" fill="#eef3ff" stroke="#2154e8" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <rect x="38" y="169" width="276" height="22" rx="11" fill="#2154e8"/>
+  <text x="176" y="184" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.2" font-weight="700" fill="#ffffff">Core Tools 底座（必装 · 11 项跨阶段核心技能）</text>
+
+  <!-- Chief of Staff Card -->
+  <rect x="38" y="198" width="280" height="42" rx="8" fill="#ffffff" stroke="#93c5fd" stroke-width="1.2"/>
+  <text x="50" y="215" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.4" font-weight="700" fill="#1a3fa8">bmad（Chief of Staff 总管）</text>
+  <text x="50" y="232" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="10" fill="#475569">自然语言问进度 / 路由技能 / setup / status / 模块管理</text>
+
+  <!-- Core Tool Chips -->
+  <rect x="330" y="198" width="142" height="42" rx="8" fill="#ffffff" stroke="#c7d6fa" stroke-width="1.1"/>
+  <text x="401" y="215" text-anchor="middle" font-family="Consolas, monospace" font-size="10.2" font-weight="700" fill="#0f172a">bmad-facilitate</text>
+  <text x="401" y="232" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="9.8" fill="#475569">统一引导引擎（文档协同）</text>
+
+  <rect x="480" y="198" width="146" height="42" rx="8" fill="#ffffff" stroke="#c7d6fa" stroke-width="1.1"/>
+  <text x="553" y="215" text-anchor="middle" font-family="Consolas, monospace" font-size="9.6" font-weight="700" fill="#0f172a">advanced-elicitation</text>
+  <text x="553" y="232" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="9.8" fill="#475569">多视角质询 / 事前验尸</text>
+
+  <rect x="634" y="198" width="142" height="42" rx="8" fill="#ffffff" stroke="#c7d6fa" stroke-width="1.1"/>
+  <text x="705" y="215" text-anchor="middle" font-family="Consolas, monospace" font-size="10.2" font-weight="700" fill="#0f172a">bmad-review / party</text>
+  <text x="705" y="232" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="9.8" fill="#475569">独立视角审查 / 圆桌辩论</text>
+
+  <rect x="784" y="198" width="140" height="42" rx="8" fill="#ffffff" stroke="#c7d6fa" stroke-width="1.1"/>
+  <text x="854" y="215" text-anchor="middle" font-family="Consolas, monospace" font-size="10.2" font-weight="700" fill="#0f172a">customize / context</text>
+  <text x="854" y="232" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="9.8" fill="#475569">团队覆写 / AGENTS.md</text>
+
+  <line x1="250" y1="250" x2="250" y2="268" stroke="#15803d" stroke-width="1.8" marker-end="url(#arr-emerald)"/>
+  <line x1="710" y1="250" x2="710" y2="268" stroke="#6d28d9" stroke-width="1.8" marker-end="url(#arr-purple)"/>
+
+  <!-- Layer 3: 6 Specialist Software Delivery Agents -->
+  <rect x="24" y="272" width="912" height="162" rx="12" fill="#ecfdf3" stroke="#15803d" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <rect x="38" y="283" width="356" height="22" rx="11" fill="#15803d"/>
+  <text x="216" y="298" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.2" font-weight="700" fill="#ffffff">BMad Method 软件交付核心（method · 6 位专家 Agent）</text>
+
+  <!-- Row 1 of 3 Agents -->
+  <rect x="38" y="313" width="286" height="52" rx="8" fill="#ffffff" stroke="#86efac" stroke-width="1.2"/>
+  <text x="48" y="331" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.4" font-weight="700" fill="#14532d">Mary · 商业分析师（analyst）</text>
+  <text x="48" y="351" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="9.6" fill="#334155">想法探索、竞品/代码库深挖、PRFAQ 与 AGENTS.md</text>
+
+  <rect x="337" y="313" width="286" height="52" rx="8" fill="#ffffff" stroke="#86efac" stroke-width="1.2"/>
+  <text x="347" y="331" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.4" font-weight="700" fill="#14532d">John · 产品经理（pm）</text>
+  <text x="347" y="351" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="9.6" fill="#334155">需求收敛、原型规划、Initiative / Epic PRD 与发布计划</text>
+
+  <rect x="636" y="313" width="286" height="52" rx="8" fill="#ffffff" stroke="#86efac" stroke-width="1.2"/>
+  <text x="646" y="331" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.4" font-weight="700" fill="#14532d">Sofia · 产品负责人（po）</text>
+  <text x="646" y="351" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="9.6" fill="#334155">Ticket Tree 拆解、Epic Inception、EARS 验收与看板同步</text>
+
+  <!-- Row 2 of 3 Agents -->
+  <rect x="38" y="373" width="286" height="52" rx="8" fill="#ffffff" stroke="#86efac" stroke-width="1.2"/>
+  <text x="48" y="391" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.4" font-weight="700" fill="#14532d">Sally · UX 设计师（ux-designer）</text>
+  <text x="48" y="411" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="9.6" fill="#334155">品牌视觉、DESIGN.md / EXPERIENCE.md、HTML 原型</text>
+
+  <rect x="337" y="373" width="286" height="52" rx="8" fill="#ffffff" stroke="#86efac" stroke-width="1.2"/>
+  <text x="347" y="391" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.4" font-weight="700" fill="#14532d">Winston · 系统架构师（architect）</text>
+  <text x="347" y="411" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="9.6" fill="#334155">共享架构 arch-spine、多租户安全、迁移方案与 ADR</text>
+
+  <rect x="636" y="373" width="286" height="52" rx="8" fill="#ffffff" stroke="#86efac" stroke-width="1.2"/>
+  <text x="646" y="391" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.4" font-weight="700" fill="#14532d">Amelia · 研发工程师（dev）</text>
+  <text x="646" y="411" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="9.6" fill="#334155">bmad-build / build-auto / code-review / E2E / 复盘</text>
+
+  <!-- Layer 4: Optional Official Ecosystem Modules -->
+  <rect x="24" y="448" width="912" height="104" rx="12" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.5" filter="url(#cardshadow)"/>
+  <rect x="38" y="459" width="290" height="22" rx="11" fill="#6d28d9"/>
+  <text x="183" y="474" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11.2" font-weight="700" fill="#ffffff">官方可选扩展模块生态（按需加装 · 无绑定）</text>
+
+  <rect x="38" y="489" width="140" height="52" rx="8" fill="#ffffff" stroke="#c4b5fd" stroke-width="1.2"/>
+  <text x="108" y="507" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" font-weight="700" fill="#4c1d95">Founder（Nadia）</text>
+  <text x="108" y="527" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="9.6" fill="#475569">商业验证 / 脚本算账 / 路演</text>
+
+  <rect x="187" y="489" width="140" height="52" rx="8" fill="#ffffff" stroke="#c4b5fd" stroke-width="1.2"/>
+  <text x="257" y="507" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" font-weight="700" fill="#4c1d95">TEA（Murat）</text>
+  <text x="257" y="527" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="9.6" fill="#475569">风险测试 / 可追溯 / 门禁</text>
+
+  <rect x="336" y="489" width="140" height="52" rx="8" fill="#ffffff" stroke="#c4b5fd" stroke-width="1.2"/>
+  <text x="406" y="507" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" font-weight="700" fill="#4c1d95">BMad Loop</text>
+  <text x="406" y="527" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="9.6" fill="#475569">确定性 CLI/TUI 编排器</text>
+
+  <rect x="485" y="489" width="144" height="52" rx="8" fill="#ffffff" stroke="#c4b5fd" stroke-width="1.2"/>
+  <text x="557" y="507" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" font-weight="700" fill="#4c1d95">Toolsmith（Smithy）</text>
+  <text x="557" y="527" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="9.6" fill="#475569">自造技能 / bmad-eval 评测</text>
+
+  <rect x="638" y="489" width="140" height="52" rx="8" fill="#ffffff" stroke="#c4b5fd" stroke-width="1.2"/>
+  <text x="708" y="507" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" font-weight="700" fill="#4c1d95">Creative（Clio）</text>
+  <text x="708" y="527" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="9.6" fill="#475569">原声写作 / 演示 / 叙事</text>
+
+  <rect x="787" y="489" width="135" height="52" rx="8" fill="#ffffff" stroke="#c4b5fd" stroke-width="1.2"/>
+  <text x="854" y="507" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="11" font-weight="700" fill="#4c1d95">GDS（游戏开发）</text>
+  <text x="854" y="527" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'WenQuanYi Zen Hei', sans-serif" font-size="9.6" fill="#475569">Unity/Unreal/Godot 规划</text>
+</svg>
